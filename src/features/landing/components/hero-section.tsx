@@ -5,7 +5,6 @@ import { motion, useReducedMotion } from 'framer-motion'
 import { useTranslations } from 'next-intl'
 import Image from 'next/image'
 import { ArrowRight } from 'lucide-react'
-import { Badge } from '@/shared/ui/badge'
 
 const EASING = [0.22, 1, 0.36, 1] as const
 
@@ -28,12 +27,6 @@ export function HeroSection() {
       transition: { duration: 0.6, ease: EASING },
     },
   }
-
-  const HERO_FACTS = [
-    { label: t('fact1'), key: 'planC' },
-    { label: t('fact2'), key: 'planL' },
-    { label: t('fact3'), key: 'planB' },
-  ]
 
   return (
     <section
@@ -87,19 +80,6 @@ export function HeroSection() {
           >
             {t('subheadline')}
           </motion.p>
-
-          {/* Live service badges */}
-          <motion.div
-            variants={itemVariants}
-            className="flex flex-wrap gap-2 justify-center"
-            aria-label="운영 현황"
-          >
-            {HERO_FACTS.map(({ label, key }) => (
-              <Badge key={key} variant="live">
-                {label}
-              </Badge>
-            ))}
-          </motion.div>
 
           {/* Single primary CTA */}
           <motion.div variants={itemVariants} className="mt-2">

@@ -7,37 +7,10 @@ function ContactLink({ className, children }: { className: string; children: Rea
 }
 
 export const metadata: Metadata = {
-  title: '서비스 이용·제작 요금 안내 — LifeCareLog',
-  description: 'LifeCareLog 서비스 이용 정보와 웹앱 제작 의뢰 기준',
+  alternates: { canonical: '/pricing' },
+  title: '웹 서비스 제작 요금 — LifeCareLog — LifeCareLog',
+  description: 'LifeCareLog의 랜딩페이지·웹사이트·웹앱 제작 요금과 유지보수 안내',
 }
-
-const SAAS_PLANS = [
-  {
-    name: 'Plan-L',
-    tagline: '법령·판례 정보 검색 도구',
-    items: [
-      { label: '무료 체험', price: '₩0', note: '계정당 3건 무료 검색' },
-      { label: '유료 후보 기능', price: '관심 등록', note: '결제 기능은 아직 제공하지 않음' },
-    ],
-    href: 'https://plan-l.lifecarelog.co.kr',
-    cta: '서비스 바로가기',
-  },
-  {
-    name: 'Plan-C',
-    tagline: '금융 계산기 & 플래너',
-    items: [{ label: '무료', price: '₩0', note: '모든 기능 무료' }],
-    href: 'https://plan-c.lifecarelog.co.kr',
-    cta: '서비스 바로가기',
-  },
-  {
-    name: 'Plan-T',
-    tagline: '마음 건강 기록',
-    items: [{ label: '준비 중', price: '-', note: '출시 예정' }],
-    href: '#',
-    cta: '출시 예정',
-    disabled: true,
-  },
-]
 
 const DEV_TIERS = [
   {
@@ -88,53 +61,11 @@ export default function PricingPage() {
   return (
     <main className="max-w-[960px] mx-auto px-4 sm:px-6 py-16 sm:py-24">
       <h1 className="text-2xl sm:text-3xl font-bold text-foreground mb-2">
-        서비스 이용·제작 요금 안내
+        웹 서비스 제작 요금
       </h1>
       <p className="text-muted-foreground mb-12">
-        직접 운영하는 서비스 이용 정보와 웹앱 제작 의뢰 기준을 함께 정리했어요.
+        랜딩페이지, 웹사이트, 풀스택 웹앱의 제작 비용과 유지보수 기준을 확인하세요.
       </p>
-
-      {/* SaaS Plans */}
-      <h2 className="text-lg font-semibold text-foreground mb-5">
-        만들고 있는 서비스
-      </h2>
-      <div className="grid gap-6 sm:grid-cols-3 mb-16">
-        {SAAS_PLANS.map((plan) => (
-          <div
-            key={plan.name}
-            className="rounded-xl border border-border p-6 flex flex-col"
-          >
-            <h3 className="text-lg font-bold text-foreground">{plan.name}</h3>
-            <p className="text-sm text-muted-foreground mt-1 mb-5">{plan.tagline}</p>
-
-            <div className="space-y-3 flex-1">
-              {plan.items.map((item) => (
-                <div key={item.label} className="flex items-baseline justify-between">
-                  <span className="text-sm text-foreground">{item.label}</span>
-                  <div className="text-right">
-                    <span className="text-sm font-semibold text-foreground">{item.price}</span>
-                    {item.note && (
-                      <span className="block text-xs text-muted-foreground">{item.note}</span>
-                    )}
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <a
-              href={plan.disabled ? undefined : plan.href}
-              className={`mt-6 block text-center text-sm font-medium py-2.5 rounded-lg transition-colors ${
-                plan.disabled
-                  ? 'bg-muted text-muted-foreground cursor-not-allowed'
-                  : 'bg-foreground text-background hover:opacity-90'
-              }`}
-              aria-disabled={plan.disabled}
-            >
-              {plan.cta}
-            </a>
-          </div>
-        ))}
-      </div>
 
       {/* Web Development Service */}
       <h2 className="text-lg font-semibold text-foreground mb-2">
@@ -256,7 +187,6 @@ export default function PricingPage() {
       <div className="pt-8 border-t border-border">
         <h2 className="text-lg font-semibold text-foreground mb-4">이용 및 계약 안내</h2>
         <div className="space-y-2 text-sm text-foreground/80">
-          <p>• <strong>Plan-L:</strong> 현재 무료 체험과 유료 기능 관심 등록만 제공하며, 결제 기능은 운영하지 않습니다.</p>
           <p>• <strong>웹 개발 프로젝트:</strong> 착수 전 100% 환불. 착수 후 진행 비율에 따라 부분 환불.</p>
           <p>• <strong>유지보수 구독:</strong> 해지 시 현재 결제 기간까지 서비스 제공. 미사용 시간 환불 불가.</p>
           <p>• 제작/유지보수 계약 문의: support@lifecarelog.co.kr</p>

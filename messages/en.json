@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "LifeCareLog — Care for your life, one service at a time",
-    "description": "A one-person dev studio building small, meaningful services for everyday life."
+    "title": "LifeCareLog — Independent developer of everyday tools",
+    "description": "LifeCareLog builds tools to record and organize everyday life. Explore Madilog, a journal and planner for iPhone and iPad."
   },
   "nav": {
     "services": "Services",
@@ -17,14 +17,11 @@
   "hero": {
     "tagline": "Designed to be simple — small changes that matter",
     "headline": "Building services\nlife actually needs.",
-    "subheadline": "Solo developer · AI product builder.\nRunning a finance calculator, legal info tool, and basketball club app.",
+    "subheadline": "LifeCareLog builds tools to record and organize everyday life. Explore Madilog, a journal and planner for iPhone and iPad.",
     "ctaScroll": "Read the story",
     "ctaContact": "Get in touch",
     "brandPill": "Care for your life, in every log",
-    "ctaCoffee": "Let's have a coffee chat",
-    "fact1": "Plan-C · Live",
-    "fact2": "Plan-L · Live",
-    "fact3": "Plan-B · Live"
+    "ctaCoffee": "Let's have a coffee chat"
   },
   "philosophy": {
     "headline": "I build services\nfor anyone\nwho needs them.",
@@ -41,31 +38,6 @@
     "chapter3": "As AI tools got better,\nI thought maybe I could give it a shot.\n\nPlanning, design, backend, deployment —\neverything was new. I wrestled with countless errors,\nlearning as I went.\n\nIt's slow and clumsy,\nbut I'm building services that at least one person can use,\nwith my own hands.",
     "chapter4Title": "What I'm building now",
     "chapter4": "I needed a loan calculator — and got ads instead.\nI tried reading a contract — and hit a wall of legal jargon.\nOn a tough day, there was nowhere to quietly write things down.\n\nStarting from frustrations I've actually lived,\nI'm building the things life needs — one at a time."
-  },
-  "servicesPreview": {
-    "sectionLabel": "What I'm building",
-    "viewAll": "See all services",
-    "planC": {
-      "name": "Plan-C",
-      "tagline": "Everyday calculators, all in one place",
-      "badge": "Live"
-    },
-    "planL": {
-      "name": "Plan-L",
-      "tagline": "AI document analysis, made simple",
-      "badge": "Live"
-    },
-    "planT": {
-      "name": "Plan-T",
-      "tagline": "A daily mental wellness app",
-      "badge": "In development"
-    },
-    "planB": {
-      "name": "Plan-B",
-      "tagline": "Basketball club ops in one place",
-      "badge": "Live"
-    },
-    "goToService": "Visit"
   },
   "devService": {
     "sectionLabel": "Hire me",
@@ -123,46 +95,10 @@
   },
   "services": {
     "meta": {
-      "title": "Services — LifeCareLog",
-      "description": "Services built by LifeCareLog"
+      "title": "LifeCareLog products — Madilog",
+      "description": "Madilog combines a journal and a time-block planner for iPhone and iPad. Decorate your day with stickers and handwriting, and organize your schedule."
     },
-    "backToHome": "Back to home",
-    "headline": "What I'm building",
-    "subheadline": "From mortgage math to housing-law research, basketball club ops, and journaling your feelings — I build services around problems I've actually had to solve.",
-    "vision": "Four services now, but someday A to Z — I want to build tools that care for every part of life.",
-    "planC": {
-      "title": "Plan-C",
-      "subtitle": "Financial Calculators & Planner",
-      "description": "I built Plan-C for my own home-loan and moving-budget calculations.\nIt keeps common calculations like loan interest, severance pay, and take-home salary clean and fast, with scenario comparison and planner tools built in.",
-      "cta": "Try it out",
-      "badge": "Live",
-      "features": "Loan interest · Severance pay · Take-home salary · Savings calculator · Scenario planner"
-    },
-    "planL": {
-      "title": "Plan-L",
-      "subtitle": "Statute & Precedent Search",
-      "description": "I built Plan-L while looking up housing lease protection laws and court precedents for a real lease dispute.\nIt is not legal advice — it is an information search tool for finding relevant statutes and precedents in plain language.",
-      "teaser": "AI searches statutes and precedents, then summarizes the results in readable language.",
-      "cta": "Try it out",
-      "badge": "Live",
-      "features": "Precedent search · Statute search · Plain-language summaries · AI-assisted information organization"
-    },
-    "planT": {
-      "title": "Plan-T",
-      "subtitle": "AI Mental Wellness App",
-      "description": "How are you feeling today? Why?\nWhen it's hard to put into words, AI listens quietly.\nPlan-T is an iOS/Android app for daily mental wellness — in active development.",
-      "platforms": "iOS · Android",
-      "badge": "In development",
-      "features": "Mood tracking · AI conversation · Wellness reports · Daily check-in"
-    },
-    "planB": {
-      "title": "Plan-B",
-      "subtitle": "Basketball Club Ops Manager",
-      "description": "I built Plan-B for my own amateur basketball club — to keep games, members, dues, and tactics in one place.\nLog quarter-by-quarter stats, organize team rosters, track dues, and plan plays from a clean mobile-first interface.",
-      "cta": "Run your club",
-      "badge": "Live",
-      "features": "Game scoring · Members & teams · Dues tracking · Tactics board · Season stats"
-    }
+    "headline": "Products by LifeCareLog"
   },
   "contact": {
     "sectionLabel": "Let's talk",
@@ -204,36 +140,17 @@
     "ctaServices": "Browse services"
   },
   "work": {
-    "sectionLabel": "What I've built",
-    "headline": "Services actually running in production.",
-    "viewAll": "See all services",
-    "goToService": "Visit service",
-    "planC": {
-      "name": "Plan-C",
-      "tagline": "Calculate loans, savings, and investments in one place.",
-      "badge": "Live"
-    },
-    "planL": {
-      "name": "Plan-L",
-      "tagline": "Find everyday legal information, made simple.",
-      "badge": "Live"
-    },
-    "planB": {
-      "name": "Plan-B",
-      "tagline": "Team management tools for basketball clubs.",
-      "badge": "Live"
+    "headline": "What is Madilog?",
+    "madilog": {
+      "name": "Madilog",
+      "description": "Madilog combines a journal and a time-block planner for iPhone and iPad. Decorate your day with stickers and handwriting, and organize your schedule.",
+      "link": "Explore Madilog"
     }
   },
   "about": {
     "sectionLabel": "About",
-    "headline": "Building services\nthat care for life.",
-    "description": "I build and run everything solo, with AI. Whenever I find something inconvenient, I make a tool to fix it. Complex financial calculations, confusing legal terms, the hassle of running a team — solving them one by one.",
-    "stat1Number": "3",
-    "stat1Label": "live services",
-    "stat2Number": "2024",
-    "stat2Label": "started",
-    "stat3Number": "100%",
-    "stat3Label": "AI-assisted dev",
+    "headline": "What is LifeCareLog?",
+    "description": "LifeCareLog is an independent developer brand that builds tools to record and organize everyday life. Its current project is Madilog, a journal and time-block planner.",
     "skills": "Next.js · React · Expo · FastAPI · Supabase · AI"
   },
   "how": {

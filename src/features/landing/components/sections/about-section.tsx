@@ -2,7 +2,6 @@
 
 import { motion, useReducedMotion } from 'framer-motion'
 import { useTranslations } from 'next-intl'
-import { StatCard } from '../stat-card'
 
 const EASING = [0.22, 1, 0.36, 1] as const
 
@@ -45,7 +44,7 @@ export function AboutSection() {
           initial={false}
           whileInView="visible"
           viewport={{ once: true, amount: 0.15 }}
-          className="grid grid-cols-1 md:grid-cols-[1fr_280px] gap-12 lg:gap-16 items-start"
+          className="max-w-prose"
         >
           {/* Left: text block */}
           <div className="flex flex-col gap-6">
@@ -94,28 +93,7 @@ export function AboutSection() {
               ))}
             </motion.div>
 
-            {/* Stats row — mobile only (below text) */}
-            <motion.div
-              variants={itemVariants}
-              className="grid grid-cols-3 gap-3 md:hidden"
-              aria-label="운영 현황"
-            >
-              <StatCard number={t('stat1Number')} label={t('stat1Label')} />
-              <StatCard number={t('stat2Number')} label={t('stat2Label')} />
-              <StatCard number={t('stat3Number')} label={t('stat3Label')} />
-            </motion.div>
           </div>
-
-          {/* Right: stat cards — md+ vertical stack */}
-          <motion.div
-            variants={itemVariants}
-            className="hidden md:flex flex-col gap-3"
-            aria-label="운영 현황"
-          >
-            <StatCard number={t('stat1Number')} label={t('stat1Label')} />
-            <StatCard number={t('stat2Number')} label={t('stat2Label')} />
-            <StatCard number={t('stat3Number')} label={t('stat3Label')} />
-          </motion.div>
         </motion.div>
       </div>
     </section>

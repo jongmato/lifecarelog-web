@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/privacy' },
   title: '개인정보 처리방침 — LifeCareLog',
   description: 'LifeCareLog 개인정보 처리방침',
 }

@@ -2,6 +2,7 @@
 
 import { useTranslations } from 'next-intl'
 import Link from 'next/link'
+import { MADILOG_URL } from '@/lib/site-metadata'
 import { GithubIcon, XIcon, ThreadsIcon } from './social-icons'
 
 // DELIGHT: each icon has its own brand color revealed on hover
@@ -30,12 +31,6 @@ const SOCIAL_LINKS = [
 
 const BLOG_URL = 'https://blog.lifecarelog.co.kr'
 
-const PRODUCT_LINKS = [
-  { label: 'Plan-C', href: 'https://plan-c.lifecarelog.co.kr' },
-  { label: 'Plan-L', href: 'https://plan-l.lifecarelog.co.kr' },
-  { label: 'Plan-B', href: 'https://plan-b.lifecarelog.co.kr' },
-] as const
-
 interface FooterProps {
   onContact?: () => void
 }
@@ -43,6 +38,7 @@ interface FooterProps {
 export function Footer({ onContact }: FooterProps) {
   const tFooter = useTranslations('footer')
   const tNav = useTranslations('nav')
+  const tProduct = useTranslations('work.madilog')
 
   return (
     <footer className="w-full mt-16" role="contentinfo">
@@ -170,26 +166,9 @@ export function Footer({ onContact }: FooterProps) {
                   개인정보
                 </Link>
               </div>
-              {/* Service badges — primary tone for visual cohesion */}
-              <div className="flex items-center gap-2">
-                {PRODUCT_LINKS.map(({ label, href }) => (
-                  <a
-                    key={label}
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${label} 서비스 (새 탭 열림)`}
-                    className="font-sans text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-md transition-all duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                    style={{
-                      color: 'var(--primary)',
-                      background: 'color-mix(in oklch, var(--primary) 8%, transparent)',
-                      border: '1px solid color-mix(in oklch, var(--primary) 15%, transparent)',
-                    }}
-                  >
-                    {label}
-                  </a>
-                ))}
-              </div>
+              <a className="inline-flex min-h-11 items-center text-sm text-muted-foreground underline underline-offset-4" href={MADILOG_URL}>
+                {tProduct('name')}
+              </a>
             </div>
           </div>
         </div>

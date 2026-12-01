@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://lifecarelog.co.kr'
+import { SITE_URL } from '@/lib/site-metadata'
 
 // 4계층 크롤러 정책 (plan-b 표준으로 통일):
 //   1. AI 검색봇 — 공개 영역 allow + 가벼운 throttle (AI 발견·인용 채널)
@@ -47,7 +47,7 @@ export default function robots(): MetadataRoute.Robots {
       },
       // 3) 표준 검색엔진
       {
-        userAgent: ['Googlebot', 'Bingbot', 'Yeti', 'NaverBot'],
+        userAgent: ['Googlebot', 'Googlebot-Image', 'Google-InspectionTool', 'Bingbot', 'Yeti', 'NaverBot'],
         allow: '/',
         disallow: privateDisallow,
       },

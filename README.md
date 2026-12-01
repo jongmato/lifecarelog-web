@@ -10,11 +10,7 @@ LifeCareLog는 1인 개발자 브랜드입니다. Life(삶) + Care(돌봄) + Log
 
 ### Services
 
-| Service | Description | Status |
-|---------|-------------|--------|
-| [Plan-C](https://plan-c.lifecarelog.co.kr) | Financial calculators & planner | Live |
-| [Plan-L](https://plan-l.lifecarelog.co.kr) | AI-powered legal information search | Live |
-| Plan-T | AI mental health companion (iOS/Android) | In Development |
+- [마디로그](https://madilog.lifecarelog.co.kr/) — iPhone·iPad용 다꾸 플래너와 일기. 앱 출시 준비 중.
 
 ## Tech Stack
 

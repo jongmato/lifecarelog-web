@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/terms' },
   title: '이용약관 — LifeCareLog',
   description: 'LifeCareLog 서비스 이용약관',
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "LifeCareLog — ひとつずつ、暮らしに寄り添うサービスを",
-    "description": "日々の暮らしに役立つ、小さくて意味のあるサービスをつくるひとり開発スタジオです。"
+    "title": "LifeCareLog — 毎日の記録をつくる個人開発ブランド",
+    "description": "LifeCareLogは、日々の記録や予定の整理に役立つツールをつくる個人開発ブランドです。iPhone・iPad向けの手帳アプリMadilogをご紹介します。"
   },
   "nav": {
     "services": "サービス",
@@ -17,14 +17,11 @@
   "hero": {
     "tagline": "使いやすさを第一に、小さくても意味のある変化を",
     "headline": "暮らしに本当に必要な\nサービスをつくる。",
-    "subheadline": "ひとり開発者 · AIプロダクトビルダー。\n金融計算ツール、法律情報ツール、バスケットボールクラブ運営アプリを運営中。",
+    "subheadline": "LifeCareLogは、日々の記録や予定の整理に役立つツールをつくる個人開発ブランドです。iPhone・iPad向けの手帳アプリMadilogをご紹介します。",
     "ctaScroll": "ストーリーを読む",
     "ctaContact": "お問い合わせ",
     "brandPill": "あなたの毎日に、ひとつずつ寄り添う",
-    "ctaCoffee": "気軽にコーヒーチャットしましょう",
-    "fact1": "Plan-C · 公開中",
-    "fact2": "Plan-L · 公開中",
-    "fact3": "Plan-B · 公開中"
+    "ctaCoffee": "気軽にコーヒーチャットしましょう"
   },
   "philosophy": {
     "headline": "必要としている人がいれば、\nそのためのサービスを\nつくります。",
@@ -41,31 +38,6 @@
     "chapter3": "AIツールが良くなっていくのを見て、\nもしかしたら挑戦できるかもしれないと思いました。\n\n企画、デザイン、バックエンド、デプロイ —\nすべてが初めて。数えきれないエラーと格闘しながら、\n進みながら学びました。\n\n遅くて不器用ですが、\n少なくとも誰かひとりが使えるサービスを、\n自分の手でつくっています。",
     "chapter4Title": "いまつくっているもの",
     "chapter4": "ローン計算がしたかっただけなのに、広告ばかり出てきた。\n契約書を読もうとしたら、法律用語の壁にぶつかった。\nつらい日に、静かに書き留める場所がどこにもなかった。\n\n自分が実際に感じた不便から始めて、\n暮らしに必要なものを、ひとつずつつくっています。"
-  },
-  "servicesPreview": {
-    "sectionLabel": "つくっているもの",
-    "viewAll": "すべてのサービスを見る",
-    "planC": {
-      "name": "Plan-C",
-      "tagline": "毎日の計算を、ひとつの場所に",
-      "badge": "公開中"
-    },
-    "planL": {
-      "name": "Plan-L",
-      "tagline": "AIによる書類分析を、シンプルに",
-      "badge": "公開中"
-    },
-    "planT": {
-      "name": "Plan-T",
-      "tagline": "毎日のメンタルウェルネスアプリ",
-      "badge": "開発中"
-    },
-    "planB": {
-      "name": "Plan-B",
-      "tagline": "バスケットボールクラブ運営をひとつに",
-      "badge": "公開中"
-    },
-    "goToService": "見てみる"
   },
   "devService": {
     "sectionLabel": "ご依頼",
@@ -123,46 +95,10 @@
   },
   "services": {
     "meta": {
-      "title": "サービス — LifeCareLog",
-      "description": "LifeCareLogがつくったサービス"
+      "title": "LifeCareLogのサービス — Madilog",
+      "description": "Madilogは、日記とタイムブロック式の手帳をひとつにしたiPhone・iPad向けアプリです。シールや手書きで毎日を飾り、予定を整理できます。"
     },
-    "backToHome": "ホームに戻る",
-    "headline": "つくっているもの",
-    "subheadline": "住宅ローンの計算から、住居まわりの法律調べ、バスケットボールクラブの運営、気持ちの記録まで — 自分が実際に解決したかった課題からサービスをつくっています。",
-    "vision": "いまは4つですが、いつかはAからZまで — 暮らしのあらゆる場面に寄り添う道具をつくりたいと思っています。",
-    "planC": {
-      "title": "Plan-C",
-      "subtitle": "金融計算ツール & プランナー",
-      "description": "自分の住宅ローンや引っ越し予算の計算のためにPlan-Cをつくりました。\nローン金利、退職金、手取り給与といったよくある計算を、すっきり素早く。シナリオ比較やプランナー機能も備えています。",
-      "cta": "使ってみる",
-      "badge": "公開中",
-      "features": "ローン金利 · 退職金 · 手取り給与 · 貯蓄計算 · シナリオプランナー"
-    },
-    "planL": {
-      "title": "Plan-L",
-      "subtitle": "法令・判例検索",
-      "description": "実際の賃貸トラブルのときに、住宅賃貸借保護に関する法令や判例を調べながらPlan-Lをつくりました。\nこれは法律アドバイスではなく、関連する法令や判例をやさしい言葉で見つけるための情報検索ツールです。",
-      "teaser": "AIが法令と判例を検索し、結果を読みやすい言葉で要約します。",
-      "cta": "使ってみる",
-      "badge": "公開中",
-      "features": "判例検索 · 法令検索 · やさしい要約 · AIによる情報整理"
-    },
-    "planT": {
-      "title": "Plan-T",
-      "subtitle": "AIメンタルウェルネスアプリ",
-      "description": "今日はどんな気分ですか? どうしてそう感じたのでしょう?\n言葉にしづらいとき、AIが静かに耳を傾けます。\nPlan-Tは毎日のメンタルウェルネスのためのiOS/Androidアプリ — 現在開発中です。",
-      "platforms": "iOS · Android",
-      "badge": "開発中",
-      "features": "気分の記録 · AIとの対話 · ウェルネスレポート · 毎日のチェックイン"
-    },
-    "planB": {
-      "title": "Plan-B",
-      "subtitle": "バスケットボールクラブ運営マネージャー",
-      "description": "自分のアマチュアバスケットボールクラブのためにPlan-Bをつくりました — 試合、メンバー、会費、戦術をひとつの場所に。\nクォーターごとのスタッツ記録、ロスター管理、会費の管理、戦術ボードを、モバイル中心のすっきりした画面で。",
-      "cta": "クラブを運営する",
-      "badge": "公開中",
-      "features": "試合スコア · メンバー & チーム · 会費管理 · 戦術ボード · シーズンスタッツ"
-    }
+    "headline": "LifeCareLogのサービス"
   },
   "contact": {
     "sectionLabel": "ご相談",
@@ -204,36 +140,17 @@
     "ctaServices": "サービスを見る"
   },
   "work": {
-    "sectionLabel": "つくったもの",
-    "headline": "実際に稼働しているサービス。",
-    "viewAll": "すべてのサービスを見る",
-    "goToService": "サービスを見る",
-    "planC": {
-      "name": "Plan-C",
-      "tagline": "ローン・貯蓄・投資の計算を、ひとつの場所に。",
-      "badge": "公開中"
-    },
-    "planL": {
-      "name": "Plan-L",
-      "tagline": "日々の法律情報を、シンプルに見つける。",
-      "badge": "公開中"
-    },
-    "planB": {
-      "name": "Plan-B",
-      "tagline": "バスケットボールクラブのためのチーム管理ツール。",
-      "badge": "公開中"
+    "headline": "Madilogはどんなアプリですか？",
+    "madilog": {
+      "name": "Madilog",
+      "description": "Madilogは、日記とタイムブロック式の手帳をひとつにしたiPhone・iPad向けアプリです。シールや手書きで毎日を飾り、予定を整理できます。",
+      "link": "Madilogの紹介を見る"
     }
   },
   "about": {
     "sectionLabel": "About",
-    "headline": "暮らしに寄り添う\nサービスをつくる。",
-    "description": "企画から運営まで、AIとともにすべてひとりで行っています。不便を見つけるたびに、それを解決する道具をつくります。複雑な金融計算、わかりにくい法律用語、チーム運営の手間 — ひとつずつ解いていきます。",
-    "stat1Number": "3",
-    "stat1Label": "公開中のサービス",
-    "stat2Number": "2024",
-    "stat2Label": "スタート",
-    "stat3Number": "100%",
-    "stat3Label": "AI活用開発",
+    "headline": "LifeCareLogとは？",
+    "description": "LifeCareLogは、日々の記録や予定の整理に役立つツールをつくる個人開発ブランドです。現在は、日記とタイムブロック式の手帳をひとつにしたMadilogを開発しています。",
     "skills": "Next.js · React · Expo · FastAPI · Supabase · AI"
   },
   "how": {

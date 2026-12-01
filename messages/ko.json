@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "LifeCareLog — 삶을 돌보는 기록",
-    "description": "한 명이라도 필요로 하는 서비스를 만들어요. 삶에 필요한 것들을 하나씩."
+    "title": "LifeCareLog — 일상을 기록하는 도구를 만드는 1인 개발자",
+    "description": "라이프케어로그는 일상을 기록하고 정리하는 도구를 만드는 1인 개발자 브랜드예요. iPhone·iPad용 다꾸 플래너 마디로그를 만나보세요."
   },
   "nav": {
     "services": "서비스",
@@ -17,14 +17,11 @@
   "hero": {
     "tagline": "편함을 설계, 작지만 큰 변화",
     "headline": "삶에 필요한 서비스를\n직접 만들어요.",
-    "subheadline": "1인 개발자·AI 프로덕트 빌더.\n금융 계산기, 생활 법률, 농구 커뮤니티를 운영 중이에요.",
+    "subheadline": "라이프케어로그는 일상을 기록하고 정리하는 도구를 만드는 1인 개발자 브랜드예요. iPhone·iPad용 다꾸 플래너 마디로그를 만나보세요.",
     "ctaScroll": "이야기 읽기",
     "ctaContact": "연락하기",
     "brandPill": "삶을 돌보는 기록",
-    "ctaCoffee": "커피 한 잔 이야기해요",
-    "fact1": "Plan-C 운영 중",
-    "fact2": "Plan-L 운영 중",
-    "fact3": "Plan-B 운영 중"
+    "ctaCoffee": "커피 한 잔 이야기해요"
   },
   "philosophy": {
     "headline": "한 명이라도\n필요로 하는 서비스를\n만들어요.",
@@ -41,31 +38,6 @@
     "chapter3": "AI 기술이 발전하면서\n혼자서도 도전해볼 수 있겠다 싶었어요.\n\n기획, 디자인, 백엔드, 배포까지 —\n전부 처음이라 수많은 에러와 씨름하면서\n하나씩 배워가고 있어요.\n\n느리고 서툴지만,\n한 명이라도 만족할 수 있는 서비스를\n직접 만들어가고 있어요.",
     "chapter4Title": "지금 만들고 있는 것들",
     "chapter4": "대출 이자를 계산하려는데 광고가 먼저 나와서 답답했어요.\n전세계약 관련 법령과 판례를 직접 찾아보려니 용어가 너무 어려웠어요.\n마음이 힘든 날, 편하게 기록할 곳이 없었어요.\n\n직접 겪은 불편함에서 시작해서,\n삶에 필요한 것들을 하나씩 만들어가고 있어요."
-  },
-  "servicesPreview": {
-    "sectionLabel": "만들고 있는 서비스",
-    "viewAll": "모든 서비스 보기",
-    "planC": {
-      "name": "플랜씨",
-      "tagline": "자주 쓰는 계산, 한 곳에서",
-      "badge": "운영 중"
-    },
-    "planL": {
-      "name": "플랜엘",
-      "tagline": "법령·판례, 쉬운 말로",
-      "badge": "운영 중"
-    },
-    "planT": {
-      "name": "플랜티",
-      "tagline": "매일 마음을 돌보는 앱",
-      "badge": "개발 중"
-    },
-    "planB": {
-      "name": "플랜비",
-      "tagline": "농구 동호회 운영, 한 곳에서",
-      "badge": "운영 중"
-    },
-    "goToService": "바로 가기"
   },
   "devService": {
     "sectionLabel": "외주 개발",
@@ -123,46 +95,10 @@
   },
   "services": {
     "meta": {
-      "title": "서비스 — LifeCareLog",
-      "description": "LifeCareLog가 만들고 있는 서비스들"
+      "title": "LifeCareLog 서비스 — 마디로그",
+      "description": "마디로그는 다이어리와 시간 블록 플래너를 한곳에 담은 iPhone·iPad용 앱이에요. 스티커와 손글씨로 하루를 꾸미고 일정을 정리해요."
     },
-    "backToHome": "홈으로",
-    "headline": "만들고 있는 서비스들",
-    "subheadline": "집 자금 계산, 임대차 자료 검색, 농구 동호회 운영, 마음 기록처럼 제가 실제로 필요했던 문제를 작은 서비스로 운영하고 있어요.",
-    "vision": "지금은 4개지만, 언젠가 A부터 Z까지 — 삶의 모든 순간을 돌보는 서비스를 만들고 싶어요.",
-    "planC": {
-      "title": "플랜씨",
-      "subtitle": "금융 계산기 & 플래너",
-      "description": "보금자리론으로 집을 알아보고, 본가 이사 자금을 계산하면서 직접 쓰려고 만들었어요.\n대출 이자, 퇴직금, 연봉 실수령액처럼 자주 필요한 계산을 광고 없이 빠르게 확인하고, 시나리오 비교와 재정 플래너로 이어갈 수 있어요.",
-      "cta": "계산하러 가기",
-      "badge": "운영 중",
-      "features": "대출 이자 계산 · 퇴직금 계산 · 연봉 실수령액 · 시나리오 비교 · 재정 플래너"
-    },
-    "planL": {
-      "title": "플랜엘",
-      "subtitle": "법령·판례 정보 검색",
-      "description": "전세계약 문제로 임대차보호법과 판례를 찾아야 했을 때 직접 쓰려고 만들었어요.\n법률 자문이 아니라, 관련 법령과 판례를 빠르게 찾고 원문 링크와 핵심 쟁점을 먼저 정리해 보는 도구예요.",
-      "teaser": "AI가 법령과 판례를 검색하고, 원문 출처와 핵심 내용을 먼저 정리해요.",
-      "cta": "법령·판례 검색하기",
-      "badge": "운영 중",
-      "features": "판례 검색 · 법령 검색 · 쉬운 한국어 요약 · AI 기반 정보 정리"
-    },
-    "planT": {
-      "title": "플랜티",
-      "subtitle": "AI 마음 건강 앱",
-      "description": "오늘 기분이 어떤지, 왜 그런지 —\n말하기 어려울 때 AI가 조용히 들어줘요.\n플랜티는 마음 건강을 위한 iOS/Android 앱으로 열심히 만드는 중이에요.",
-      "platforms": "iOS · Android",
-      "badge": "개발 중",
-      "features": "감정 기록 · AI 대화 · 마음 건강 리포트 · 매일 체크인"
-    },
-    "planB": {
-      "title": "플랜비",
-      "subtitle": "농구 동호회 운영 매니저",
-      "description": "사회인 농구 동호회를 운영하면서 경기 기록, 멤버, 회비, 전술을 한곳에 모으고 싶어서 만들었어요.\n경기 쿼터별 스탯, 팀 편성, 회비 현황, 전술보드를 모바일에서 빠르게 기록하고 확인할 수 있어요.",
-      "cta": "동호회 운영하러 가기",
-      "badge": "운영 중",
-      "features": "경기 기록 · 멤버/팀 관리 · 회비 현황 · 전술보드 · 시즌 통계"
-    }
+    "headline": "LifeCareLog가 만드는 서비스"
   },
   "contact": {
     "sectionLabel": "이야기 나눠요",
@@ -204,36 +140,17 @@
     "ctaServices": "서비스 살펴보기"
   },
   "work": {
-    "sectionLabel": "만든 것들",
-    "headline": "실제로 운영 중인 서비스예요.",
-    "viewAll": "서비스 전체 보기",
-    "goToService": "서비스 보기",
-    "planC": {
-      "name": "Plan-C",
-      "tagline": "대출, 저축, 투자를 한 곳에서 계산해요.",
-      "badge": "운영 중"
-    },
-    "planL": {
-      "name": "Plan-L",
-      "tagline": "일상 속 법률 정보를 쉽게 찾아요.",
-      "badge": "운영 중"
-    },
-    "planB": {
-      "name": "Plan-B",
-      "tagline": "농구 동호회를 위한 팀 운영 도구예요.",
-      "badge": "운영 중"
+    "headline": "마디로그는 어떤 앱인가요?",
+    "madilog": {
+      "name": "마디로그",
+      "description": "마디로그는 다이어리와 시간 블록 플래너를 한곳에 담은 iPhone·iPad용 앱이에요. 스티커와 손글씨로 하루를 꾸미고 일정을 정리해요.",
+      "link": "마디로그 소개 보기"
     }
   },
   "about": {
     "sectionLabel": "About",
-    "headline": "삶을 돌보는 기록을\n만들어요.",
-    "description": "AI와 함께 혼자 만들고, 직접 운영해요. 불편한 것을 발견하면 직접 해결하는 도구를 만들어요. 복잡한 금융 계산, 어려운 법률 용어, 팀 운영의 번거로움 — 하나씩 해결하고 있어요.",
-    "stat1Number": "3",
-    "stat1Label": "운영 중인 서비스",
-    "stat2Number": "2024",
-    "stat2Label": "시작한 해",
-    "stat3Number": "100%",
-    "stat3Label": "AI 보조 개발",
+    "headline": "LifeCareLog는 어떤 곳인가요?",
+    "description": "라이프케어로그는 일상을 기록하고 정리하는 도구를 만드는 1인 개발자 브랜드예요. 지금은 다이어리와 시간 블록을 한곳에 담은 마디로그를 만들고 있어요.",
     "skills": "Next.js · React · Expo · FastAPI · Supabase · AI"
   },
   "how": {
