@@ -12,7 +12,8 @@
     "library": "資料室",
     "ariaLabel": "メインナビゲーション",
     "openMenu": "メニューを開く",
-    "closeMenu": "メニューを閉じる"
+    "closeMenu": "メニューを閉じる",
+    "language": "言語を選択"
   },
   "hero": {
     "tagline": "使いやすさを第一に、小さくても意味のある変化を",
@@ -102,8 +103,8 @@
   },
   "contact": {
     "sectionLabel": "ご相談",
-    "headline": "どんなことをお考えですか?",
-    "subheadline": "MVPのWebアプリ、管理ダッシュボード、AI検索/RAG、自動化のご相談を歓迎します。\nいただいたメッセージはすべて自分で読み、直接お返事します。",
+    "headline": "開発者に連絡する",
+    "subheadline": "マディログへのご意見や、一緒に作りたいサービスについてお聞かせください。開発者が直接読みます。",
     "ctaCoffee": "コーヒーチャットを予約",
     "ctaProject": "プロジェクトを依頼",
     "ctaMessage": "メッセージを送る",
@@ -121,7 +122,10 @@
     "errorNetwork": "問題が発生しました。少し時間をおいて、もう一度お試しください。",
     "errorEmpty": "この項目をご入力ください。",
     "errorEmail": "メールアドレスの形式が正しくないようです。",
-    "privacy": "いただいた情報はお返事のためだけに使い、第三者と共有することはありません。"
+    "privacy": "いただいた情報はお返事のためだけに使い、第三者と共有することはありません。",
+    "errorName": "お名前は2文字以上で入力してください。",
+    "errorMessageLength": "メッセージは10文字以上で入力してください。",
+    "newTab": "（新しいタブで開きます）"
   },
   "social": {
     "label": "こちらでも",
@@ -131,7 +135,11 @@
   },
   "footer": {
     "brand": "あなたの暮らしに寄り添うサービスをつくっています。",
-    "copyright": "© {year} LifeCareLog."
+    "copyright": "© {year} LifeCareLog.",
+    "terms": "利用規約",
+    "privacy": "プライバシーポリシー",
+    "navigation": "フッターメニュー",
+    "koreanOnly": "（韓国語）"
   },
   "notFound": {
     "title": "ここには何もありません。",
@@ -241,5 +249,22 @@
       "demoNotice": "デモフォーム · 保存されません"
     },
     "footerNote": "Plan-TはLifeCareLogがつくる日記サービスです。"
+  },
+  "home": {
+    "byline": "LifeCareLog · 個人開発",
+    "headline": "毎日を書き残す\n道具を作っています。",
+    "intro": "iPhone・iPad向けの日記アプリ「マディログ」を開発しています。スタンプで今日の気分を残し、時間ブロックで一日の予定を整理できます。",
+    "productLink": "マディログの紹介を見る",
+    "caption": "マディログの気分カレンダーと日記",
+    "calendarAlt": "日付ごとに気分スタンプを貼ったカレンダー",
+    "diaryAlt": "マディとコーヒーのスタンプを貼った日記の一ページ",
+    "journal": "開発者のノート",
+    "journalIntro": "小さな画面でも長い文章を読みやすくする工夫や、ボタンの言葉を選ぶ過程を書いています。",
+    "allPosts": "ブログの記事一覧",
+    "typeCategory": "フロントエンド",
+    "typeTitle": "スマートフォンで長い法律文書を読みやすくする組版",
+    "copyCategory": "プロダクトの文章",
+    "copyTitle": "有料プランの案内を書く前に考えたい3つの問い",
+    "articleLanguage": "韓国語"
   }
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://lifecarelog.co.kr'
+export const BLOG_URL = 'https://blog.lifecarelog.co.kr'
 export const MADILOG_URL = 'https://madilog.lifecarelog.co.kr/'
 export const localePrefixes = { ko: '', en: '/en', ja: '/ja' } as const
 export type SiteLocale = keyof typeof localePrefixes

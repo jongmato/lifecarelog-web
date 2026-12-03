@@ -12,7 +12,8 @@
     "library": "자료실",
     "ariaLabel": "메인 네비게이션",
     "openMenu": "메뉴 열기",
-    "closeMenu": "메뉴 닫기"
+    "closeMenu": "메뉴 닫기",
+    "language": "언어 선택"
   },
   "hero": {
     "tagline": "편함을 설계, 작지만 큰 변화",
@@ -102,8 +103,8 @@
   },
   "contact": {
     "sectionLabel": "이야기 나눠요",
-    "headline": "어떤 이야기인가요?",
-    "subheadline": "웹앱 MVP, 관리자/대시보드, AI 검색/RAG, 자동화 의뢰도 환영해요.\n직접 읽고 답장 드려요.",
+    "headline": "개발자에게 연락하기",
+    "subheadline": "마디로그에 바라는 점이나 함께 만들고 싶은 서비스가 있다면 알려주세요. 제가 직접 읽어요.",
     "ctaCoffee": "커피챗 신청하기",
     "ctaProject": "서비스 제작 의뢰",
     "ctaMessage": "메시지 보내기",
@@ -121,7 +122,10 @@
     "errorNetwork": "메시지를 보내지 못했어요. 잠시 후 다시 시도해 주세요.",
     "errorEmpty": "필드를 채워주세요.",
     "errorEmail": "이메일 형식이 올바르지 않아요. @ 기호를 포함해서 다시 확인해 주세요.",
-    "privacy": "입력하신 정보는 연락 목적으로만 사용하고, 다른 곳에 공유하지 않아요."
+    "privacy": "입력하신 정보는 연락 목적으로만 사용하고, 다른 곳에 공유하지 않아요.",
+    "errorName": "이름을 2자 이상 입력해 주세요.",
+    "errorMessageLength": "메시지를 10자 이상 입력해 주세요.",
+    "newTab": "(새 탭에서 열려요)"
   },
   "social": {
     "label": "같이 구경해요",
@@ -131,7 +135,11 @@
   },
   "footer": {
     "brand": "삶을 돌보는 서비스를 만들어요.",
-    "copyright": "© {year} LifeCareLog."
+    "copyright": "© {year} LifeCareLog.",
+    "terms": "이용약관",
+    "privacy": "개인정보 처리방침",
+    "navigation": "하단 메뉴",
+    "koreanOnly": ""
   },
   "notFound": {
     "title": "이 페이지는 없어요.",
@@ -241,5 +249,22 @@
       "demoNotice": "데모 폼 · 실제 저장 안 됨"
     },
     "footerNote": "플랜티는 LifeCareLog가 만드는 마음기록 서비스예요."
+  },
+  "home": {
+    "byline": "라이프케어로그 · 1인 개발자",
+    "headline": "하루를 기록하는\n도구를 만들어요.",
+    "intro": "마디로그는 제가 만드는 iPhone·iPad용 다이어리예요. 스티커로 오늘의 기분을 남기고, 시간 블록으로 하루 일정을 정리해요.",
+    "productLink": "마디로그 소개 보기",
+    "caption": "마디로그의 기분 달력과 다이어리",
+    "calendarAlt": "날짜마다 기분 스티커를 붙인 마디로그 달력",
+    "diaryAlt": "마디와 커피 스티커로 꾸민 ‘오늘은 맑음’ 다이어리",
+    "journal": "개발자의 작업 노트",
+    "journalIntro": "작은 화면에서 글을 어떻게 읽을지, 버튼에 어떤 말을 쓸지 고민한 과정을 적어요.",
+    "allPosts": "블로그 글 전체 보기",
+    "typeCategory": "프론트엔드",
+    "typeTitle": "모바일에서 긴 법률 문서가 읽히게 만드는 타이포그래피",
+    "copyCategory": "제품 카피",
+    "copyTitle": "넛지와 다크패턴 사이, 유료 안내 문구 전 묻는 3가지 질문",
+    "articleLanguage": "한국어"
   }
 }

@@ -12,7 +12,8 @@
     "library": "Library",
     "ariaLabel": "Main navigation",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "language": "Select language"
   },
   "hero": {
     "tagline": "Designed to be simple — small changes that matter",
@@ -102,8 +103,8 @@
   },
   "contact": {
     "sectionLabel": "Let's talk",
-    "headline": "What's on your mind?",
-    "subheadline": "MVP web apps, admin dashboards, AI search/RAG, and automation projects are welcome.\nI read every message and reply personally.",
+    "headline": "Get in touch",
+    "subheadline": "Have a suggestion for Madilog or a project in mind? Your message comes straight to me.",
     "ctaCoffee": "Book a coffee chat",
     "ctaProject": "Request a project",
     "ctaMessage": "Send a message",
@@ -121,7 +122,10 @@
     "errorNetwork": "Something went wrong. Please try again in a moment.",
     "errorEmpty": "Please fill in this field.",
     "errorEmail": "That doesn't look like a valid email address.",
-    "privacy": "Your information is only used to respond to you and is never shared."
+    "privacy": "Your information is only used to respond to you and is never shared.",
+    "errorName": "Enter at least 2 characters for your name.",
+    "errorMessageLength": "Write at least 10 characters in your message.",
+    "newTab": "(opens in a new tab)"
   },
   "social": {
     "label": "Find me here",
@@ -131,7 +135,11 @@
   },
   "footer": {
     "brand": "Building services that care for your life.",
-    "copyright": "© {year} LifeCareLog."
+    "copyright": "© {year} LifeCareLog.",
+    "terms": "Terms of service",
+    "privacy": "Privacy policy",
+    "navigation": "Footer links",
+    "koreanOnly": " (KO)"
   },
   "notFound": {
     "title": "Nothing here.",
@@ -241,5 +249,22 @@
       "demoNotice": "Demo form · not stored"
     },
     "footerNote": "Plan-T is a journaling service made by LifeCareLog."
+  },
+  "home": {
+    "byline": "LifeCareLog · Solo developer",
+    "headline": "Tools for keeping\na daily journal.",
+    "intro": "I’m building Madilog, a diary for iPhone and iPad. Mark a mood with a sticker, then lay out your day in time blocks.",
+    "productLink": "Explore Madilog",
+    "caption": "Inside Madilog’s calendar and diary",
+    "calendarAlt": "A Madilog calendar with mood stickers on individual dates",
+    "diaryAlt": "A diary page decorated with Madi and a coffee sticker",
+    "journal": "Developer’s notebook",
+    "journalIntro": "Notes on making long reads work on small screens and choosing the words that go on a button.",
+    "allPosts": "All blog posts",
+    "typeCategory": "Frontend",
+    "typeTitle": "Typography for reading long legal documents on a phone",
+    "copyCategory": "Product writing",
+    "copyTitle": "Three questions to ask before writing a paywall",
+    "articleLanguage": "in Korean"
   }
 }

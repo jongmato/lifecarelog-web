@@ -1,6 +1,6 @@
 'use client'
 
-import { useLocale } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import { usePathname, useRouter } from '@/i18n/navigation'
 import { routing } from '@/i18n/routing'
 import { cn } from '@/lib/utils'
@@ -12,6 +12,7 @@ const LOCALE_LABELS: Record<string, { short: string; aria: string }> = {
 }
 
 export function LocaleSwitcher() {
+  const t = useTranslations('nav')
   const locale = useLocale()
   const pathname = usePathname()
   const router = useRouter()
@@ -22,20 +23,20 @@ export function LocaleSwitcher() {
 
   return (
     <div
-      className="flex items-center gap-0.5 rounded-lg border border-border p-0.5"
+      className="flex items-center rounded-lg border border-border"
       role="group"
-      aria-label="언어 선택"
+      aria-label={t('language')}
     >
       {routing.locales.map((loc) => (
         <button
           key={loc}
           onClick={() => handleSwitch(loc)}
           className={cn(
-            'min-h-[36px] min-w-[36px] px-2.5 py-1 rounded-md',
-            'font-sans text-xs font-medium transition-colors duration-150',
+            'min-h-11 min-w-11 px-2 py-1 rounded-md',
+            'font-sans text-sm transition-colors duration-150',
             'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
             locale === loc
-              ? 'bg-primary text-primary-foreground'
+              ? 'bg-surface-2 text-fg font-semibold'
               : 'text-muted-foreground hover:text-foreground hover:bg-muted'
           )}
           aria-pressed={locale === loc}
