@@ -8,6 +8,7 @@ import blogSnapshot from '@/lib/blog-feed-snapshot.json'
 import { HeroSection } from './hero-section'
 import { ContactSectionV2 } from './sections/contact-section-v2'
 import { ProductCard } from './product-card'
+import { WorkshopProcess } from './workshop-process'
 
 const channels = [
   { name: 'Tistory', href: 'https://jongmato.tistory.com/', key: 'tistory' },
@@ -39,7 +40,7 @@ export async function LandingPage() {
   const { featured, more, all } = selectPortfolio()
 
   return (
-    <main id="main-content" lang={locale} className="mx-auto w-full max-w-[1168px] flex-1 px-4 py-8 sm:px-6 lg:py-12 [&:lang(ja)]:break-normal">
+    <main id="main-content" lang={locale} className="mx-auto w-full max-w-[1168px] flex-1 px-[16px] py-8 sm:px-[24px] lg:py-12 [&:lang(ja)]:break-normal">
       <HeroSection />
       <section id="about" aria-labelledby="story-title" className="scroll-mt-24 py-16 lg:py-24">
         <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
@@ -104,6 +105,7 @@ export async function LandingPage() {
           </ul>
         </div>
       </section>
+      <WorkshopProcess />
       <section id="dev-log" aria-labelledby="journal-title" className="grid gap-8 border-t py-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16 lg:py-24">
         <div>
           <h2 id="journal-title" className="text-2xl font-semibold tracking-tight lg:text-[32px]">{t('journal')}</h2>
