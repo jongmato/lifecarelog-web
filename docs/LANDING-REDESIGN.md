@@ -56,12 +56,12 @@
 추가 관찰: [배기영](https://portfolio-2026-tau-five.vercel.app/), [Form Follows Function](https://fff.cmiscm.com/), [Rauno](https://rauno.me/), [Bruno Simon](https://bruno-simon.com/), [Lusion](https://lusion.co/)은 로딩/부분 렌더에 한해 관찰했고 완성 화면을 근거로 구현을 주장하지 않는다. 공개 Threads에서는 [개인이 만들고 싶은 세계에서 출발한 소개](https://www.threads.com/@watch.newage/post/Dgi2DHiE8pB), [작업 중 QA와 실제 앱을 공개한 사례](https://www.threads.com/@hantoldyou/post/Df4aSz5n1nj)를 관찰하여 실물과 과정 중심의 자기소개 방향을 유지했다.
 
 - AC-CONTACT: 모든 언어의 헤더 연락하기에서 본문으로 이동. `support@lifecarelog.co.kr` 직접 메일 링크, 기존 문의 다이얼로그와 Cal.com 30분 커피챗 연결 유지. 실제 메일 발송·예약 생성 없음.
-- 검증: KO/EN/JA × 390/768/1024/1440px 12개 조합 넘침 0, 모바일 메뉴 버튼 44px, 문의 빈 항목 3개 검증·Escape 및 버튼 포커스 복귀 확인. reduced-motion 시 제품 애니메이션 없음. Cal.com 실제 페이지에서 원종현·커피챗·30분·Google Meet 확인. typecheck/lint/13 tests/build/5개 파일 T0–T8 검사 통과. 독립 리뷰 추가 P1/P2 0건.
+- 검증: KO/EN/JA × 390/768/1024/1440px 12개 조합 넘침 0, 모바일 메뉴 버튼 44px, 문의 빈 항목 3개 검증·Escape 및 버튼 포커스 복귀 확인. reduced-motion 시 제품 애니메이션 없음. Cal.com 실제 페이지에서 운영자·커피챗·30분·Google Meet 확인. typecheck/lint/13 tests/build/5개 파일 T0–T8 검사 통과. 독립 리뷰 추가 P1/P2 0건.
 - 실제 캡처: `docs/preview/2026-12-05-creative/ko-light-full-{390,1440}.png`, `ko-full-{390,1440}.png` (dark), `ko-light-contact-{390,1440}.png`, `ko-contact-{390,1440}.png`, `ko-dialog-{390,1440}.png`. 참고 화면의 비교 시트: `references-0.png`~`references-2.png`. 제작용 원본 고해상도 히어로 결정 대기, 사용자 승인 전 운영 반영 없음.
 
 ## 2026-12-05 브랜드 소개 방향 정정
 
-대표 요청에 따라 네 친구 소개 대신 브랜드의 미션·비전, 원종현 개발자의 시작 계기와 개발 경험, 실제 제품 마디로그, 검토 중인 제품 방향, 개발 블로그와 티스토리·SNS를 중심으로 구성한다. 원본 하루주머니는 브랜드 시각 자산으로 사용한다. 제품 후보를 출시로 표현하지 않는다.
+대표 요청에 따라 네 친구 소개 대신 브랜드의 미션·비전, 1인 개발자의 시작 계기와 개발 경험, 실제 제품 마디로그, 검토 중인 제품 방향, 개발 블로그와 티스토리·SNS를 중심으로 구성한다. 원본 하루주머니는 브랜드 시각 자산으로 사용한다. 제품 후보를 출시로 표현하지 않는다.
 
 - AC-BRAND1: KO/EN/JA 홈에 창업자·왜 개발하는지·비전·제품·향후 탐색 방향·채널이 있고 네 친구 소개가 없다.
 - AC-BRAND2: 마디로그, 자사 개발 블로그, 티스토리, Instagram, Threads, X, GitHub로 실제 링크가 연결된다.

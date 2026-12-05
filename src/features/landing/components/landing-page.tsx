@@ -46,7 +46,7 @@ export async function LandingPage() {
           <div>
             <p className="text-sm text-fg-muted">{t('founderLabel')}</p>
             <h2 id="story-title" className="mt-4 whitespace-pre-line text-2xl font-semibold leading-tight tracking-tight lg:text-[32px]">{t('storyTitle')}</h2>
-            <p className="mt-6 text-sm font-semibold">{t('founderName')}</p>
+            <p className="mt-6 text-sm font-semibold">{t('makerRole')}</p>
           </div>
           <div className="space-y-6 text-base leading-7 text-fg-muted lg:text-lg">
             <p>{t('story')}</p>
