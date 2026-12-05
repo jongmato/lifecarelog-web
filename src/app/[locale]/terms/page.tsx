@@ -1,16 +1,23 @@
 import type { Metadata } from 'next'
+import type { SiteLocale } from '@/lib/site-metadata'
+import { OriginalDocumentNotice, originalDocumentMetadata } from '@/shared/components/states/original-document-notice'
 
-export const metadata: Metadata = {
+const metadata: Metadata = {
   alternates: { canonical: '/terms' },
   title: '이용약관 — LifeCareLog',
   description: 'LifeCareLog 서비스 이용약관',
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: SiteLocale }> }) {
+  return originalDocumentMetadata((await params).locale, 'terms', metadata)
 }
 
 export default function TermsPage() {
   const effectiveDate = '2026년 5월 14일'
 
   return (
-    <main className="max-w-[720px] mx-auto px-4 sm:px-6 py-16 sm:py-24">
+    <main id="main-content" lang="ko" className="w-full min-w-0 max-w-[720px] mx-auto px-4 sm:px-6 py-16 sm:py-24">
+      <OriginalDocumentNotice document="terms" />
       {/* 본 초안은 2025.4.21 개인정보 처리방침 작성지침 및 공정거래위원회 전자상거래 표준약관 구조를 참고했으나, 개별 서비스 특성에 따른 법률 검토가 필요합니다. */}
       <h1 className="text-2xl sm:text-3xl font-bold text-foreground mb-2">
         이용약관

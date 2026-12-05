@@ -320,5 +320,29 @@
     "feedbackLink": "일상의 작은 불편, 작업실에 제안하기",
     "productQuickLink": "제품 보기",
     "secretTip": "기록은 거창하지 않아도 돼요. 오늘의 한 마디부터 시작해요."
+  },
+  "states": {
+    "notFoundTitle": "이 페이지는 주머니에 없어요.",
+    "notFoundDescription": "찾으시는 페이지가 이동했거나 주소가 달라졌을 수 있어요.",
+    "notFoundRecovery": "홈에서 다른 이야기를 만나 보세요.",
+    "errorLabel": "잠시 오류가 생겼어요",
+    "errorTitle": "잠깐, 불을 다시 켤게요.",
+    "errorDescription": "페이지를 불러오는 중 문제가 생겼어요.",
+    "errorRecovery": "잠시 후 다시 시도해 주세요.",
+    "home": "홈으로 돌아가기",
+    "retry": "다시 시도하기",
+    "loading": "작은 한 걸음씩 준비하고 있어요."
+  },
+  "documentLocale": {
+    "label": "원문 안내",
+    "libraryTitle": "자료실",
+    "articleTitle": "블로그 초안 프롬프트",
+    "pricingTitle": "제작 요금",
+    "termsTitle": "이용약관",
+    "privacyTitle": "개인정보 처리방침",
+    "description": "아래 내용은 한국어 원문이에요.",
+    "legalNotice": "아래 한국어 원문이 적용돼요.",
+    "originalLink": "한국어 원문 보기",
+    "contact": "이메일 문의"
   }
 }
