@@ -1,18 +1,21 @@
 {
   "meta": {
-    "title": "LifeCareLog — 毎日の記録をつくる個人開発ブランド",
-    "description": "LifeCareLogは、日々の記録や予定の整理に役立つツールをつくる個人開発ブランドです。iPhone・iPad向けの手帳アプリMadilogをご紹介します。"
+    "title": "LifeCareLog | 個人開発者のソフトウェア工房",
+    "description": "Jonghyeon Wonが運営する個人開発ブランドLifeCareLog。iPhone・iPadの日記と手帳、Madilogや開発記録を紹介します。"
   },
   "nav": {
     "services": "サービス",
-    "about": "ストーリー",
+    "about": "紹介",
     "contact": "お問い合わせ",
     "pricing": "料金",
     "blog": "ブログ",
     "library": "資料室",
     "ariaLabel": "メインナビゲーション",
     "openMenu": "メニューを開く",
-    "closeMenu": "メニューを閉じる"
+    "closeMenu": "メニューを閉じる",
+    "language": "言語を選択",
+    "devLog": "開発記録",
+    "projects": "プロジェクト"
   },
   "hero": {
     "tagline": "使いやすさを第一に、小さくても意味のある変化を",
@@ -95,15 +98,15 @@
   },
   "services": {
     "meta": {
-      "title": "LifeCareLogのサービス — Madilog",
-      "description": "Madilogは、日記とタイムブロック式の手帳をひとつにしたiPhone・iPad向けアプリです。シールや手書きで毎日を飾り、予定を整理できます。"
+      "title": "LifeCareLogの製品 | 個人開発ブランド",
+      "description": "LifeCareLogの製品をご覧ください。iPhone・iPadの日記とタイムブロック式手帳、Madilogを紹介します。"
     },
     "headline": "LifeCareLogのサービス"
   },
   "contact": {
     "sectionLabel": "ご相談",
-    "headline": "どんなことをお考えですか?",
-    "subheadline": "MVPのWebアプリ、管理ダッシュボード、AI検索/RAG、自動化のご相談を歓迎します。\nいただいたメッセージはすべて自分で読み、直接お返事します。",
+    "headline": "開発者に連絡する",
+    "subheadline": "製品へのご要望や一緒に作りたいサービスがあれば教えてください。私が直接読みます。",
     "ctaCoffee": "コーヒーチャットを予約",
     "ctaProject": "プロジェクトを依頼",
     "ctaMessage": "メッセージを送る",
@@ -121,7 +124,10 @@
     "errorNetwork": "問題が発生しました。少し時間をおいて、もう一度お試しください。",
     "errorEmpty": "この項目をご入力ください。",
     "errorEmail": "メールアドレスの形式が正しくないようです。",
-    "privacy": "いただいた情報はお返事のためだけに使い、第三者と共有することはありません。"
+    "privacy": "いただいた情報はお返事のためだけに使い、第三者と共有することはありません。",
+    "errorName": "お名前は2文字以上で入力してください。",
+    "errorMessageLength": "メッセージは10文字以上で入力してください。",
+    "newTab": "（新しいタブで開きます）"
   },
   "social": {
     "label": "こちらでも",
@@ -130,8 +136,12 @@
     "threads": "つながりましょう"
   },
   "footer": {
-    "brand": "あなたの暮らしに寄り添うサービスをつくっています。",
-    "copyright": "© {year} LifeCareLog."
+    "brand": "一人で作る、毎日に寄り添うソフトウェア。",
+    "copyright": "© {year} LifeCareLog.",
+    "terms": "利用規約",
+    "privacy": "プライバシーポリシー",
+    "navigation": "フッターメニュー",
+    "koreanOnly": "（韓国語）"
   },
   "notFound": {
     "title": "ここには何もありません。",
@@ -140,12 +150,19 @@
     "ctaServices": "サービスを見る"
   },
   "work": {
-    "headline": "Madilogはどんなアプリですか？",
+    "headline": "日々の暮らしのための小さな道具",
     "madilog": {
-      "name": "Madilog",
-      "description": "Madilogは、日記とタイムブロック式の手帳をひとつにしたiPhone・iPad向けアプリです。シールや手書きで毎日を飾り、予定を整理できます。",
-      "link": "Madilogの紹介を見る"
-    }
+      "name": "マディログ Madilog",
+      "description": "iPhone・iPad向けの日記アプリです。スタンプや手書きで日記を飾り、時間ブロックと気分カレンダーで一日を振り返れます。",
+      "link": "Madilogの紹介を見る",
+      "tagline": "一日を、小さなひとことで。",
+      "category": "日々の記録",
+      "diaryAlt": "スタンプで飾ったマディログの日記の例",
+      "calendarAlt": "マディログの気分カレンダー"
+    },
+    "site_live": "紹介サイト公開中",
+    "app_live": "アプリ公開中",
+    "empty": "公開中の製品はまだありません。"
   },
   "about": {
     "sectionLabel": "About",
@@ -241,5 +258,48 @@
       "demoNotice": "デモフォーム · 保存されません"
     },
     "footerNote": "Plan-TはLifeCareLogがつくる日記サービスです。"
+  },
+  "home": {
+    "byline": "LifeCareLog · 라이프케어로그",
+    "headline": "小さなことから、\nよりよい毎日へ。",
+    "intro": "LifeCareLogはJonghyeon Wonが運営する個人開発ブランドです。日々の困りごとに気づき、やさしく使える道具を作っています。",
+    "heroAlt": "作業机で太陽の玉を抱える紙の家、Day Pocket",
+    "storyTitle": "一人でも必要とする\nサービスを作りたい。",
+    "story": "フロントエンド開発者として投資、車、会計、教育などのサービスを作ってきました。小さな機能でも、誰かの一日を楽にできると感じました。",
+    "projects": "作っているプロダクト",
+    "projectsIntro": "日々の困りごとを一つずつ道具にしていきます。",
+    "journal": "作る過程も記録する。",
+    "journalIntro": "見つけた課題、考えたこと、作る中で学んだことを開発ブログに残しています。",
+    "allPosts": "開発記録一覧",
+    "articleLanguage": "韓国語",
+    "aboutLink": "LifeCareLogについて",
+    "founderLabel": "作る人",
+    "founderName": "Jonghyeon Won · 個人開発者",
+    "turningPoint": "自分が日々感じる不便を、自分の手で最初から最後まで解決したいと思い、LifeCareLogを始めました。企画、デザイン、開発、運営を一人で学びながら、小さな道具を作っています。",
+    "visionLabel": "目指していること",
+    "visionTitle": "誰もが自分の一日を大切にできるように。",
+    "vision": "LifeCareLogには、日々を記録しながら暮らしを大切にするという意味を込めています。小さな不便を減らし、大切なことに時間を使える毎日を目指しています。",
+    "usefulTitle": "本当に必要なものを作る。",
+    "usefulBody": "日々の困りごとと利用者の声から始めます。",
+    "kindTitle": "誰にもわかりやすく、やさしく。",
+    "kindBody": "技術に詳しくなくても使いやすい体験を考えます。",
+    "responsibleTitle": "作ったものに責任を持つ。",
+    "responsibleBody": "プライバシーと信頼を大切にし、必要な改善を続けていきます。",
+    "futureTitle": "これから探求すること",
+    "futureIntro": "これから深く考えたい日々の課題です。アイデアを検証し、必要な道具から作っていきます。",
+    "sharedLifeTitle": "一緒に暮らす毎日",
+    "sharedLifeBody": "家族で予定、家事、生活費を共有する体験。",
+    "growthTitle": "成長の瞬間を記録する",
+    "growthBody": "子どもの成長と日常を、親が負担なく記録できる体験。",
+    "smallBusinessTitle": "小さなビジネスの仕事",
+    "smallBusinessBody": "個人の販売者が商品、費用、精算を整理できる道具。",
+    "channelsTitle": "他の場所でも会いましょう。",
+    "channelsIntro": "製品のお知らせ、開発の日々、考えたことを各チャンネルで発信します。",
+    "tistory": "開発日記と技術ノート（韓国語）",
+    "instagram": "製品のお知らせと日常",
+    "threads": "開発の過程と考え",
+    "x": "開発や製品の話",
+    "github": "コードとプロジェクト",
+    "allProducts": "すべての製品を見る"
   }
 }

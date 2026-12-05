@@ -1,18 +1,21 @@
 {
   "meta": {
-    "title": "LifeCareLog — Independent developer of everyday tools",
-    "description": "LifeCareLog builds tools to record and organize everyday life. Explore Madilog, a journal and planner for iPhone and iPad."
+    "title": "LifeCareLog | Independent Software Studio",
+    "description": "LifeCareLog is an independent software studio by Jonghyeon Won. Explore Madilog, a diary and planner for iPhone and iPad, and the developer’s journal."
   },
   "nav": {
     "services": "Services",
-    "about": "Story",
+    "about": "About",
     "contact": "Contact",
     "pricing": "Pricing",
     "blog": "Blog",
     "library": "Library",
     "ariaLabel": "Main navigation",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "language": "Select language",
+    "devLog": "Dev Log",
+    "projects": "Projects"
   },
   "hero": {
     "tagline": "Designed to be simple — small changes that matter",
@@ -95,15 +98,15 @@
   },
   "services": {
     "meta": {
-      "title": "LifeCareLog products — Madilog",
-      "description": "Madilog combines a journal and a time-block planner for iPhone and iPad. Decorate your day with stickers and handwriting, and organize your schedule."
+      "title": "Products by LifeCareLog | Independent Software Studio",
+      "description": "Explore products by LifeCareLog, including Madilog, a diary and time-block planner for iPhone and iPad."
     },
     "headline": "Products by LifeCareLog"
   },
   "contact": {
     "sectionLabel": "Let's talk",
-    "headline": "What's on your mind?",
-    "subheadline": "MVP web apps, admin dashboards, AI search/RAG, and automation projects are welcome.\nI read every message and reply personally.",
+    "headline": "Get in touch",
+    "subheadline": "Have ideas for a product or something we could build together? Tell me about it. I read every message.",
     "ctaCoffee": "Book a coffee chat",
     "ctaProject": "Request a project",
     "ctaMessage": "Send a message",
@@ -121,7 +124,10 @@
     "errorNetwork": "Something went wrong. Please try again in a moment.",
     "errorEmpty": "Please fill in this field.",
     "errorEmail": "That doesn't look like a valid email address.",
-    "privacy": "Your information is only used to respond to you and is never shared."
+    "privacy": "Your information is only used to respond to you and is never shared.",
+    "errorName": "Enter at least 2 characters for your name.",
+    "errorMessageLength": "Write at least 10 characters in your message.",
+    "newTab": "(opens in a new tab)"
   },
   "social": {
     "label": "Find me here",
@@ -130,8 +136,12 @@
     "threads": "Let's connect"
   },
   "footer": {
-    "brand": "Building services that care for your life.",
-    "copyright": "© {year} LifeCareLog."
+    "brand": "Indie software by one maker for a more intentional everyday life.",
+    "copyright": "© {year} LifeCareLog.",
+    "terms": "Terms of service",
+    "privacy": "Privacy policy",
+    "navigation": "Footer links",
+    "koreanOnly": " (KO)"
   },
   "notFound": {
     "title": "Nothing here.",
@@ -140,12 +150,19 @@
     "ctaServices": "Browse services"
   },
   "work": {
-    "headline": "What is Madilog?",
+    "headline": "Small tools for everyday life",
     "madilog": {
       "name": "Madilog",
-      "description": "Madilog combines a journal and a time-block planner for iPhone and iPad. Decorate your day with stickers and handwriting, and organize your schedule.",
-      "link": "Explore Madilog"
-    }
+      "description": "A diary for iPhone and iPad, with stickers, handwriting, time blocks, and a mood calendar to help you reflect on the day.",
+      "link": "Explore Madilog",
+      "tagline": "Record every day, one little moment at a time.",
+      "category": "Daily journaling",
+      "diaryAlt": "A Madilog diary decorated with stickers",
+      "calendarAlt": "The mood calendar in Madilog"
+    },
+    "site_live": "Product site live",
+    "app_live": "App available",
+    "empty": "No public products yet."
   },
   "about": {
     "sectionLabel": "About",
@@ -241,5 +258,48 @@
       "demoNotice": "Demo form · not stored"
     },
     "footerNote": "Plan-T is a journaling service made by LifeCareLog."
+  },
+  "home": {
+    "byline": "LifeCareLog · 라이프케어로그",
+    "headline": "Small things,\nbetter days.",
+    "intro": "LifeCareLog is an independent software studio by Jonghyeon Won. I build useful, friendly tools for the little problems in everyday life.",
+    "heroAlt": "Day Pocket, a little paper house holding a sun orb at a workshop desk",
+    "storyTitle": "Building for someone\nwho needs it.",
+    "story": "As a frontend developer, I worked on investment platforms, automotive services, accounting systems, and educational tools. Those experiences taught me that even a small feature can make someone’s day easier.",
+    "projects": "Products I’m building",
+    "projectsIntro": "Turning real everyday problems into useful tools, one by one.",
+    "journal": "Building in public",
+    "journalIntro": "I write about the problems I find, the decisions I make, and what I learn while building.",
+    "allPosts": "All dev logs",
+    "articleLanguage": "in Korean",
+    "aboutLink": "Our story",
+    "founderLabel": "Meet the maker",
+    "founderName": "Jonghyeon Won · Independent developer",
+    "turningPoint": "I wanted to solve the everyday problems I encountered myself, from start to finish. That is how LifeCareLog began. I now learn, design, develop, and operate useful little tools on my own.",
+    "visionLabel": "Our vision",
+    "visionTitle": "A world where everyone can care for their own day.",
+    "vision": "LifeCareLog is about caring for life through everyday records. I hope to ease small daily frustrations and give people more time and attention for the things that matter to them.",
+    "usefulTitle": "Make what people need.",
+    "usefulBody": "Start with everyday problems and listen to the people who experience them.",
+    "kindTitle": "Keep it gentle and accessible.",
+    "kindBody": "Design experiences that are easy to understand, even for people less familiar with technology.",
+    "responsibleTitle": "Care for what I build.",
+    "responsibleBody": "Respect privacy and trust, and keep improving the tools people rely on.",
+    "futureTitle": "What I’m exploring next",
+    "futureIntro": "These are everyday problems I want to explore further. I’ll validate the ideas and build the tools people need.",
+    "sharedLifeTitle": "Life together",
+    "sharedLifeBody": "Sharing schedules, household tasks, and budgets with family.",
+    "growthTitle": "Recording the moments of growth",
+    "growthBody": "Helping parents record a child’s growth and daily life without extra pressure.",
+    "smallBusinessTitle": "Running a small business",
+    "smallBusinessBody": "Tools for independent sellers to organize products, costs, and settlements.",
+    "channelsTitle": "Find me elsewhere",
+    "channelsIntro": "Follow product news, development notes, and everyday thoughts.",
+    "tistory": "Development journal and technical notes (Korean)",
+    "instagram": "Product news and everyday moments",
+    "threads": "Work in progress and thoughts",
+    "x": "Development and product updates",
+    "github": "Code and projects",
+    "allProducts": "Explore all products"
   }
 }

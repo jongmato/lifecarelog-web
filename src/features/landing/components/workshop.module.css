@@ -1,0 +1,60 @@
+.heroPicture {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 380px;
+}
+
+.productScene {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  align-items: center;
+  gap: 16px;
+  overflow: hidden;
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--bg);
+}
+
+.diary,
+.calendar {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.diary {
+  transform: rotate(-4deg);
+}
+
+.calendar {
+  transform: rotate(4deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .diary {
+      animation: diary-open 1s linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 55%;
+    }
+
+    .calendar {
+      animation: calendar-open 1s linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 55%;
+    }
+  }
+}
+
+@keyframes diary-open {
+  from { transform: translateX(8%) rotate(-10deg) }
+  to { transform: rotate(-4deg) }
+}
+
+@keyframes calendar-open {
+  from { transform: translateX(-8%) rotate(10deg) }
+  to { transform: rotate(4deg) }
+}

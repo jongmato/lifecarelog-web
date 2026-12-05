@@ -77,13 +77,11 @@ export function ContactDialog({ open, onClose }: ContactDialogProps) {
       cancelAnimationFrame(frame)
       document.removeEventListener('keydown', handleKeyDown)
       document.body.style.overflow = ''
-      // Restore focus to the trigger element when dialog closes
-      previousFocusRef.current?.focus()
     }
   }, [open, handleKeyDown])
 
   return (
-    <AnimatePresence>
+    <AnimatePresence onExitComplete={() => previousFocusRef.current?.focus()}>
       {open && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
           {/* Backdrop — frosted glass */}

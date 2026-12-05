@@ -1,5 +1,100 @@
 # LifeCareLog 랜딩페이지 전면 재설계 스펙
 
+## 2026-12-05 제품 포트폴리오 확장 + SEO/GEO/AEO (최신)
+
+### 공개 레퍼런스 → 적용
+
+2026-12-05 공식 페이지에서 브랜드/제품 동선을 비교했다. 디자인 전체를 복제하지 않고 정보 구조만 참고한다.
+
+| 사례 | 관찰 | LifeCareLog 적용 |
+|---|---|---|
+| [Readdle](https://readdle.com/) | 공통 생산성 목표, 앱별 독립 링크, 제품 전체 목록 | 브랜드 영역과 제품 카탈로그 분리 |
+| [Flexibits](https://flexibits.com/) | 앱별 가치·공통 제작 철학·제품 관련 블로그 | 제품 카드의 분야/한 줄 가치/공식 링크 |
+| [Sindre Sorhus](https://sindresorhus.com/apps) | 많은 앱을 Featured와 More로 나누고 필터·검색 제공 | 대표 1개 + 홈 최대 3개 + 전체 목록. 필터는 실물 8~10개 이상에서 실제 필요 확인 후 |
+| [37signals](https://37signals.com/) | 독립 제품과 철학을 별개 진입으로 제공 | 창업자·비전 우선, 각 제품은 자기 도메인 유지 |
+| [Panic](https://www.panic.com/) | 앱/게임/기기처럼 서로 다른 사업을 한 브랜드 아래 구분 | 향후 제품 분야별 확장 가능성, 억지 교차판매 없음 |
+| [Marc Lou](https://marclou.com/) | 창업자 이야기에서 실제 제품으로 연결 | 개발자의 이야기·실제 제품만, 검증되지 않은 실적 수치 제외 |
+| [당근](https://about.daangn.com/), [토스](https://toss.im/company) | 비전과 생활의 변화, 서비스/그룹 진입 분리 | 브랜드가 해결할 문제와 서비스 목록을 구분 |
+| [오늘의집](https://www.bucketplace.com/), [우아한형제들](https://www.woowahan.com/) | 삶의 목표·서비스와 연혁/기술 기록 | 생활 중심 목표, 개발 기록과 교류 경로 유지 |
+| [Things](https://culturedcode.com/things/) | 제품 실제 화면과 기능 중심 | 원래 마디로그 다이어리/달력 쇼케이스 유지 |
+
+### 토론과 결정
+
+- Codex 초안: 코드 기반 제품 카탈로그 하나, 공개 제품만 홈·전체 제품·푸터·기계 판독용 목록에 연결, 브랜드 UI는 유지.
+- Claude 독립 반대 의견: 사이트 공개와 앱 출시의 상태 분리, 앱이 실제 출시되지 않았다면 SoftwareApplication/offers/rating 제외, 가짜 필터·Coming Soon 자리표시자 금지, 기존 메타·법적 경로 보호. 적용: `site_live | app_live | draft`, 서비스 목록 `Thing`/다제품 ItemList, 현재 공개 소개는 마디로그 1개만. 추가 제품은 제한된 요약 카드 영역, 필터 미구현. 전체 제품 링크는 현재도 탐색 경로로 유지.
+- Google [AI 검색 가이드](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide): 특수 GEO markup이나 llms.txt가 Google 순위를 높이는 것은 아니다. 사용자와 봇에게 같은 사실이 보이도록 브랜드 이름/창업자/제품 설명을 명료하게 했고 canonical·hreflang·sitemap·robots 정책, [네이버 소유 확인](https://searchadvisor.naver.com/guide/seo-basic-intro)을 보존한다. [Organization schema](https://developers.google.com/search/docs/appearance/structured-data/organization)의 URL·로고·검증된 프로필 및 창업자 연결을 사용한다. llms.txt는 이를 지원하는 소비자를 위한 보조 문서이며 카탈로그에서 생성한다.
+- OG: 1200×630, 공식 로고 512×512 원본 픽셀 그대로 합성. 시그니처 배경, 브랜드명·태그라인·도메인. 원본 캐릭터 새 생성 없음. 히어로는 원본 380px 이하.
+
+### AC
+
+1. 카탈로그 공개 항목 0/1/2/12개+draft 테스트, 홈 대표 1+최대 3, `/services` 전체, 실제 제품 한 개만 현재 공개.
+2. 모든 제품의 KO/EN/JA 카피 확인, `site_live`는 앱 출시가 아니다. SEO 링크와 llms 및 JSON-LD는 같은 공개 목록 사용.
+3. 기존 법적 문서·소유 확인·canonical·hreflang·sitemap 및 연락하기(직접 메일·폼·커피챗), 모바일/다크/라이트 보존.
+4. 운영과 동일한 OpenNext Cloudflare 빌드·bundle 검사, 브라우저/HTTP QA, 교차모델 리뷰 후 코드 SHA 배포와 운영 응답 확인. 실제 메일/예약은 생성하지 않는다.
+
+### 검증 결과 (로컬 최종 번들)
+
+- RED→GREEN 카탈로그 테스트, 19개 전체 테스트 통과. Typecheck/Lint, 9개 변경 파일 T0–T8, OpenNext Cloudflare build와 배포 번들 dry-run 통과. 생성된 .wrangler 프리뷰 빌드 산출물이 실행 중 ESLint에 잡혔으나 종료 후 기존 lint 명령 재실행으로 통과.
+- 실제 Worker: 390/1440px × KO/EN/JA × home/services 12개 렌더, overflow 0, canonical/hreflang·x-default·Naver verification·OG 1200×630·JSON-LD parsing, 공개 제품 링크, 모바일 제품→전체 제품·라이트/다크·문의 빈 입력 검증·Escape focus 복귀 통과. `/robots.txt`, `/sitemap.xml`, `/llms.txt`, OG와 favicon, 기존 가격·자료실·약관 및 개인정보 13개 URL 모두 HTTP 200. 커피챗과 마디로그·지원·개발 블로그 공개 URL HTTP 200.
+- 자료: `docs/preview/2026-12-05-portfolio/ko-home-{390,1440}-full.png`, `ko-services-{390,1440}-full.png`, `ko-alternate-theme-1440.png`, `public/og-image.png`.
+- 독립 Codex 코드 검토 P1/P2 0건(최종 전체 제품 레이아웃 변경 포함). Claude는 설계 토론 완료. 외부 Claude로 staged source diff 전체 전송은 자동 보안 검토에서 별도 명시 승인 요구, 최종 코드 리뷰 영수증/커밋/운영 배포 보류. 직전 원격 main e93b667, 확인된 직전 운영 배포 SHA 6d1e555 (Actions run 47124056051). 다른 작업 트리나 브랜치 변경 없음.
+- 작업용 Ego 공간 14 종료, 로컬 Worker 프리뷰 종료 및 3382 포트 해제.
+
+## 2026-12-05 창의적 레퍼런스 추가 및 교류 동선 복원 (최신)
+
+18개 공개 사이트를 추가로 열고 실제 브라우저 화면과 문구를 비교했다. 로딩 화면만 확인된 경우 시각 분석에서 제외했다. 단순 복제 대신 창업자 서사·제품 증거·읽기와 교류를 LifeCareLog의 원본 Little Workshop 자산에 적용했다.
+
+| 레퍼런스 | 관찰 | 적용 |
+|---|---|---|
+| [Eclaum](https://eclaum.com/), [YENYCALL](https://yenycall.github.io/smj.portfolio/) | 강한 제목 대비, 작업물이 주인공인 배치 | 브랜드 타이포와 원본 제품 화면을 중심으로 정돈 |
+| [유시온](https://portfolio.sionly.one/), [Good Enough](https://goodenough.us/) | 제작자를 앞세운 직접적인 소개와 교류 링크 | 창업자 서사, 문의·직접 이메일·커피챗 복원 |
+| [Maggie Appleton](https://maggieappleton.com/), [Josh Comeau](https://www.joshwcomeau.com/) | 편집물 같은 글 목록, 개인적인 기록 | 최신 개발 글 3건을 구분선과 첫 글의 타이포 위계로 표시 |
+| [Things](https://culturedcode.com/things/), [Day One](https://dayoneapp.com/), [Raycast](https://www.raycast.com/) | 제품 UI 자체로 기능과 용도를 전달 | 마디로그 실제 다이어리·캘린더 이미지를 레이어처럼 배치, 스크롤에 따라 펼쳐지는 모션 |
+| [Are.na](https://www.are.na/), [Notion About](https://www.notion.com/about) | 제품이 존재하는 이유를 구체적인 장면과 서사로 설명 | 창업 동기와 브랜드 가치, 미래 탐색 방향을 출시 주장 없이 구분 |
+| [Teenage Engineering](https://teenage.engineering/), [Pika](https://pika.page/) | 독립적인 시각 정체성과 친근한 일러스트 | 승인된 크림·민트·햇살 원본 자산 유지, 임의 생성 없음 |
+
+추가 관찰: [배기영](https://portfolio-2026-tau-five.vercel.app/), [Form Follows Function](https://fff.cmiscm.com/), [Rauno](https://rauno.me/), [Bruno Simon](https://bruno-simon.com/), [Lusion](https://lusion.co/)은 로딩/부분 렌더에 한해 관찰했고 완성 화면을 근거로 구현을 주장하지 않는다. 공개 Threads에서는 [개인이 만들고 싶은 세계에서 출발한 소개](https://www.threads.com/@watch.newage/post/Dgi2DHiE8pB), [작업 중 QA와 실제 앱을 공개한 사례](https://www.threads.com/@hantoldyou/post/Df4aSz5n1nj)를 관찰하여 실물과 과정 중심의 자기소개 방향을 유지했다.
+
+- AC-CONTACT: 모든 언어의 헤더 연락하기에서 본문으로 이동. `support@lifecarelog.co.kr` 직접 메일 링크, 기존 문의 다이얼로그와 Cal.com 30분 커피챗 연결 유지. 실제 메일 발송·예약 생성 없음.
+- 검증: KO/EN/JA × 390/768/1024/1440px 12개 조합 넘침 0, 모바일 메뉴 버튼 44px, 문의 빈 항목 3개 검증·Escape 및 버튼 포커스 복귀 확인. reduced-motion 시 제품 애니메이션 없음. Cal.com 실제 페이지에서 원종현·커피챗·30분·Google Meet 확인. typecheck/lint/13 tests/build/5개 파일 T0–T8 검사 통과. 독립 리뷰 추가 P1/P2 0건.
+- 실제 캡처: `docs/preview/2026-12-05-creative/ko-light-full-{390,1440}.png`, `ko-full-{390,1440}.png` (dark), `ko-light-contact-{390,1440}.png`, `ko-contact-{390,1440}.png`, `ko-dialog-{390,1440}.png`. 참고 화면의 비교 시트: `references-0.png`~`references-2.png`. 제작용 원본 고해상도 히어로 결정 대기, 사용자 승인 전 운영 반영 없음.
+
+## 2026-12-05 브랜드 소개 방향 정정
+
+대표 요청에 따라 네 친구 소개 대신 브랜드의 미션·비전, 원종현 개발자의 시작 계기와 개발 경험, 실제 제품 마디로그, 검토 중인 제품 방향, 개발 블로그와 티스토리·SNS를 중심으로 구성한다. 원본 하루주머니는 브랜드 시각 자산으로 사용한다. 제품 후보를 출시로 표현하지 않는다.
+
+- AC-BRAND1: KO/EN/JA 홈에 창업자·왜 개발하는지·비전·제품·향후 탐색 방향·채널이 있고 네 친구 소개가 없다.
+- AC-BRAND2: 마디로그, 자사 개발 블로그, 티스토리, Instagram, Threads, X, GitHub로 실제 링크가 연결된다.
+- AC-BRAND3: 375px/1440px 세 언어에서 정상 렌더링 및 가로 넘침 없음, 기존 metadata와 법적 동선 유지.
+
+### 비교한 공개 레퍼런스
+
+- [토스](https://link.toss.im/company), [당근](https://about.daangn.com/), [오늘의집](https://www.bucketplace.com/), [올리브영](https://corp.oliveyoung.com/ko/about/vision): 해결하려는 문제·비전과 생활 속 변화, 구체적 사업을 연결한다.
+- [우아한형제들](https://www.woowahan.com/), [채널톡](https://channel.io/kr/team), [여기어때](https://gccompany.co.kr/), [야놀자](https://www.yanoljagroup.com/ko/about): 브랜드 방향, 일하는 이야기, 사회적 책임, 실제 서비스와 소식을 구조화한다.
+- [Pieter Levels](https://levels.io/projects/), [Marc Lou](https://marclou.com/), [Sindre Sorhus](https://sindresorhus.com/), [Danny Postma](https://www.dannypostma.com/): 창업자 소개와 실물 프로젝트, 공개 기록·연락 경로를 직접 연결한다.
+- [김재호](https://jeho.page/), [Eclaum](https://eclaum.com/), [Progreneur](https://progreneur.com/about), [유시온](https://portfolio.sionly.one/), [JKPARK](https://jkpark.kr/about), [hsolo.softworks](https://hsolosoftworks.com/), [Indie Software Dev](https://www.indiesoftwaredev.com/): 본인의 작업과 경험을 글·프로젝트·소개로 묶는다.
+
+적용은 라이프케어로그의 규모와 실제 자료에 맞춰 비전→개발자의 이유→제품→후속 탐색→공개 개발 기록의 흐름으로 한다. 실적·사용자 수·출시일은 검증된 근거가 있을 때만 표시한다.
+
+## 2026-12-05 대표 확정: Little Workshop
+
+12월 5일 확정된 COMMON.md / LANDING.md 기준으로 이전 홈 기획을 대체해요. 헤더, 히어로, 하루주머니 이야기, 원본 네 친구, 블로그 RSS 최신 세 글, 푸터를 적용해요. 고해상도 히어로는 별도 대표 결정 사항이에요.
+
+## 2026-12-02 마디로그 제품 소개
+
+- AC-4. 첫 화면에서 두 가지 제품 예시를 키보드와 터치로 바꿔 보고 마디로그 소개로 이동할 수 있어요.
+- AC-5. 스티커가 붙고 페이지가 펼쳐지는 모션과 실제 10분 기록 화면의 스크롤 전환을 제공해요. 동작 줄이기 설정에서는 전환 없이 두 예시와 링크를 모두 사용할 수 있어요.
+
+## 2026-12-01 메인 홈 개정
+
+첫 방문자가 첫 화면에서 라이프케어로그를 1인 개발자 브랜드로, 마디로그를 iPhone·iPad용 다이어리로 이해할 수 있게 해요. 아래 6월 기획의 제품군 및 커피챗 우선순위는 이번 홈에서 교체해요.
+
+- AC-1. 세 언어 모두 첫 화면의 주 버튼이 공식 마디로그 소개로 연결돼요. 공식 다이어리 예시와 앱 화면으로 제품을 설명해요.
+- AC-2. 본문에서 실제 블로그 글과 글 목록을 열 수 있고, 문의 버튼은 기존 폼을 열어요.
+- AC-3. 390px와 1440px에서 가로 넘침을 검사하고 운영 화면과 로컬 결과를 캡처해요. 세 언어의 검색 메타와 기존 법적 문서 경로를 확인해요.
+
+---
+
 > 작성일: 2026-06-09  
 > 대상: frontend-dev 에이전트 (바로 구현 가능한 수준)  
 > 현재 랜딩 기반 파일: `src/features/landing/`  
