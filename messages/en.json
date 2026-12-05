@@ -301,5 +301,24 @@
     "x": "Development and product updates",
     "github": "Code and projects",
     "allProducts": "Explore all products"
+  },
+  "workshop": {
+    "label": "From the workshop",
+    "title": "How a little friction becomes a tool",
+    "intro": "Rather than packing in features, I look for one real problem and start small. Then I try what I build and use the lessons to improve it.",
+    "diagramCaption": "From a little idea to a tool worth keeping.",
+    "noticeTitle": "Notice the friction.",
+    "noticeBody": "Start with what someone was trying to do and where they got stuck. Small problems deserve attention too.",
+    "prototypeTitle": "Make the smallest start.",
+    "prototypeBody": "Sketch the essential flow, then turn it into something that works.",
+    "tryTitle": "Try it and ask questions.",
+    "tryBody": "Use it in everyday life, looking for unnecessary steps and anything that is hard to understand.",
+    "improveTitle": "Write it down and refine it.",
+    "improveBody": "Keep a record of what I learn and bring feedback into the next iteration.",
+    "secretLabel": "A little sunshine hidden in the workshop",
+    "secretMessage": "You found it! If you did one small thing today, that is enough. It is okay to take a little break.",
+    "feedbackLink": "Suggest an everyday problem to the workshop",
+    "productQuickLink": "Products",
+    "secretTip": "A little record is enough. Start with one moment from today."
   }
 }

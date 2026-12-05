@@ -1,5 +1,35 @@
 # LifeCareLog 랜딩페이지 전면 재설계 스펙
 
+## 2026-12-05 작업실 모션·이스터에그 고도화 (최신 검토용)
+
+실제 Ego Lite 스크린샷 10개 및 공식 사이트를 비교. 기존 Little Workshop 원본 캐릭터/히어로를 바꾸지 않고 브랜드의 제작 과정을 시각화하고, 사용자 동작에 반응하는 작은 재미만 추가한다. 공개 실명·주소·나이를 새로 도입하지 않는다.
+
+| 공식 레퍼런스 | 관찰 | 적용 |
+|---|---|---|
+| [Josh Comeau](https://www.joshwcomeau.com/) | 캐릭터 비주얼과 별도 Goodies, 모드/소리 제어 | 콘텐츠에서 분리된 작은 발견, 동작 줄이기 존중 |
+| [Ordinary Folk](https://www.ordinaryfolk.co/) | 굵은 소개·Play·Process 동선 | 작업실의 실제 제작 방식과 모션을 결합 |
+| [Good Enough](https://goodenough.us/) | 유머와 간결한 편지형 소개, 작은 놀이 링크 | 부담 없는 격려 메시지, 개인 실명 없이 제작자 목소리 |
+| [Pika](https://pika.page/) | 작은 캐릭터와 장난스러운 서비스 소개 | 원본 하루주머니 유지, 친근한 마이크로카피 |
+| [Neal.fun](https://neal.fun/) | 다양한 작품 썸네일과 발견 가능한 식물 놀이 | 발견형 햇살 note, 방문자 참여를 강제하지 않음 |
+| [LottieFiles](https://lottiefiles.com/) | 경량 벡터 모션·인터랙션 | SVG와 CSS로 간단한 움직이는 제작 과정, 별도 Lottie 런타임 없음 |
+| [Rive](https://rive.app/) | 인터랙티브 그래픽 제품·상태 기반 동작(첫 화면 부분 렌더) | 네이티브 details 상태에만 햇살 모션 반응 |
+| [Readymag](https://readymag.com/) | 여러 편집 매체로 만든 독립적인 비주얼 | 반복 카드 대신 도구 모양과 점선의 편집형 다이어그램 |
+| [Moomin](https://www.moomin.com/en/) | 캐릭터와 책 이야기(쿠키 동의 화면 일부 가림) | 기존 브랜드 캐릭터를 스토리의 상징으로만 사용 |
+| [LINE FRIENDS](https://www.linefriends.com/) | 고유 캐릭터와 명확한 브랜드 비전 | 고유 에셋 보존, 타 브랜드 캐릭터 복제 금지 |
+
+- AC: 홈에 공개 제작 과정 4단계(불편→작은 시작→사용/질문→기록/개선), 햇살 note는 키보드/터치로 열고 닫기, 최소 44px, reduce-motion/미지원 브라우저에서도 정적 내용 및 기능 유지. 기존 브랜드 스토리/제품/문의/검색 메타·개인정보 제거 유지. 새 의존성·추적·쿠키·소리·캐릭터 생성 없음.
+- 구현: `workshop-process.tsx` 원본 SVG 도구 4개와 스크롤 햇살 이동, `hero-section.tsx` 네이티브 details와 햇살 SVG, `workshop.module.css` 진입/스크롤/열기 애니메이션. 3개 언어 번역 유지.
+- 검증: typecheck/lint/20 tests/Next build/4파일 T0–T8 검사 통과. 390/1440 × KO/EN/JA 6개 실제 렌더 overflow 0, details 44px 이상 및 클릭+Enter, CSS 실제 이동(약 36→216→432→464), reduce-motion에서는 모션 없음/메시지 열기 유지, 테마 확인. 독립 리뷰 P1/P2 0. 작업용 Ego 공간/개발 서버 종료.
+- 검토 캡처 `docs/preview/2026-12-05-workshop-motion/ko-full-{390,1440}.png`, `ko-note-open-390.png`, `ko-process-{390,1440}.png`, `ko-alternate-theme-process-1440.png`. 이번 모션 변경은 로컬 검토 중이며 기존 개인정보 제거 릴리스는 이미 운영 반영.
+
+### 최종 토론·고도화·릴리스 검증
+
+- Claude 독립 설계 토론: LCP 요소 opacity 0 금지, compositor 위주의 경량 모션, keyboard/tap 의미·접근성, 제품 접근성 강화, note가 개인 식별/추적과 연결되지 않도록 권고. 반영: hero transform only, SVG pointer-events none/aria-hidden, 네이티브 note와 한 줄 기록 팁, 첫 화면 제품 바로가기와 작업실→문의 연결. 별도 Lottie 런타임/새 캐릭터/analytics 없음.
+- Codex 독립 코드 리뷰의 P2 중첩 카드 지적은 neutral divider와 control 상태로 해결. 확대 검증에서 헤더/일본어 푸터 넘침을 발견하여 고정 16/24px 여백, 44~48px 터치, 헤더 wrap, CTA flexible height와 텍스트 min-width/wrap 수정. 최종 독립 P1/P2 0.
+- 실제 Cloudflare Worker: 320/360/390/768/1024/1440 × KO/EN/JA 18개 조합 가로 넘침 0, 햇살 click/Enter/Space, scroll 변위, reduced-motion(모든 신규 및 제품 모션 정지), forced-colors control, theme, 제품/문의 앵커 확인. 390px 200% root 글자 크기 KO/EN/JA 문서 넘침/실제 clipping 0. 준비된 화면에서 햇살 열기 신규 resource 요청 0 및 스크롤 long task 0.
+- 제한된 로컬 합성 성능 표본 390px/CPU 4x/200KB/s·150ms 2쌍에서 LCP reduce 6120/5768ms, motion 5760/5740ms, CLS 모두 0. 모션 증가에 의한 LCP 악화는 관찰되지 않았으며 실제 현장 Core Web Vitals/보조기기 전수 검증은 별도.
+- Typecheck/lint/21 tests/OpenNext build/Cloudflare dry-run bundle/6파일 T0–T8 통과. 최종 캡처 `docs/preview/2026-12-05-workshop-motion-final/ko-hero-{390,1440}.png`, `ko-full-{390,1440}.png`, `ko-process-{390,1440}.png`, `ko-note-open-390.png`. 프리뷰와 작업용 Ego 스페이스 종료 및 포트 해제.
+
 ## 2026-12-05 제품 포트폴리오 확장 + SEO/GEO/AEO (최신)
 
 ### 공개 레퍼런스 → 적용

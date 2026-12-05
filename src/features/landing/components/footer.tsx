@@ -20,10 +20,10 @@ export function Footer({ onContact, featured }: { onContact: () => void; feature
 
   return (
     <footer className="border-t text-sm text-fg-muted">
-      <div className="mx-auto max-w-[1168px] px-4 py-8 sm:px-6">
+      <div className="mx-auto max-w-[1168px] px-[16px] py-8 sm:px-[24px]">
         <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
           <Link href="/" className="inline-flex min-h-11 items-center font-display text-lg font-semibold text-fg">LifeCareLog</Link>
-          <p className="max-w-xs">{t('brand')}</p>
+          <p className="min-w-0 max-w-full break-words sm:max-w-xs">{t('brand')}</p>
           <nav aria-label={t('navigation')} className="flex flex-wrap gap-x-4 [&>*]:inline-flex [&>*]:min-h-11 [&>*]:items-center [&>*:hover]:underline">
             {featured && <a href={featured.href}>{product(`${featured.id}.name`)}</a>}
             <a href={BLOG_URL}>{nav('blog')}</a>
