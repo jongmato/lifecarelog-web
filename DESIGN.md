@@ -1,36 +1,36 @@
 ---
-version: 2.0
+version: 3.0
 source: src/app/globals.css
 colors:
-  bg: "oklch(0.985 0.004 85)"
-  surface: "oklch(0.955 0.012 82)"
-  surface-2: "oklch(0.930 0.014 80)"
-  fg: "oklch(0.20 0.006 80)"
-  fg-muted: "oklch(0.45 0.008 80)"
-  fg-subtle: "oklch(0.52 0.008 80)"
+  bg: "oklch(0.977 0.018 83)"
+  surface: "oklch(0.952 0.027 82)"
+  surface-2: "oklch(0.924 0.047 155)"
+  fg: "oklch(0.25 0.043 155)"
+  fg-muted: "oklch(0.43 0.035 155)"
+  fg-subtle: "oklch(0.47 0.024 155)"
   fg-disabled: "oklch(0.70 0.006 80)"
-  border: "oklch(0.900 0.008 82)"
-  border-input: "oklch(0.620 0.008 80)"
-  primary: "oklch(0.22 0.006 80)"
-  primary-hover: "oklch(0.32 0.006 80)"
-  on-primary: "oklch(0.985 0.004 85)"
-  accent: "oklch(0.50 0.14 8)"
-  accent-muted: "oklch(0.940 0.030 8)"
-  accent-dot: "oklch(0.780 0.090 8)"
+  border: "oklch(0.88 0.024 90)"
+  border-input: "oklch(0.58 0.028 155)"
+  primary: "oklch(0.865 0.15 90)"
+  primary-hover: "oklch(0.825 0.15 85)"
+  on-primary: "oklch(0.25 0.043 155)"
+  accent: "oklch(0.44 0.10 155)"
+  accent-muted: "oklch(0.925 0.055 155)"
+  accent-dot: "oklch(0.85 0.16 90)"
   error: "oklch(0.52 0.17 27)"
   success: "oklch(0.50 0.11 150)"
 colors-dark:
-  bg: "oklch(0.17 0.006 80)"
-  surface: "oklch(0.21 0.008 80)"
-  surface-2: "oklch(0.25 0.008 80)"
-  fg: "oklch(0.93 0.005 85)"
-  fg-muted: "oklch(0.70 0.006 80)"
-  fg-subtle: "oklch(0.64 0.006 80)"
-  border: "oklch(0.30 0.008 80)"
-  primary: "oklch(0.93 0.005 85)"
-  on-primary: "oklch(0.17 0.006 80)"
-  accent: "oklch(0.78 0.10 8)"
-  accent-muted: "oklch(0.28 0.03 8)"
+  bg: "oklch(0.20 0.025 155)"
+  surface: "oklch(0.24 0.027 155)"
+  surface-2: "oklch(0.29 0.035 155)"
+  fg: "oklch(0.95 0.018 83)"
+  fg-muted: "oklch(0.76 0.025 90)"
+  fg-subtle: "oklch(0.68 0.019 90)"
+  border: "oklch(0.34 0.028 155)"
+  primary: "oklch(0.865 0.15 90)"
+  on-primary: "oklch(0.25 0.043 155)"
+  accent: "oklch(0.78 0.105 155)"
+  accent-muted: "oklch(0.29 0.055 155)"
 typography:
   family-ko: "Pretendard Variable"
   family-en: "Geist"
@@ -50,14 +50,14 @@ components:
   card: { bg: "{colors.surface}", rounded: "{rounded.card}", padding: "{spacing.4}" }
 ---
 
-# LifeCareLog Web Design v2
+# LifeCareLog Web Design v3 — Little Workshop
 
 ## 방향
 
 - Purpose: 방문자가 LifeCareLog와 제품군을 이해하고 필요한 제품 또는 상담으로 이동해요.
-- Tone: 따뜻한 아이보리 지면 위의 절제된 편집물이에요. 카피는 해요체를 써요.
+- Tone: 크림 지면과 민트, 노란 햇살을 곁들인 작은 소프트웨어 공방이에요. 카피는 해요체를 써요.
 - Constraints: Next.js App Router, Tailwind CSS-first tokens, i18n, 반응형, 접근성을 유지해요.
-- Differentiation: 여백·타이포·중립 표면을 우선하고 핑크는 작은 상호작용 신호로만 써요.
+- Differentiation: 하루주머니 원본 장면은 브랜드의 따뜻한 정체성을 전하고, 제작자의 이야기·비전·실제 제품이 본문 중심이에요.
 
 원시 색 값의 실행 SSOT는 `src/app/globals.css`예요. 이 문서의 컴포넌트 값은 위 시맨틱 토큰을 참조하며, 새 토큰은 문서 승인 후 CSS에 추가해요. Pretendard는 현재 CDN dynamic subset을 한국어 기본 글꼴로 유지하고 Geist는 `next/font`로 영문·숫자 디스플레이에만 사용해요.
 
@@ -66,6 +66,7 @@ components:
 - 페이지 기본은 `bg`와 `fg`예요. 표면은 `bg` → `surface` → `surface-2` 세 단계까지만 써요.
 - High 채움은 화면의 `main`에서 1개만 써요. 헤더 채움과 같은 CTA의 이중 채움은 금지해요.
 - `accent`는 링크, 포커스 링, 선택 글자, 로고 점에만 써요. `accent-muted` 면은 화면당 최대 1블록이에요.
+- 헤더는 원안의 노란 햇살 마크와 LifeCareLog·라이프케어로그 워드마크를 함께 써요. 주 버튼은 노란색, 링크·포커스는 민트 계열을 써요. 하루주머니 원본 픽셀 아이콘은 브라우저·앱 아이콘에 사용해요.
 - 제품은 로고와 이름으로 구분해요. 제품별 시그니처 색 토큰을 새로 만들지 않아요.
 - 글꼴 굵기는 400과 600만 쓰고 숫자열에는 `tabular-nums`를 적용해요. 한 화면 글자 크기는 4단계 이내예요.
 - 모바일 우선으로 구성해요. `<640px`은 1열·좌우 16px·섹션 64px, `640–1024px`은 좌우 24px, `>1024px`은 최대 1120px·섹션 96px이에요.

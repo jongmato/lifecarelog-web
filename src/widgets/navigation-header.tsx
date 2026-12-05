@@ -2,221 +2,64 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { useTranslations } from 'next-intl'
-import Link from 'next/link'
+import Image from 'next/image'
 import { Menu, X } from 'lucide-react'
+import { Link } from '@/i18n/navigation'
+import { BLOG_URL } from '@/lib/site-metadata'
 import { ThemeToggle } from '@/features/landing/components/theme-toggle'
 import { LocaleSwitcher } from '@/shared/ui/locale-switcher'
 
-const BLOG_URL = 'https://blog.lifecarelog.co.kr'
+const navLink = 'inline-flex min-h-11 min-w-11 items-center text-fg-muted hover:text-fg hover:underline underline-offset-4 focus-visible:outline-accent'
 
-interface NavigationHeaderProps {
-  onContact?: () => void
-}
-
-export function NavigationHeader({ onContact }: NavigationHeaderProps) {
+export function NavigationHeader() {
   const t = useTranslations('nav')
-  const [scrolled, setScrolled] = useState(false)
-  const [mobileOpen, setMobileOpen] = useState(false)
-  const menuRef = useRef<HTMLElement>(null)
+  const [open, setOpen] = useState(false)
+  const header = useRef<HTMLElement>(null)
+  const trigger = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
-    function handleScroll() {
-      setScrolled(window.scrollY > 10)
+    if (!open) return
+    function closeOutside(event: PointerEvent) {
+      if (!header.current?.contains(event.target as Node)) setOpen(false)
     }
-    window.addEventListener('scroll', handleScroll, { passive: true })
-    return () => window.removeEventListener('scroll', handleScroll)
-  }, [])
-
-  // Close menu on outside click
-  useEffect(() => {
-    if (!mobileOpen) return
-    function handleClickOutside(e: MouseEvent) {
-      if (menuRef.current && !menuRef.current.contains(e.target as Node)) {
-        setMobileOpen(false)
+    function closeOnEscape(event: KeyboardEvent) {
+      if (event.key === 'Escape') {
+        setOpen(false)
+        trigger.current?.focus()
       }
     }
-    document.addEventListener('mousedown', handleClickOutside)
-    return () => document.removeEventListener('mousedown', handleClickOutside)
-  }, [mobileOpen])
-
-  // Close menu on Escape
-  useEffect(() => {
-    if (!mobileOpen) return
-    function handleKeyDown(e: KeyboardEvent) {
-      if (e.key === 'Escape') setMobileOpen(false)
+    document.addEventListener('pointerdown', closeOutside)
+    document.addEventListener('keydown', closeOnEscape)
+    return () => {
+      document.removeEventListener('pointerdown', closeOutside)
+      document.removeEventListener('keydown', closeOnEscape)
     }
-    document.addEventListener('keydown', handleKeyDown)
-    return () => document.removeEventListener('keydown', handleKeyDown)
-  }, [mobileOpen])
-
-  function closeMobile() {
-    setMobileOpen(false)
-  }
+  }, [open])
 
   return (
-    <header
-      ref={menuRef}
-      className="sticky top-0 z-50 w-full transition-[border-color,background-color] duration-300"
-      style={{
-        background: 'color-mix(in oklch, var(--background) 85%, transparent)',
-        backdropFilter: 'blur(12px)',
-        WebkitBackdropFilter: 'blur(12px)',
-        borderBottom: scrolled
-          ? '1px solid color-mix(in oklch, var(--border) 60%, transparent)'
-          : '1px solid transparent',
-      }}
-    >
-      <nav
-        className="max-w-[1200px] mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4"
-        aria-label={t('ariaLabel')}
-      >
-        {/* Brand — logo icon only */}
-        <Link
-          href="/"
-          className="shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-xl"
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/logo-icon.png"
-            alt="LifeCareLog"
-            width={32}
-            height={32}
-            className="w-8 h-8 rounded-[10px]"
-          />
+    <header ref={header} className="sticky top-0 z-50 border-b bg-bg">
+      <nav aria-label={t('ariaLabel')} className="mx-auto flex h-16 max-w-[1168px] items-center justify-between gap-4 px-4 sm:px-6">
+        <Link href="/" onClick={() => setOpen(false)} className="inline-flex min-h-11 items-center gap-2 font-display text-xl font-semibold tracking-tight focus-visible:outline-accent">
+          <Image src="/workshop/sun.png" width={30} height={30} alt="" /><span>LifeCareLog<span className="block text-xs font-normal text-fg-muted">라이프케어로그</span></span>
         </Link>
-
-        {/* Nav links — hidden on mobile */}
-        <div className="hidden sm:flex items-center gap-6 flex-1 justify-center">
-          <Link
-            href="/services"
-            className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
-          >
-            {t('services')}
-          </Link>
-          <a
-            href={BLOG_URL}
-            className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
-          >
-            {t('blog')}
-          </a>
-          <Link
-            href="/library"
-            className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
-          >
-            {t('library')}
-          </Link>
-          <Link
-            href="/pricing"
-            className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
-          >
-            {t('pricing')}
-          </Link>
-          <Link
-            href="/#about"
-            className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
-          >
-            {t('about')}
-          </Link>
-          {onContact && (
-            <button
-              onClick={onContact}
-              type="button"
-              className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors duration-200 cursor-pointer"
-            >
-              {t('contact')}
-            </button>
-          )}
-        </div>
-
-        {/* Controls */}
-        <div className="flex items-center gap-1.5 shrink-0">
-          <ThemeToggle />
-          <LocaleSwitcher />
-
-          {/* Hamburger — mobile only */}
-          <button
-            type="button"
-            onClick={() => setMobileOpen((prev) => !prev)}
-            className="sm:hidden w-9 h-9 flex items-center justify-center rounded-lg text-muted-foreground hover:text-foreground hover:bg-muted/60 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-            aria-label={mobileOpen ? t('closeMenu') : t('openMenu')}
-            aria-expanded={mobileOpen}
-            aria-controls="mobile-nav-menu"
-          >
-            {mobileOpen ? (
-              <X size={18} strokeWidth={2} aria-hidden="true" />
-            ) : (
-              <Menu size={18} strokeWidth={2} aria-hidden="true" />
-            )}
+        <div className="ml-auto flex items-center gap-2 lg:hidden">
+          <a className={navLink + ' justify-center text-sm'} href={BLOG_URL}>{t('devLog')}</a>
+          <button ref={trigger} type="button" aria-expanded={open} aria-controls="site-menu"
+            aria-label={open ? t('closeMenu') : t('openMenu')} onClick={() => setOpen(!open)}
+            className="inline-flex size-11 items-center justify-center rounded-md focus-visible:outline-accent">
+            {open ? <X size={22} /> : <Menu size={22} />}
           </button>
         </div>
-      </nav>
-
-      {/* Mobile dropdown menu */}
-      {mobileOpen && (
-        <div
-          id="mobile-nav-menu"
-          role="menu"
-          className="sm:hidden absolute top-full left-0 right-0 z-40 py-2"
-          style={{
-            background: 'color-mix(in oklch, var(--background) 95%, transparent)',
-            backdropFilter: 'blur(12px)',
-            WebkitBackdropFilter: 'blur(12px)',
-            borderBottom: '1px solid color-mix(in oklch, var(--border) 60%, transparent)',
-            boxShadow: '0 8px 24px color-mix(in oklch, var(--foreground) 6%, transparent)',
-          }}
-        >
-          <Link
-            href="/services"
-            role="menuitem"
-            onClick={closeMobile}
-            className="flex px-5 py-3 font-sans text-sm text-muted-foreground hover:text-foreground hover:bg-muted/40 transition-colors duration-200"
-          >
-            {t('services')}
-          </Link>
-          <a
-            href={BLOG_URL}
-            role="menuitem"
-            onClick={closeMobile}
-            className="flex px-5 py-3 font-sans text-sm text-muted-foreground hover:text-foreground hover:bg-muted/40 transition-colors duration-200"
-          >
-            {t('blog')}
-          </a>
-          <Link
-            href="/library"
-            role="menuitem"
-            onClick={closeMobile}
-            className="flex px-5 py-3 font-sans text-sm text-muted-foreground hover:text-foreground hover:bg-muted/40 transition-colors duration-200"
-          >
-            {t('library')}
-          </Link>
-          <Link
-            href="/pricing"
-            role="menuitem"
-            onClick={closeMobile}
-            className="flex px-5 py-3 font-sans text-sm text-muted-foreground hover:text-foreground hover:bg-muted/40 transition-colors duration-200"
-          >
-            {t('pricing')}
-          </Link>
-          <Link
-            href="/#about"
-            role="menuitem"
-            onClick={closeMobile}
-            className="flex px-5 py-3 font-sans text-sm text-muted-foreground hover:text-foreground hover:bg-muted/40 transition-colors duration-200"
-          >
-            {t('about')}
-          </Link>
-          {onContact && (
-            <button
-              type="button"
-              role="menuitem"
-              onClick={() => { closeMobile(); onContact() }}
-              className="w-full text-left flex px-5 py-3 font-sans text-sm text-muted-foreground hover:text-foreground hover:bg-muted/40 transition-colors duration-200 cursor-pointer"
-            >
-              {t('contact')}
-            </button>
-          )}
+        <div id="site-menu" className={`${open ? 'flex' : 'hidden'} absolute inset-x-0 top-full flex-col items-start gap-2 border-b bg-bg px-4 py-4 text-sm lg:static lg:ml-auto lg:flex lg:flex-row lg:items-center lg:gap-6 lg:border-0 lg:p-0`}>
+          <a className={navLink + ' max-lg:hidden'} href={BLOG_URL}>{t('devLog')}</a>
+          <Link className={navLink} href="/#projects" onClick={() => setOpen(false)}>{t('projects')}</Link>
+          <Link className={navLink} href="/#about" onClick={() => setOpen(false)}>{t('about')}</Link>
+          <Link className={navLink} href="/#contact" onClick={() => setOpen(false)}>{t('contact')}</Link>
+          <div className="flex items-center gap-2">
+            <ThemeToggle /><LocaleSwitcher />
+          </div>
         </div>
-      )}
+      </nav>
     </header>
   )
 }

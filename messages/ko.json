@@ -1,18 +1,21 @@
 {
   "meta": {
-    "title": "LifeCareLog — 일상을 기록하는 도구를 만드는 1인 개발자",
-    "description": "라이프케어로그는 일상을 기록하고 정리하는 도구를 만드는 1인 개발자 브랜드예요. iPhone·iPad용 다꾸 플래너 마디로그를 만나보세요."
+    "title": "LifeCareLog 라이프케어로그 | 1인 개발자 브랜드",
+    "description": "원종현이 운영하는 1인 개발자 브랜드 라이프케어로그예요. 일상을 돌보는 소프트웨어, 마디로그 다이어리와 개발 기록을 소개해요."
   },
   "nav": {
     "services": "서비스",
-    "about": "이야기",
+    "about": "소개",
     "contact": "연락하기",
     "pricing": "요금",
     "blog": "블로그",
     "library": "자료실",
     "ariaLabel": "메인 네비게이션",
     "openMenu": "메뉴 열기",
-    "closeMenu": "메뉴 닫기"
+    "closeMenu": "메뉴 닫기",
+    "language": "언어 선택",
+    "devLog": "개발기록",
+    "projects": "프로젝트"
   },
   "hero": {
     "tagline": "편함을 설계, 작지만 큰 변화",
@@ -95,15 +98,15 @@
   },
   "services": {
     "meta": {
-      "title": "LifeCareLog 서비스 — 마디로그",
-      "description": "마디로그는 다이어리와 시간 블록 플래너를 한곳에 담은 iPhone·iPad용 앱이에요. 스티커와 손글씨로 하루를 꾸미고 일정을 정리해요."
+      "title": "라이프케어로그 제품 | LifeCareLog",
+      "description": "라이프케어로그의 제품을 둘러보세요. iPhone·iPad용 다이어리와 시간 블록 플래너 마디로그를 소개해요."
     },
     "headline": "LifeCareLog가 만드는 서비스"
   },
   "contact": {
     "sectionLabel": "이야기 나눠요",
-    "headline": "어떤 이야기인가요?",
-    "subheadline": "웹앱 MVP, 관리자/대시보드, AI 검색/RAG, 자동화 의뢰도 환영해요.\n직접 읽고 답장 드려요.",
+    "headline": "개발자에게 연락하기",
+    "subheadline": "제품에 바라는 점이나 함께 만들고 싶은 서비스가 있다면 알려주세요. 제가 직접 읽어요.",
     "ctaCoffee": "커피챗 신청하기",
     "ctaProject": "서비스 제작 의뢰",
     "ctaMessage": "메시지 보내기",
@@ -121,7 +124,10 @@
     "errorNetwork": "메시지를 보내지 못했어요. 잠시 후 다시 시도해 주세요.",
     "errorEmpty": "필드를 채워주세요.",
     "errorEmail": "이메일 형식이 올바르지 않아요. @ 기호를 포함해서 다시 확인해 주세요.",
-    "privacy": "입력하신 정보는 연락 목적으로만 사용하고, 다른 곳에 공유하지 않아요."
+    "privacy": "입력하신 정보는 연락 목적으로만 사용하고, 다른 곳에 공유하지 않아요.",
+    "errorName": "이름을 2자 이상 입력해 주세요.",
+    "errorMessageLength": "메시지를 10자 이상 입력해 주세요.",
+    "newTab": "(새 탭에서 열려요)"
   },
   "social": {
     "label": "같이 구경해요",
@@ -130,8 +136,12 @@
     "threads": "소통하기"
   },
   "footer": {
-    "brand": "삶을 돌보는 서비스를 만들어요.",
-    "copyright": "© {year} LifeCareLog."
+    "brand": "혼자 만드는 다정한 소프트웨어",
+    "copyright": "© {year} LifeCareLog.",
+    "terms": "이용약관",
+    "privacy": "개인정보 처리방침",
+    "navigation": "하단 메뉴",
+    "koreanOnly": ""
   },
   "notFound": {
     "title": "이 페이지는 없어요.",
@@ -140,12 +150,19 @@
     "ctaServices": "서비스 살펴보기"
   },
   "work": {
-    "headline": "마디로그는 어떤 앱인가요?",
+    "headline": "일상을 위한 작은 도구들",
     "madilog": {
-      "name": "마디로그",
-      "description": "마디로그는 다이어리와 시간 블록 플래너를 한곳에 담은 iPhone·iPad용 앱이에요. 스티커와 손글씨로 하루를 꾸미고 일정을 정리해요.",
-      "link": "마디로그 소개 보기"
-    }
+      "name": "마디로그 Madilog",
+      "description": "iPhone과 iPad에서 다이어리를 스티커와 손글씨로 꾸미고, 시간 블록과 기분 달력으로 내 하루를 돌아볼 수 있는 앱이에요.",
+      "link": "마디로그 소개 보기",
+      "tagline": "하루를 한 마디씩 기록해요.",
+      "category": "일상 기록",
+      "diaryAlt": "마디로그의 스티커로 꾸민 다이어리 예시",
+      "calendarAlt": "마디로그 기분 달력 화면"
+    },
+    "site_live": "소개 사이트 공개",
+    "app_live": "앱 공개",
+    "empty": "공개한 제품이 아직 없어요."
   },
   "about": {
     "sectionLabel": "About",
@@ -241,5 +258,48 @@
       "demoNotice": "데모 폼 · 실제 저장 안 됨"
     },
     "footerNote": "플랜티는 LifeCareLog가 만드는 마음기록 서비스예요."
+  },
+  "home": {
+    "byline": "LifeCareLog · 라이프케어로그",
+    "headline": "작은 것들로,\n더 나은 하루.",
+    "intro": "라이프케어로그는 원종현이 운영하는 1인 개발자 브랜드예요. 매일의 불편을 알아채고, 다정하게 쓸 수 있는 도구로 만들어요.",
+    "heroAlt": "종이집 하루주머니가 햇빛 구슬을 품고 있는 작업대",
+    "storyTitle": "한 명이라도 필요한\n서비스를 만들어요.",
+    "story": "프론트엔드 개발자로 투자 플랫폼, 차량 서비스, 회계 시스템, 교육 콘텐츠 등 다양한 제품을 만들었어요. 그 과정에서 누군가에겐 작은 기능 하나가 다른 누군가에게는 하루를 바꿔주는 도구가 될 수 있다는 걸 느꼈어요.",
+    "projects": "만들어가는 제품들",
+    "projectsIntro": "일상에서 발견한 문제를 하나씩 제품으로 만들어요.",
+    "journal": "만드는 과정도 기록해요.",
+    "journalIntro": "어떤 문제를 발견했고 무엇을 고민하고 어떻게 만들었는지 개발 블로그에 남겨요.",
+    "allPosts": "개발기록 전체 보기",
+    "articleLanguage": "한국어",
+    "aboutLink": "라이프케어로그 이야기",
+    "founderLabel": "만드는 사람",
+    "founderName": "원종현 · 1인 개발자",
+    "turningPoint": "언젠가 내가 직접 겪은 불편을 처음부터 끝까지 해결해 보고 싶었어요. 그래서 라이프케어로그를 시작했어요. 지금은 기획부터 디자인, 개발, 운영까지 혼자 배우고 만들면서 삶에 필요한 작은 도구를 하나씩 선보이고 있어요.",
+    "visionLabel": "우리가 지향하는 것",
+    "visionTitle": "누구나 자신의 하루를 조금 더 잘 돌볼 수 있도록.",
+    "vision": "라이프케어로그는 삶을 돌보는 기록이라는 뜻을 담고 있어요. 매일의 작은 불편을 덜어내고, 사람이 자기 삶에 더 많은 시간과 마음을 쓸 수 있는 세상을 꿈꿔요.",
+    "usefulTitle": "실제로 필요한 것을 만들어요.",
+    "usefulBody": "생활 속에서 발견한 문제와 사용자의 목소리에서 출발해요.",
+    "kindTitle": "누구에게나 다정하고 쉽게.",
+    "kindBody": "기술이 익숙하지 않아도 사용할 수 있도록 쉽고 이해하기 좋은 경험을 고민해요.",
+    "responsibleTitle": "만든 도구에 책임을 져요.",
+    "responsibleBody": "개인정보와 신뢰를 소중히 여기고, 사용자에게 필요한 개선을 꾸준히 이어가고 싶어요.",
+    "futureTitle": "앞으로 탐색하는 것들",
+    "futureIntro": "생활에서 더 살펴보고 싶은 문제들이에요. 아이디어를 검증하며 필요한 도구부터 만들어갈 계획이에요.",
+    "sharedLifeTitle": "함께 사는 일상",
+    "sharedLifeBody": "가족과 함께 일정, 살림, 생활비를 관리하는 경험.",
+    "growthTitle": "성장하는 순간의 기록",
+    "growthBody": "아이의 성장과 생활을 부모가 부담 없이 기록하는 경험.",
+    "smallBusinessTitle": "작은 사업의 반복 업무",
+    "smallBusinessBody": "1인 판매자가 상품과 비용, 정산을 쉽게 정리하는 도구.",
+    "channelsTitle": "다른 곳에서도 만나요.",
+    "channelsIntro": "제품 소식, 개발 일상, 나누고 싶은 이야기를 각 채널에 기록해요.",
+    "tistory": "개발일지와 기술 기록",
+    "instagram": "제품 소식과 일상",
+    "threads": "개발하는 과정과 생각",
+    "x": "개발과 제품 이야기",
+    "github": "코드와 프로젝트",
+    "allProducts": "전체 제품 보기"
   }
 }

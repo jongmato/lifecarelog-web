@@ -9,6 +9,7 @@ import { AnalyticsConsent } from '@/shared/components/analytics-consent'
 import { JsonLd } from '@/shared/components/json-ld'
 import { routing, type Locale } from '@/i18n/routing'
 import { SITE_URL } from '@/lib/site-metadata'
+import { selectPortfolio } from '@/lib/products'
 import '@/app/globals.css'
 
 
@@ -32,6 +33,7 @@ if (BING_SITE_VERIFICATION) {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: 'LifeCareLog',
+  icons: { icon: [{ url: '/favicon-16.png', sizes: '16x16', type: 'image/png' }, { url: '/favicon-32.png', sizes: '32x32', type: 'image/png' }], apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }] },
   verification: { other: verificationOther },
 }
 
@@ -57,6 +59,7 @@ export default async function LocaleLayout({
 
   // Provide all messages to the client
   const messages = await getMessages()
+  const { featured } = selectPortfolio()
 
   return (
     <html
@@ -99,7 +102,7 @@ export default async function LocaleLayout({
         </a>
         <NextIntlClientProvider messages={messages}>
           <Providers>
-            <PageShell>{children}</PageShell>
+            <PageShell featured={featured && { id: featured.id, href: featured.href }}>{children}</PageShell>
           </Providers>
         </NextIntlClientProvider>
         <JsonLd />

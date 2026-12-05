@@ -60,21 +60,21 @@
 
 /* Light — white paper, beige surface, near-black ink */
 :root {
-  --bg: oklch(0.985 0.004 85);
-  --surface: oklch(0.955 0.012 82);
-  --surface-2: oklch(0.930 0.014 80);
-  --fg: oklch(0.20 0.006 80);
-  --fg-muted: oklch(0.45 0.008 80);
-  --fg-subtle: oklch(0.52 0.008 80);
+  --bg: oklch(0.977 0.018 83);
+  --surface: oklch(0.952 0.027 82);
+  --surface-2: oklch(0.924 0.047 155);
+  --fg: oklch(0.25 0.043 155);
+  --fg-muted: oklch(0.43 0.035 155);
+  --fg-subtle: oklch(0.47 0.024 155);
   --fg-disabled: oklch(0.70 0.006 80);
-  --border: oklch(0.900 0.008 82);
-  --border-input: oklch(0.620 0.008 80);
-  --primary: oklch(0.22 0.006 80);
-  --primary-hover: oklch(0.32 0.006 80);
-  --on-primary: oklch(0.985 0.004 85);
-  --accent: oklch(0.50 0.14 8);
-  --accent-muted: oklch(0.940 0.030 8);
-  --accent-dot: oklch(0.780 0.090 8);
+  --border: oklch(0.88 0.024 90);
+  --border-input: oklch(0.58 0.028 155);
+  --primary: oklch(0.865 0.15 90);
+  --primary-hover: oklch(0.825 0.15 85);
+  --on-primary: oklch(0.25 0.043 155);
+  --accent: oklch(0.44 0.10 155);
+  --accent-muted: oklch(0.925 0.055 155);
+  --accent-dot: oklch(0.85 0.16 90);
   --error: oklch(0.52 0.17 27);
   --success: oklch(0.50 0.11 150);
   --warning: oklch(0.50 0.10 70);
@@ -101,21 +101,21 @@
 
 /* Dark — separate scale, not an inversion */
 .dark {
-  --bg: oklch(0.17 0.006 80);
-  --surface: oklch(0.21 0.008 80);
-  --surface-2: oklch(0.25 0.008 80);
-  --fg: oklch(0.93 0.005 85);
-  --fg-muted: oklch(0.70 0.006 80);
-  --fg-subtle: oklch(0.64 0.006 80);
+  --bg: oklch(0.20 0.025 155);
+  --surface: oklch(0.24 0.027 155);
+  --surface-2: oklch(0.29 0.035 155);
+  --fg: oklch(0.95 0.018 83);
+  --fg-muted: oklch(0.76 0.025 90);
+  --fg-subtle: oklch(0.68 0.019 90);
   --fg-disabled: oklch(0.45 0.006 80);
-  --border: oklch(0.30 0.008 80);
+  --border: oklch(0.34 0.028 155);
   --border-input: oklch(0.55 0.008 80);
-  --primary: oklch(0.93 0.005 85);
-  --primary-hover: oklch(0.85 0.005 85);
-  --on-primary: oklch(0.17 0.006 80);
-  --accent: oklch(0.78 0.10 8);
-  --accent-muted: oklch(0.28 0.03 8);
-  --accent-dot: oklch(0.65 0.09 8);
+  --primary: oklch(0.865 0.15 90);
+  --primary-hover: oklch(0.825 0.15 85);
+  --on-primary: oklch(0.25 0.043 155);
+  --accent: oklch(0.78 0.105 155);
+  --accent-muted: oklch(0.29 0.055 155);
+  --accent-dot: oklch(0.85 0.16 90);
   --error: oklch(0.70 0.15 27);
   --success: oklch(0.72 0.11 150);
   --warning: oklch(0.75 0.10 70);

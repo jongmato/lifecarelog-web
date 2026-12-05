@@ -14,9 +14,9 @@ import { Textarea } from '@/shared/ui/textarea'
 // ─── Schema ────────────────────────────────────────────────────────────────
 
 export const contactSchema = z.object({
-  name: z.string().min(2, '이름을 2자 이상 입력해 주세요.'),
-  email: z.string().email('이메일 형식이 올바르지 않아요.'),
-  message: z.string().min(10, '메시지를 10자 이상 입력해 주세요.'),
+  name: z.string().min(2, 'errorName'),
+  email: z.string().email('errorEmail'),
+  message: z.string().min(10, 'errorMessageLength'),
   token: z.string().optional(),
 })
 
@@ -136,7 +136,7 @@ export function ContactForm({ onSuccess }: ContactFormProps = {}) {
       <Input
         label={t('name')}
         placeholder={t('namePlaceholder')}
-        error={errors.name?.message}
+        error={errors.name?.message && t(errors.name.message)}
         autoComplete="name"
         disabled={isSubmitting}
         {...register('name')}
@@ -146,7 +146,7 @@ export function ContactForm({ onSuccess }: ContactFormProps = {}) {
         label={t('email')}
         type="email"
         placeholder={t('emailPlaceholder')}
-        error={errors.email?.message}
+        error={errors.email?.message && t(errors.email.message)}
         autoComplete="email"
         disabled={isSubmitting}
         {...register('email')}
@@ -155,7 +155,7 @@ export function ContactForm({ onSuccess }: ContactFormProps = {}) {
       <Textarea
         label={t('message')}
         placeholder={t('messagePlaceholder')}
-        error={errors.message?.message}
+        error={errors.message?.message && t(errors.message.message)}
         rows={5}
         disabled={isSubmitting}
         {...register('message')}

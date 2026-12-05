@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://lifecarelog.co.kr'
+export const BLOG_URL = 'https://blog.lifecarelog.co.kr'
 export const MADILOG_URL = 'https://madilog.lifecarelog.co.kr/'
 export const localePrefixes = { ko: '', en: '/en', ja: '/ja' } as const
 export type SiteLocale = keyof typeof localePrefixes
@@ -38,7 +39,7 @@ export function landingMetadata(locale: SiteLocale, path: TranslatedPath, title:
       siteName: 'LifeCareLog',
       type: 'website',
       locale: { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP' }[locale],
-      images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'LifeCareLog' }],
+      images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'LifeCareLog — Small things, better days.' }],
     },
     twitter: { card: 'summary_large_image', title, description, images: ['/og-image.png'] },
   }

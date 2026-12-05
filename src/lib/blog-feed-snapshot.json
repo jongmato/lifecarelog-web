@@ -1,0 +1,17 @@
+[
+  {
+    "title": "테스트를 조용히 약하게 만드는 변경 3가지 잡아내기",
+    "url": "https://blog.lifecarelog.co.kr/post/devlog/test-tamper-check-silenced-stubs-thresholds/",
+    "date": "2026-11-16"
+  },
+  {
+    "title": "하이브리드 검색 RRF, 두 갈래 깊이를 맞춘 이유",
+    "url": "https://blog.lifecarelog.co.kr/post/devlog/hybrid-search-rrf-equal-depth-fix/",
+    "date": "2026-11-13"
+  },
+  {
+    "title": "robots.txt 와일드카드 처리 기록: ReDoS 수정",
+    "url": "https://blog.lifecarelog.co.kr/post/devlog/robots-wildcard-redos-build-log/",
+    "date": "2026-11-11"
+  }
+]
