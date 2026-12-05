@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "LifeCareLog | Independent Software Studio",
-    "description": "LifeCareLog is an independent software studio by Jonghyeon Won. Explore Madilog, a diary and planner for iPhone and iPad, and the developer’s journal."
+    "description": "LifeCareLog is an independent software studio. Explore Madilog, a diary and planner for iPhone and iPad, and the developer’s journal."
   },
   "nav": {
     "services": "Services",
@@ -262,7 +262,7 @@
   "home": {
     "byline": "LifeCareLog · 라이프케어로그",
     "headline": "Small things,\nbetter days.",
-    "intro": "LifeCareLog is an independent software studio by Jonghyeon Won. I build useful, friendly tools for the little problems in everyday life.",
+    "intro": "LifeCareLog is an independent software studio. I build useful, friendly tools for the little problems in everyday life.",
     "heroAlt": "Day Pocket, a little paper house holding a sun orb at a workshop desk",
     "storyTitle": "Building for someone\nwho needs it.",
     "story": "As a frontend developer, I worked on investment platforms, automotive services, accounting systems, and educational tools. Those experiences taught me that even a small feature can make someone’s day easier.",
@@ -274,7 +274,7 @@
     "articleLanguage": "in Korean",
     "aboutLink": "Our story",
     "founderLabel": "Meet the maker",
-    "founderName": "Jonghyeon Won · Independent developer",
+    "makerRole": "Independent developer",
     "turningPoint": "I wanted to solve the everyday problems I encountered myself, from start to finish. That is how LifeCareLog began. I now learn, design, develop, and operate useful little tools on my own.",
     "visionLabel": "Our vision",
     "visionTitle": "A world where everyone can care for their own day.",

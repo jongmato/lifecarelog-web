@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "LifeCareLog | 個人開発者のソフトウェア工房",
-    "description": "Jonghyeon Wonが運営する個人開発ブランドLifeCareLog。iPhone・iPadの日記と手帳、Madilogや開発記録を紹介します。"
+    "description": "個人開発ブランドLifeCareLog。iPhone・iPadの日記と手帳、Madilogや開発記録を紹介します。"
   },
   "nav": {
     "services": "サービス",
@@ -262,7 +262,7 @@
   "home": {
     "byline": "LifeCareLog · 라이프케어로그",
     "headline": "小さなことから、\nよりよい毎日へ。",
-    "intro": "LifeCareLogはJonghyeon Wonが運営する個人開発ブランドです。日々の困りごとに気づき、やさしく使える道具を作っています。",
+    "intro": "LifeCareLogは個人開発ブランドです。日々の困りごとに気づき、やさしく使える道具を作っています。",
     "heroAlt": "作業机で太陽の玉を抱える紙の家、Day Pocket",
     "storyTitle": "一人でも必要とする\nサービスを作りたい。",
     "story": "フロントエンド開発者として投資、車、会計、教育などのサービスを作ってきました。小さな機能でも、誰かの一日を楽にできると感じました。",
@@ -274,7 +274,7 @@
     "articleLanguage": "韓国語",
     "aboutLink": "LifeCareLogについて",
     "founderLabel": "作る人",
-    "founderName": "Jonghyeon Won · 個人開発者",
+    "makerRole": "個人開発者",
     "turningPoint": "自分が日々感じる不便を、自分の手で最初から最後まで解決したいと思い、LifeCareLogを始めました。企画、デザイン、開発、運営を一人で学びながら、小さな道具を作っています。",
     "visionLabel": "目指していること",
     "visionTitle": "誰もが自分の一日を大切にできるように。",

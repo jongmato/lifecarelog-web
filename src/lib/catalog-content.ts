@@ -11,7 +11,7 @@ export function llmsText(items: ReturnType<typeof productLinks>) {
   return [
     '# LifeCareLog (라이프케어로그)',
     '',
-    '> 원종현이 운영하는 1인 개발자 브랜드. 일상을 돌보는 소프트웨어를 만들고 개발 과정을 기록해요.',
+    '> 일상을 돌보는 소프트웨어를 만드는 1인 개발자 브랜드. 개발 과정을 기록해요.',
     '',
     '## 공식 사이트',
     `- [브랜드 소개](${SITE_URL}/): 브랜드의 목표와 만드는 사람`,

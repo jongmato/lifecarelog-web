@@ -146,7 +146,6 @@ export default function TermsPage() {
           <h2 className="text-lg font-semibold text-foreground mb-3">제13조 (연락처)</h2>
           <ul className="list-disc pl-5 space-y-1.5">
             <li>운영자: lifecarelog</li>
-            <li>대표: 원종현</li>
             <li>이메일: support@lifecarelog.co.kr</li>
             <li>웹사이트: lifecarelog.co.kr</li>
           </ul>

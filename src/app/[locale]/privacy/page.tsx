@@ -387,8 +387,7 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-lg font-semibold text-foreground mb-3">제14조 (개인정보 보호책임자 및 열람청구 접수처)</h2>
           <ul className="list-disc pl-5 space-y-1.5">
-            <li>개인정보 보호책임자: 원종현</li>
-            <li>직책: 대표</li>
+            <li>개인정보 보호업무 및 고충처리 담당: LifeCareLog 운영자</li>
             <li>이메일: support@lifecarelog.co.kr</li>
             <li>열람청구 및 고충처리 접수처: support@lifecarelog.co.kr</li>
           </ul>
