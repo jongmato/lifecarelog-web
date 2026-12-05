@@ -141,7 +141,7 @@
     "terms": "利用規約",
     "privacy": "プライバシーポリシー",
     "navigation": "フッターメニュー",
-    "koreanOnly": "（韓国語）"
+    "koreanOnly": "（韓国語原文）"
   },
   "notFound": {
     "title": "ここには何もありません。",
@@ -320,5 +320,29 @@
     "feedbackLink": "日々の小さな困りごとを工房に届ける",
     "productQuickLink": "製品を見る",
     "secretTip": "大げさな記録でなくても大丈夫。今日のひとことから始めましょう。"
+  },
+  "states": {
+    "notFoundTitle": "このページはポケットにありません。",
+    "notFoundDescription": "ページが移動したか、アドレスが異なる可能性があります。",
+    "notFoundRecovery": "ホームからほかのページを探してみてください。",
+    "errorLabel": "エラーが発生しました",
+    "errorTitle": "もう一度、明かりを灯しましょう。",
+    "errorDescription": "ページを読み込めませんでした。",
+    "errorRecovery": "もう一度読み込んでみてください。",
+    "home": "ホームに戻る",
+    "retry": "再試行する",
+    "loading": "小さな一歩ずつ、準備しています。"
+  },
+  "documentLocale": {
+    "label": "原文について",
+    "libraryTitle": "資料室",
+    "articleTitle": "ブログ下書きプロンプト",
+    "pricingTitle": "制作料金",
+    "termsTitle": "利用規約",
+    "privacyTitle": "プライバシーポリシー",
+    "description": "以下の詳細は韓国語で提供しています。ご質問はメールでお問い合わせください。",
+    "legalNotice": "以下の韓国語が原文です。公式翻訳はありません。ご質問はメールでお問い合わせください。",
+    "originalLink": "韓国語原文を見る",
+    "contact": "メールで問い合わせ"
   }
 }

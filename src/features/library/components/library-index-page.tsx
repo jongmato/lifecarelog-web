@@ -1,11 +1,13 @@
-import Link from 'next/link'
+import { Link } from '@/i18n/navigation'
+import { OriginalDocumentNotice } from '@/shared/components/states/original-document-notice'
 import { ArrowRight } from 'lucide-react'
 import { BentoCard } from '@/features/landing/components/bento-card'
 
 // ponytail: 자료 1건뿐이라 인라인 렌더. 2건+ 되면 목록 데이터를 배열로 뽑아 map.
 export function LibraryIndexPage() {
   return (
-    <main className="flex flex-1 flex-col px-4 sm:px-6 py-12 sm:py-16">
+    <main id="main-content" lang="ko" className="flex flex-1 flex-col px-4 sm:px-6 py-12 sm:py-16">
+      <div className="mx-auto w-full max-w-[880px]"><OriginalDocumentNotice document="library" /></div>
       <div className="w-full max-w-[880px] mx-auto">
         <div className="mb-10">
           <h1 className="font-sans text-3xl sm:text-4xl font-bold text-foreground mb-3">

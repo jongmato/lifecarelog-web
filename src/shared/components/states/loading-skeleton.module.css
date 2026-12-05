@@ -1,0 +1,30 @@
+.block {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .block::after {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 0;
+    width: 36%;
+    content: '';
+    background: var(--surface);
+    opacity: .42;
+    animation: shimmer 1.8s linear infinite;
+  }
+}
+
+@keyframes shimmer {
+  from { transform: translateX(-100%) }
+  to { transform: translateX(280%) }
+}
+
+.heroArt {
+  max-width: 380px;
+  aspect-ratio: 380/360;
+}

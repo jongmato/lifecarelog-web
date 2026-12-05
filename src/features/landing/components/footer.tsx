@@ -28,16 +28,16 @@ export function Footer({ onContact, featured }: { onContact: () => void; feature
             {featured && <a href={featured.href}>{product(`${featured.id}.name`)}</a>}
             <a href={BLOG_URL}>{nav('blog')}</a>
             <Link href="/services">{nav('services')}</Link>
-            <Link locale="ko" href="/library">{nav('library')}{koreanOnly}</Link>
-            <Link locale="ko" href="/pricing">{nav('pricing')}{koreanOnly}</Link>
+            <Link href="/library">{nav('library')}{koreanOnly}</Link>
+            <Link href="/pricing">{nav('pricing')}{koreanOnly}</Link>
             <button type="button" onClick={onContact}>{nav('contact')}</button>
           </nav>
         </div>
         <div className="mt-4 flex flex-wrap items-center justify-between gap-x-6 border-t pt-4">
           <div className="flex flex-wrap items-center gap-x-4">
             <span>{t('copyright', { year: new Date().getFullYear() })}</span>
-            <Link locale="ko" href="/terms" className="inline-flex min-h-11 items-center hover:underline">{t('terms')}{koreanOnly}</Link>
-            <Link locale="ko" href="/privacy" className="inline-flex min-h-11 items-center hover:underline">{t('privacy')}{koreanOnly}</Link>
+            <Link href="/terms" className="inline-flex min-h-11 items-center hover:underline">{t('terms')}{koreanOnly}</Link>
+            <Link href="/privacy" className="inline-flex min-h-11 items-center hover:underline">{t('privacy')}{koreanOnly}</Link>
           </div>
           <div className="flex">
             {socials.map(({ icon: Icon, href, name }) => (

@@ -1,12 +1,14 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import type { SiteLocale } from '@/lib/site-metadata'
+import { OriginalDocumentNotice, originalDocumentMetadata } from '@/shared/components/states/original-document-notice'
+import { Link } from '@/i18n/navigation'
 
 // Internal link component for hash navigation (/#contact)
 function ContactLink({ className, children }: { className: string; children: React.ReactNode }) {
   return <Link href="/#contact" className={className}>{children}</Link>
 }
 
-export const metadata: Metadata = {
+const metadata: Metadata = {
   alternates: { canonical: '/pricing' },
   title: '웹 서비스 제작 요금 — LifeCareLog — LifeCareLog',
   description: 'LifeCareLog의 랜딩페이지·웹사이트·웹앱 제작 요금과 유지보수 안내',
@@ -57,9 +59,14 @@ const DEV_TIERS = [
   },
 ]
 
+export async function generateMetadata({ params }: { params: Promise<{ locale: SiteLocale }> }) {
+  return originalDocumentMetadata((await params).locale, 'pricing', metadata)
+}
+
 export default function PricingPage() {
   return (
-    <main className="max-w-[960px] mx-auto px-4 sm:px-6 py-16 sm:py-24">
+    <main id="main-content" lang="ko" className="w-full min-w-0 max-w-[960px] mx-auto px-4 sm:px-6 py-16 sm:py-24">
+      <OriginalDocumentNotice document="pricing" />
       <h1 className="text-2xl sm:text-3xl font-bold text-foreground mb-2">
         웹 서비스 제작 요금
       </h1>

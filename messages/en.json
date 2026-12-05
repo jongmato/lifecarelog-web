@@ -141,7 +141,7 @@
     "terms": "Terms of service",
     "privacy": "Privacy policy",
     "navigation": "Footer links",
-    "koreanOnly": " (KO)"
+    "koreanOnly": " (Korean original)"
   },
   "notFound": {
     "title": "Nothing here.",
@@ -320,5 +320,29 @@
     "feedbackLink": "Suggest an everyday problem to the workshop",
     "productQuickLink": "Products",
     "secretTip": "A little record is enough. Start with one moment from today."
+  },
+  "states": {
+    "notFoundTitle": "This page is not in our pocket.",
+    "notFoundDescription": "The page may have moved, or the address may be incorrect.",
+    "notFoundRecovery": "Find another story on our home page.",
+    "errorLabel": "Something went wrong",
+    "errorTitle": "Let’s turn the light back on.",
+    "errorDescription": "We could not load this page.",
+    "errorRecovery": "Try loading it again.",
+    "home": "Back to home",
+    "retry": "Try again",
+    "loading": "Getting things ready, one little step at a time."
+  },
+  "documentLocale": {
+    "label": "About this document",
+    "libraryTitle": "Resource library",
+    "articleTitle": "Blog draft prompts",
+    "pricingTitle": "Development pricing",
+    "termsTitle": "Terms of service",
+    "privacyTitle": "Privacy policy",
+    "description": "The details below are available in Korean. Contact us by email if you have questions.",
+    "legalNotice": "The Korean text below is the original document. An official English translation is not available; email us with questions.",
+    "originalLink": "Open Korean original",
+    "contact": "Email us"
   }
 }

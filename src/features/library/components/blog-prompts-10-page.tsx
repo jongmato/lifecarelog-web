@@ -1,4 +1,5 @@
-import Link from 'next/link'
+import { Link } from '@/i18n/navigation'
+import { OriginalDocumentNotice } from '@/shared/components/states/original-document-notice'
 import { ArrowLeft } from 'lucide-react'
 import { BLOG_PROMPTS_10 } from '@/content/library/blog-prompts-10'
 import { CopyPromptBlock } from './copy-prompt-block'
@@ -6,7 +7,8 @@ import { SubscribeForm } from './subscribe-form'
 
 export function BlogPrompts10Page() {
   return (
-    <main className="flex flex-1 flex-col px-4 sm:px-6 py-12 sm:py-16">
+    <main id="main-content" lang="ko" className="flex flex-1 flex-col px-4 sm:px-6 py-12 sm:py-16">
+      <div className="mx-auto w-full max-w-[880px]"><OriginalDocumentNotice document="article" /></div>
       <div className="w-full max-w-[720px] mx-auto">
         <Link
           href="/library"
