@@ -40,10 +40,10 @@ export async function LetterSection() {
             <h3 className="mt-2 text-2xl font-semibold leading-tight tracking-tight">{issue?.title ?? t('letterFallback')}</h3>
             {signup && <p className="mt-4 text-sm leading-relaxed text-fg-muted">{t(open ? 'letterOpen' : 'letterClosed')}</p>}
             <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2">
-              <a href={open ? front : issue?.url ?? front} className={buttonVariants({ variant: 'outline', className: 'min-h-12 px-6' })}>
+              <a href={open ? front : issue?.url ?? front} data-cta={open ? 'letter_signup' : 'letter_read'} className={buttonVariants({ variant: 'outline', className: 'min-h-12 px-6' })}>
                 {t(open ? 'letterSubscribe' : issue ? 'letterRead' : 'letterBrowse')} <ArrowRight size={16} aria-hidden="true" />
               </a>
-              <a href={BLOG_URL + feed} className="inline-flex min-h-11 items-center gap-2 text-sm text-accent underline underline-offset-4"><Rss size={16} aria-hidden="true" />{t('letterRss')}</a>
+              <a href={BLOG_URL + feed} data-cta="letter_rss" className="inline-flex min-h-11 items-center gap-2 text-sm text-accent underline underline-offset-4"><Rss size={16} aria-hidden="true" />{t('letterRss')}</a>
             </div>
           </div>
         </article>

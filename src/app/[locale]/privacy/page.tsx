@@ -417,6 +417,14 @@ export default function PrivacyPage() {
             변경 내용과 시행일을 공지합니다.
           </p>
         </section>
+        <section>
+          <h2 className="text-lg font-semibold text-foreground mb-3">제17조 (웹사이트 방문 기록)</h2>
+          <p>
+            서비스를 고치고 홍보가 어디서 통하는지 알기 위해 본 화면, 머문 시간, 들어온 경로, 나라, 언어, 기기·브라우저 종류, 오류 정보를
+            자체 서버(Cloudflare)에 기록합니다. 쿠키를 쓰지 않고 IP 주소는 저장하지 않으며, 방문 기록은 30일, 오류 기록은 최대 180일 뒤 지우고
+            하루 합계만 400일 보관합니다. 원하지 않으면 주소 끝에 <code>?obs=off</code>를 붙여 한 번 열어 주세요. 그 브라우저는 더 이상 기록하지 않습니다.
+          </p>
+        </section>
       </div>
     </main>
   )

@@ -34,7 +34,7 @@ export async function LandingPage() {
           <p className="text-sm text-fg-muted">{hire('label')}</p>
           <h2 id="hire-title" className="mt-4 text-2xl font-semibold leading-tight tracking-tight lg:text-[32px]">{hire('homeTitle')}</h2>
           <p className="mt-4 max-w-lg leading-7 text-fg-muted">{hire('homeBody')}</p>
-          <Link href="/work" className="mt-4 inline-flex min-h-11 items-center gap-2 text-accent underline underline-offset-4">
+          <Link href="/work" data-cta="home_work" className="mt-4 inline-flex min-h-11 items-center gap-2 text-accent underline underline-offset-4">
             {hire('homeLink')} <ArrowRight size={16} aria-hidden="true" />
           </Link>
         </div>

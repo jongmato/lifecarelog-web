@@ -23,7 +23,7 @@ export function WorkPage({ locale }: { locale: SiteLocale }) {
         <h1 id="work-title" className="mt-4 text-[32px] font-semibold leading-tight tracking-tight whitespace-pre-line lg:text-[48px]">{t('title')}</h1>
         <p className="mt-6 max-w-2xl leading-7 text-fg-muted">{t('intro')}</p>
         <p className="mt-4 max-w-2xl font-semibold leading-7">{price ? t('price', { price }) : t('priceLater')}</p>
-        <a href="#contact" className={cn(buttonVariants(), 'mt-6 h-auto min-h-[48px] rounded-full px-[24px] py-2 font-semibold')}>
+        <a href="#contact" data-cta="work_ask" className={cn(buttonVariants(), 'mt-6 h-auto min-h-[48px] rounded-full px-[24px] py-2 font-semibold')}>
           {t('cta')} <ArrowRight size={18} aria-hidden="true" className="shrink-0" />
         </a>
       </section>
@@ -77,7 +77,7 @@ export function WorkPage({ locale }: { locale: SiteLocale }) {
           <div className="border-t pt-6">
             <h3 className="font-semibold">{t('buildTitle')}</h3>
             <p className="mt-2 leading-7 text-fg-muted">{t('buildBody')}</p>
-            <Link href="/pricing" className="mt-2 inline-flex min-h-11 items-center gap-2 text-accent underline underline-offset-4">{t('buildLink')} <ArrowRight size={16} aria-hidden="true" /></Link>
+            <Link href="/pricing" data-cta="work_pricing" className="mt-2 inline-flex min-h-11 items-center gap-2 text-accent underline underline-offset-4">{t('buildLink')} <ArrowRight size={16} aria-hidden="true" /></Link>
           </div>
         </div>
       </section>

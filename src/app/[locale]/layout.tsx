@@ -6,6 +6,7 @@ import { Providers } from '@/app/providers'
 import { geist } from '@/app/fonts'
 import { PageShell } from '@/widgets/page-shell'
 import { AnalyticsConsent } from '@/shared/components/analytics-consent'
+import { CtaTracker } from '@/shared/components/cta-tracker'
 import { JsonLd } from '@/shared/components/json-ld'
 import { routing, type Locale } from '@/i18n/routing'
 import { SITE_URL } from '@/lib/site-metadata'
@@ -68,6 +69,14 @@ export default async function LocaleLayout({
       suppressHydrationWarning
     >
       <head>
+        {/* lcl-observe first-party tracker: no cookies, no IP stored (privacy page, article 17) */}
+        <script
+          defer
+          src="https://obs.lifecarelog.co.kr/t.js"
+          data-product="lifecarelog-web"
+          data-key="fObA6_x6xNuRWN0axAEsCVWz50ghEeBB"
+          data-release={process.env.NEXT_PUBLIC_OBS_RELEASE}
+        />
         {/* Preconnect to Pretendard CDN to reduce font load latency */}
         <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
         {/* Speculation Rules — prerender /services and /pricing for instant navigation.
@@ -106,6 +115,7 @@ export default async function LocaleLayout({
           </Providers>
         </NextIntlClientProvider>
         <JsonLd />
+        <CtaTracker />
         <AnalyticsConsent
           gaId={process.env.NEXT_PUBLIC_GA_ID}
           clarityId={process.env.NEXT_PUBLIC_CLARITY_ID}

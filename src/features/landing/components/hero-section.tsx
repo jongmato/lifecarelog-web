@@ -22,10 +22,10 @@ export function HeroSection() {
         </h1>
         <p className="mt-6 max-w-md text-base leading-7 text-fg-muted">{t('intro')}</p>
         <div className="mt-8 flex flex-wrap items-center gap-2">
-          <a href="#projects" className={cn(buttonVariants(), 'h-auto min-h-[48px] max-w-full rounded-full px-[24px] py-2 text-center font-semibold')}>
+          <a href="#projects" data-cta="hero_products" className={cn(buttonVariants(), 'h-auto min-h-[48px] max-w-full rounded-full px-[24px] py-2 text-center font-semibold')}>
             {workshop('productQuickLink')} <ArrowRight size={18} aria-hidden="true" className="shrink-0" />
           </a>
-          <Link href="/work" className="inline-flex min-h-11 items-center rounded-md px-2 text-sm text-accent underline underline-offset-4 focus-visible:outline-accent">
+          <Link href="/work" data-cta="hero_work" className="inline-flex min-h-11 items-center rounded-md px-2 text-sm text-accent underline underline-offset-4 focus-visible:outline-accent">
             {hire('heroLink')}
           </Link>
         </div>

@@ -24,8 +24,8 @@ export function ProductCard({ product, wide = false }: { product: Product; wide?
         <p className="mt-2 font-semibold">{copy('tagline')}</p>
         <p className="mt-4 leading-7 text-fg-muted">{copy('description')}</p>
         <div className="mt-4 flex flex-wrap gap-x-6">
-          {product.storeHref && <a href={product.storeHref} aria-label={`${t('storeLink')}: ${copy('name')}`} className={`${link} font-semibold`}>{t('storeLink')} <ArrowUpRight size={16} aria-hidden="true" /></a>}
-          <a href={product.href} className={link}>{copy('link')} <ArrowUpRight size={16} aria-hidden="true" /></a>
+          {product.storeHref && <a href={product.storeHref} data-cta={`store_${product.id}`} aria-label={`${t('storeLink')}: ${copy('name')}`} className={`${link} font-semibold`}>{t('storeLink')} <ArrowUpRight size={16} aria-hidden="true" /></a>}
+          <a href={product.href} data-cta={`site_${product.id}`} className={link}>{copy('link')} <ArrowUpRight size={16} aria-hidden="true" /></a>
         </div>
       </div>
       {shots.length === 2 ? (
