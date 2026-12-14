@@ -7,8 +7,9 @@ const fixture = (id: string, featured = false, status: Product['status'] = 'site
 test('the real catalog contains only verified product introduction links', () => {
   const portfolio = selectPortfolio(products)
   assert.equal(portfolio.featured?.id, 'madilog')
-  assert.equal(portfolio.all.length, 1)
+  assert.deepEqual(portfolio.all.map(p => p.id), ['madilog', 'wedday', 'kpeek'])
   assert.equal(portfolio.featured?.href, 'https://madilog.lifecarelog.co.kr/')
+  assert.deepEqual(portfolio.more.map(p => p.href), ['https://wedday.lifecarelog.co.kr/', 'https://kpeek.lifecarelog.co.kr/'])
 })
 
 test('portfolio grows without exposing drafts or duplicating the featured product', () => {

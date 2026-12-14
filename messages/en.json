@@ -162,7 +162,21 @@
     },
     "site_live": "Product site live",
     "app_live": "App available",
-    "empty": "No public products yet."
+    "empty": "No public products yet.",
+    "wedday": {
+      "name": "WeDDay",
+      "category": "Wedding planning",
+      "tagline": "A shared wedding budget for two.",
+      "description": "An iPhone app for couples planning a wedding in Korea: log what you have paid and what is still due, see the budget left at a glance, and keep the schedule, to-dos, and D-day together. Available in Korea only.",
+      "link": "Explore WeDDay"
+    },
+    "kpeek": {
+      "name": "KPEEK",
+      "category": "Korea travel",
+      "tagline": "Take a peek at Korea.",
+      "description": "A free web guide to new shops, festivals, pop-ups, and travel tips in Seoul, Busan, and beyond, all on a map. Stamp the places you visit to keep your own travel log.",
+      "link": "Explore KPEEK"
+    }
   },
   "about": {
     "sectionLabel": "About",
