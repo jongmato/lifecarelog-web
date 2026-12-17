@@ -10,7 +10,7 @@ function ContactLink({ className, children }: { className: string; children: Rea
 
 const metadata: Metadata = {
   alternates: { canonical: '/pricing' },
-  title: '웹 서비스 제작 요금 — LifeCareLog — LifeCareLog',
+  title: '웹 서비스 제작 요금 — LifeCareLog',
   description: 'LifeCareLog의 랜딩페이지·웹사이트·웹앱 제작 요금과 유지보수 안내',
 }
 

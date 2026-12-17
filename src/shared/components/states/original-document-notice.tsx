@@ -2,7 +2,7 @@ import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
-import type { SiteLocale } from '@/lib/site-metadata'
+import { shareCard, type SiteLocale } from '@/lib/site-metadata'
 
 const paths = {
   library: '/library',
@@ -15,9 +15,11 @@ const paths = {
 type Document = keyof typeof paths
 
 export async function originalDocumentMetadata(locale: SiteLocale, document: Document, original: Metadata): Promise<Metadata> {
-  if (locale === 'ko') return original
+  const url = String(original.alternates?.canonical ?? paths[document])
+  if (locale === 'ko') return { ...original, ...shareCard(locale, url, String(original.title), String(original.description)) }
   const t = await getTranslations({ locale, namespace: 'documentLocale' })
-  return { ...original, title: `${t(`${document}Title`)} — LifeCareLog`, description: t('description') }
+  const title = `${t(`${document}Title`)} — LifeCareLog`
+  return { ...original, title, description: t('description'), ...shareCard(locale, url, title, t('description')) }
 }
 
 export function OriginalDocumentNotice({ document }: { document: Document }) {

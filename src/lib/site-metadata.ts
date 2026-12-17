@@ -26,16 +26,12 @@ export function sitemapPaths() {
   ]
 }
 
-export function landingMetadata(locale: SiteLocale, path: TranslatedPath, title: string, description: string): Metadata {
-  const alternates = localizedAlternates(locale, path)
+export function shareCard(locale: SiteLocale, url: string, title: string, description: string): Pick<Metadata, 'openGraph' | 'twitter'> {
   return {
-    title,
-    description,
-    alternates,
     openGraph: {
       title,
       description,
-      url: alternates.canonical,
+      url,
       siteName: 'LifeCareLog',
       type: 'website',
       locale: { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP' }[locale],
@@ -43,4 +39,9 @@ export function landingMetadata(locale: SiteLocale, path: TranslatedPath, title:
     },
     twitter: { card: 'summary_large_image', title, description, images: ['/og-image.png'] },
   }
+}
+
+export function landingMetadata(locale: SiteLocale, path: TranslatedPath, title: string, description: string): Metadata {
+  const alternates = localizedAlternates(locale, path)
+  return { title, description, alternates, ...shareCard(locale, alternates.canonical, title, description) }
 }
