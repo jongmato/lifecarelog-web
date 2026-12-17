@@ -1,0 +1,3 @@
+# ship-gate fast (~/ai-company/bin/ship-gate.sh). No unit tests yet: typecheck + lint + bundle check.
+corepack pnpm -s typecheck
+corepack pnpm -s lint

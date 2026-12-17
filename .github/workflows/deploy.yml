@@ -3,6 +3,7 @@ name: Deploy to Cloudflare Workers
 on:
   push:
     branches: [main]
+    paths-ignore: ['docs/**', '**/*.md']   # docs-only pushes do not redeploy production
   workflow_dispatch:
 
 concurrency:
@@ -61,3 +62,18 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      # Post-deploy smoke: key URLs must answer 200 (retries cover edge propagation). On failure the job goes red
+      # and the rollback is one command: pnpm exec wrangler rollback  (or Cloudflare dashboard -> Deployments).
+      - name: 배포 후 스모크 (200 확인)
+        run: |
+          for path in / /en /library; do
+            ok=''; code=none
+            for _ in 1 2 3 4 5 6; do
+              # curl inside the condition: a DNS/TLS blip must retry, not end the step under bash -e
+              if code="$(curl -s --connect-timeout 5 --max-time 15 -o /dev/null -w '%{http_code}' "https://lifecarelog.co.kr$path")" && [ "$code" = 200 ]; then ok=1; break; fi
+              sleep 10
+            done
+            [ -n "$ok" ] || { echo "::error::$path returned $code after deploy. Roll back: pnpm exec wrangler rollback"; exit 1; }
+            echo "200 $path"
+          done
