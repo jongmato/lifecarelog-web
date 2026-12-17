@@ -68,10 +68,10 @@ jobs:
       - name: 배포 후 스모크 (200 확인)
         run: |
           for path in / /en /library; do
-            ok=''
+            ok=''; code=none
             for _ in 1 2 3 4 5 6; do
-              code="$(curl -s -o /dev/null -w '%{http_code}' "https://lifecarelog.co.kr$path")"
-              [ "$code" = 200 ] && { ok=1; break; }
+              # curl inside the condition: a DNS/TLS blip must retry, not end the step under bash -e
+              if code="$(curl -s --connect-timeout 5 --max-time 15 -o /dev/null -w '%{http_code}' "https://lifecarelog.co.kr$path")" && [ "$code" = 200 ]; then ok=1; break; fi
               sleep 10
             done
             [ -n "$ok" ] || { echo "::error::$path returned $code after deploy. Roll back: pnpm exec wrangler rollback"; exit 1; }
