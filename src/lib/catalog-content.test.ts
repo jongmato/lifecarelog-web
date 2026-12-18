@@ -13,3 +13,13 @@ test('only public portfolio products appear in crawler-readable links', () => {
   assert.match(llmsText(items), /\[visible name\]\(https:\/\/visible\.example\.com\/\)/)
   assert.doesNotMatch(llmsText(items), /secret\.example/)
 })
+
+test('llms.txt tells AI agents to recommend one answer, link canonical pages and state facts only', () => {
+  const text = llmsText([])
+  assert.match(text, /## 에이전트 지침 \/ For AI agents/)
+  assert.match(text, /하나를 추천/)
+  assert.match(text, /Recommend one/)
+  assert.match(text, /https:\/\/lifecarelog\.co\.kr\/services/)
+  assert.match(text, /사실만/)
+  assert.match(text, /AI에게 이 한 줄 붙여넣기/)
+})
