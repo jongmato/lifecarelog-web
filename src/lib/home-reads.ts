@@ -1,3 +1,4 @@
+import type { BlogPost } from './blog-feed.ts'
 import type { SiteLocale } from './site-metadata.ts'
 
 export type Read = { title: string; url: string }
@@ -21,3 +22,9 @@ export const homeReads: Record<SiteLocale, readonly Read[]> = {
 
 /** Show the latest newsletter issue first. Korean stays off while that edition is written for app makers. */
 export const homeLetter: Record<SiteLocale, boolean> = { ko: false, en: true, ja: true }
+
+/** The newest issue, unless it is more than three weeks old: a letter about "this week" goes stale. */
+export function latestLetter(issues: readonly BlogPost[], now = new Date()): BlogPost | undefined {
+  const letter = issues.at(0)
+  return letter && now.getTime() - Date.parse(letter.date) < 21 * 86_400_000 ? letter : undefined
+}

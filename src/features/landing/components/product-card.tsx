@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import { useLocale, useTranslations } from 'next-intl'
 import { ArrowUpRight } from 'lucide-react'
-import type { Product } from '@/lib/products'
+import { productUrl, type Product } from '@/lib/products'
 import styles from './workshop.module.css'
 
 const link = 'inline-flex min-h-11 items-center gap-2 text-accent underline underline-offset-4'
@@ -11,6 +11,7 @@ export function ProductCard({ product, wide = false }: { product: Product; wide?
   const t = useTranslations('work')
   const locale = useLocale()
   const shots = product.shots?.(locale) ?? []
+  const url = productUrl(product, locale)
   const copy = (key: string) => t(`${product.id}.${key}`)
 
   return (
@@ -25,7 +26,7 @@ export function ProductCard({ product, wide = false }: { product: Product; wide?
         <p className={`${shots.length ? 'mt-4' : 'mt-2'} leading-7 text-fg-muted`}>{copy('description')}</p>
         <div className="mt-4 flex flex-wrap gap-x-6">
           {product.storeHref && <a href={product.storeHref} data-cta={`store_${product.id}`} aria-label={`${t('storeLink')}: ${copy('name')}`} className={`${link} font-semibold`}>{t('storeLink')} <ArrowUpRight size={16} aria-hidden="true" /></a>}
-          <a href={product.href} data-cta={`site_${product.id}`} className={link}>{copy('link')} <ArrowUpRight size={16} aria-hidden="true" /></a>
+          {url !== product.storeHref && <a href={url} data-cta={`site_${product.id}`} className={link}>{copy('link')} <ArrowUpRight size={16} aria-hidden="true" /></a>}
         </div>
       </div>
       {shots.length === 2 ? (

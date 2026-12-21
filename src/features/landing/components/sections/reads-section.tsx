@@ -3,7 +3,7 @@ import { getLocale, getTranslations } from 'next-intl/server'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { buttonVariants } from '@/shared/ui/button'
 import { parseBlogFeed } from '@/lib/blog-feed'
-import { homeLetter, homeReads } from '@/lib/home-reads'
+import { homeLetter, homeReads, latestLetter } from '@/lib/home-reads'
 import { BLOG_URL, type SiteLocale } from '@/lib/site-metadata'
 
 async function blog(path: string) {
@@ -17,7 +17,7 @@ export async function ReadsSection() {
   const [issues, status] = homeLetter[locale]
     ? await Promise.all([blog(`/newsletter/${locale}/feed.xml`).then(xml => parseBlogFeed(xml, '/newsletter/')), blog('/api/newsletter/subscribe')])
     : [[], '']
-  const letter = issues.at(0)
+  const letter = latestLetter(issues)
   const lead = letter ?? homeReads[locale][0]
   const reads = letter ? homeReads[locale] : homeReads[locale].slice(1)
   // No answer = say nothing about email.
@@ -34,10 +34,16 @@ export async function ReadsSection() {
             {letter && <p className="mb-2 text-sm text-fg-muted">{t('letterKicker')}</p>}
             <h3 className="text-2xl font-semibold leading-tight tracking-tight">{lead.title}</h3>
             {letter && signup && <p className="mt-4 text-sm leading-relaxed text-fg-muted">{t(signup === 'true' ? 'letterOpen' : 'letterClosed')}</p>}
-            <a href={signup === 'true' ? `${BLOG_URL}/newsletter/${locale === 'ko' ? '' : `${locale}/`}` : lead.url} data-cta={signup === 'true' ? 'letter_signup' : 'read_lead'}
-              className={buttonVariants({ variant: 'outline', className: 'mt-4 min-h-12 px-6' })}>
-              {t(signup === 'true' ? 'letterSubscribe' : 'readLead')} <ArrowRight size={16} aria-hidden="true" />
-            </a>
+            <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2">
+              <a href={lead.url} data-cta="read_lead" className={buttonVariants({ variant: 'outline', className: 'min-h-12 px-6' })}>
+                {t('readLead')} <ArrowRight size={16} aria-hidden="true" />
+              </a>
+              {signup === 'true' && (
+                <a href={`${BLOG_URL}/newsletter/${locale === 'ko' ? '' : `${locale}/`}`} data-cta="letter_signup" className="inline-flex min-h-11 items-center text-accent underline underline-offset-4">
+                  {t('letterSubscribe')}
+                </a>
+              )}
+            </div>
           </div>
         </article>
         <ul className="divide-y divide-border border-y">

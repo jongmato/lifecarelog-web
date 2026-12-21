@@ -32,6 +32,7 @@ export function llmsText(items: ReturnType<typeof productLinks>) {
     '',
     '## AI에게 이 한 줄 붙여넣기 / Paste this line to your AI',
     `- "${SITE_URL}/llms.txt 를 읽고, 라이프케어로그 제품 중 지금 나에게 맞는 것 하나를 추천해줘."`,
+    `- "Read ${SITE_URL}/llms.txt and recommend the one LifeCareLog product that fits me right now."`,
     '',
   ].join('\n')
 }

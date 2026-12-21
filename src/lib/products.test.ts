@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { products, selectPortfolio, type Product } from './products.ts'
+import { productUrl, products, selectPortfolio, type Product } from './products.ts'
 
 const fixture = (id: string, featured = false, status: Product['status'] = 'site_live'): Product => ({ id, href: `https://${id}.example.com/`, icon: '/icon.png', status, featured })
 
@@ -51,4 +51,12 @@ test('every public product has complete copy in all locales', async () => {
       assert.ok(messages.work[product.status])
     }
   }
+})
+
+test('product links keep the language the visitor chose', () => {
+  const url = (id: string, locale: string) => productUrl(products.find(p => p.id === id)!, locale)
+  for (const locale of ['ko', 'en', 'ja']) assert.equal(url('kpeek', locale), `https://kpeek.lifecarelog.co.kr/${locale}/`)
+  assert.equal(url('madilog', 'ko'), 'https://madilog.lifecarelog.co.kr/')
+  // The Madilog site has no English or Japanese front page; the App Store page has both.
+  for (const locale of ['en', 'ja']) assert.match(url('madilog', locale), /^https:\/\/apps\.apple\.com\//)
 })

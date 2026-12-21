@@ -7,7 +7,6 @@
     "services": "Services",
     "about": "About",
     "contact": "Contact",
-    "pricing": "Pricing",
     "blog": "Blog",
     "library": "Library",
     "ariaLabel": "Main navigation",
@@ -73,7 +72,7 @@
       "shotAlt2": "A day highlighted in 10-minute blocks in Madilog"
     },
     "site_live": "On the web",
-    "app_live": "iPhone app",
+    "app_live": "App",
     "empty": "No public products yet.",
     "kpeek": {
       "name": "KPEEK",
@@ -83,7 +82,7 @@
       "link": "Explore KPEEK",
       "shotAlt": "The KPEEK map of Korea, with regions to tap"
     },
-    "sample_live": "On the web",
+    "sample_live": "Web · preview",
     "storeLink": "See it on the App Store"
   },
   "home": {
@@ -109,16 +108,16 @@
     "letterKicker": "Our latest letter",
     "letterSubscribe": "Get it by email",
     "letterClosed": "Email signup isn’t open yet, but you can read it here.",
-    "letterOpen": "You can get it by email too, and leave whenever you like.",
+    "letterOpen": "You can also get this letter by email, and unsubscribe anytime.",
     "readsTitle": "Good to know",
     "readsIntro": "Dates, trip notes and a little fun for the new year.",
     "readLead": "Read it"
   },
   "workshop": {
-    "productQuickLink": "See the apps",
+    "productQuickLink": "Take a look",
     "secretLabel": "A little sunshine hidden in the workshop",
     "secretMessage": "You found it! If you did one small thing today, that is enough. It is okay to take a little break.",
-    "secretTip": "A little record is enough. Start with one moment from today."
+    "secretTip": "A short note is enough. Start with one moment from today."
   },
   "states": {
     "notFoundTitle": "This page is not in our pocket.",
@@ -142,6 +141,8 @@
     "description": "The details below are available in Korean. Contact us by email if you have questions.",
     "legalNotice": "The Korean text below is the original document. An official English translation is not available; email us with questions.",
     "originalLink": "Open Korean original",
-    "contact": "Email us"
+    "contact": "Email us",
+    "visitRecord": "Visit records: LifeCareLog uses its own counter, which doesn’t use cookies. Google Analytics is gone. It records the pages you view and for how long, the buttons and external links you click, where you came from, your country, language, device and browser type, page speed, and errors. Your IP address and browser details are turned into a code that lasts one day; the IP address itself is not stored. Visit records are kept for 30 days, error records for 90 days, grouped errors for 180 days after they last happened, and daily visit summaries for 400 days. If you chose “Essential only” here before, it is already off in that browser.",
+    "visitOff": "Turn it off in this browser"
   }
 }

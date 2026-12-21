@@ -30,8 +30,10 @@ export function OriginalDocumentNotice({ document }: { document: Document }) {
     <aside lang={locale} aria-label={t('label')} className="mb-8 rounded-2xl border bg-surface p-6">
       <p className="font-semibold">{t(`${document}Title`)}</p>
       <p className="mt-2 text-sm leading-relaxed text-fg-muted">{t(document === 'terms' || document === 'privacy' ? 'legalNotice' : 'description')}</p>
+      {document === 'privacy' && <p className="mt-4 text-sm leading-relaxed text-fg-muted">{t('visitRecord')}</p>}
       <div className="mt-2 flex flex-wrap gap-x-4 text-sm">
         <Link locale="ko" href={paths[document]} hrefLang="ko" className="inline-flex min-h-11 items-center text-accent underline underline-offset-4">{t('originalLink')}</Link>
+        {document === 'privacy' && <a href={`/${locale}?obs=off`} className="inline-flex min-h-11 items-center text-accent underline underline-offset-4">{t('visitOff')}</a>}
         <a href="mailto:support@lifecarelog.co.kr" className="inline-flex min-h-11 items-center text-accent underline underline-offset-4">{t('contact')}</a>
       </div>
     </aside>

@@ -5,12 +5,11 @@ import { notFound } from 'next/navigation'
 import { Providers } from '@/app/providers'
 import { geist } from '@/app/fonts'
 import { PageShell } from '@/widgets/page-shell'
-import { AnalyticsConsent } from '@/shared/components/analytics-consent'
-import { CtaTracker } from '@/shared/components/cta-tracker'
+import { VisitTracker } from '@/shared/components/visit-tracker'
 import { JsonLd } from '@/shared/components/json-ld'
 import { routing, type Locale } from '@/i18n/routing'
 import { SITE_URL } from '@/lib/site-metadata'
-import { products, selectPortfolio } from '@/lib/products'
+import { productUrl, products, selectPortfolio } from '@/lib/products'
 import '@/app/globals.css'
 
 
@@ -69,14 +68,6 @@ export default async function LocaleLayout({
       suppressHydrationWarning
     >
       <head>
-        {/* lcl-observe first-party tracker: no cookies, no IP stored (privacy page, article 17) */}
-        <script
-          defer
-          src="https://obs.lifecarelog.co.kr/t.js"
-          data-product="lifecarelog-web"
-          data-key="fObA6_x6xNuRWN0axAEsCVWz50ghEeBB"
-          data-release={process.env.NEXT_PUBLIC_OBS_RELEASE}
-        />
         {/* Preconnect to Pretendard CDN to reduce font load latency */}
         <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
         {/* Speculation Rules — prerender /services and /pricing for instant navigation.
@@ -105,22 +96,17 @@ export default async function LocaleLayout({
         {/* Skip navigation for accessibility */}
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded-md focus:outline-none"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded-md focus:outline-none"
         >
-          {locale === 'ko' ? '본문으로 바로가기' : 'Skip to main content'}
+          {{ ko: '본문으로 바로가기', en: 'Skip to main content', ja: '本文へ移動' }[locale as Locale]}
         </a>
         <NextIntlClientProvider messages={messages}>
           <Providers>
-            <PageShell featured={featured && { id: featured.id, href: featured.href }}>{children}</PageShell>
+            <PageShell featured={featured && { id: featured.id, href: productUrl(featured, locale) }}>{children}</PageShell>
           </Providers>
         </NextIntlClientProvider>
         <JsonLd />
-        <CtaTracker />
-        <AnalyticsConsent
-          gaId={process.env.NEXT_PUBLIC_GA_ID}
-          clarityId={process.env.NEXT_PUBLIC_CLARITY_ID}
-          locale={locale}
-        />
+        <VisitTracker />
       </body>
     </html>
   )

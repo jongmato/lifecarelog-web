@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: S
 }
 
 export default function PrivacyPage() {
-  const effectiveDate = '2026년 5월 14일'
+  const effectiveDate = '2026년 12월 21일'
 
   return (
     <main id="main-content" lang="ko" className="w-full min-w-0 max-w-[720px] mx-auto px-4 sm:px-6 py-16 sm:py-24">
@@ -94,10 +94,10 @@ export default function PrivacyPage() {
                 <tr>
                   <td className="border px-3 py-2">이용 통계</td>
                   <td className="border px-3 py-2">비식별 통계 분석, 콘텐츠와 기능 개선</td>
-                  <td className="border px-3 py-2">접속 기록, 페이지 이용 패턴</td>
-                  <td className="border px-3 py-2">이용자 선택 동의</td>
-                  <td className="border px-3 py-2">선택</td>
-                  <td className="border px-3 py-2">동의 철회 또는 분석 도구 보관 기간까지</td>
+                  <td className="border px-3 py-2">방문 기록(제17조)</td>
+                  <td className="border px-3 py-2">서비스 개선과 안정성 확보를 위한 정당한 이익</td>
+                  <td className="border px-3 py-2">선택(제17조의 방법으로 끌 수 있음)</td>
+                  <td className="border px-3 py-2">제17조에 적은 기간</td>
                 </tr>
               </tbody>
             </table>
@@ -240,7 +240,7 @@ export default function PrivacyPage() {
                 </tr>
                 <tr>
                   <td className="border px-3 py-2">Cloudflare, Inc.</td>
-                  <td className="border px-3 py-2">콘텐츠 전송, 보안, 캐싱, Turnstile 봇 방지</td>
+                  <td className="border px-3 py-2">콘텐츠 전송, 보안, 캐싱, Turnstile 봇 방지, 방문 기록 저장</td>
                   <td className="border px-3 py-2">접속 기록, IP 주소, 기기 정보, Turnstile 검증 토큰</td>
                   <td className="border px-3 py-2">서비스 처리 기간</td>
                 </tr>
@@ -258,8 +258,8 @@ export default function PrivacyPage() {
                 </tr>
                 <tr>
                   <td className="border px-3 py-2">Google LLC</td>
-                  <td className="border px-3 py-2">분석 도구, 이미지/PDF 텍스트 추출, AI 처리</td>
-                  <td className="border px-3 py-2">접속 통계, 업로드 파일, 추출 텍스트</td>
+                  <td className="border px-3 py-2">이미지/PDF 텍스트 추출, AI 처리</td>
+                  <td className="border px-3 py-2">업로드 파일, 추출 텍스트</td>
                   <td className="border px-3 py-2">처리 후 즉시 삭제 또는 공급자 정책에 따른 기간</td>
                 </tr>
                 <tr>
@@ -267,12 +267,6 @@ export default function PrivacyPage() {
                   <td className="border px-3 py-2">AI 요약 보조 처리</td>
                   <td className="border px-3 py-2">마스킹된 텍스트</td>
                   <td className="border px-3 py-2">처리 후 즉시 삭제 또는 공급자 정책에 따른 기간</td>
-                </tr>
-                <tr>
-                  <td className="border px-3 py-2">Functional Software, Inc. (Sentry)</td>
-                  <td className="border px-3 py-2">오류 모니터링</td>
-                  <td className="border px-3 py-2">오류 로그, 기기 정보</td>
-                  <td className="border px-3 py-2">90일</td>
                 </tr>
               </tbody>
             </table>
@@ -282,9 +276,9 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-lg font-semibold text-foreground mb-3">제7조 (개인정보의 국외 이전)</h2>
           <p>
-            문의 접수, 예약 연결, 호스팅, 보안, 오류 모니터링, AI 처리 과정에서 일부 수탁자에게 개인정보가 국외 이전될 수
-            있습니다. 필수 이전을 거부하는 경우 문의, 예약, 연결 서비스 이용이 제한될 수 있으며, 통계 분석 목적 이전은 서비스
-            하단 동의 배너에서 거부하거나 철회할 수 있습니다.
+            문의 접수, 예약 연결, 호스팅, 보안, 방문 기록, AI 처리 과정에서 일부 수탁자에게 개인정보가 국외 이전될 수
+            있습니다. 필수 이전을 거부하는 경우 문의, 예약, 연결 서비스 이용이 제한될 수 있으며, 방문 기록은 제17조의 방법으로
+            끌 수 있습니다.
           </p>
           <div className="mt-3 overflow-x-auto">
             <table className="w-full border-collapse text-xs">
@@ -312,13 +306,6 @@ export default function PrivacyPage() {
                   <td className="border px-3 py-2">연결 서비스 이용 또는 AI 처리 요청 시 암호화된 네트워크 통신</td>
                   <td className="border px-3 py-2">인증, 데이터베이스, 텍스트 추출, AI 요약 보조. 처리 후 삭제 또는 공급자 정책상 기간</td>
                 </tr>
-                <tr>
-                  <td className="border px-3 py-2">Google Analytics, Sentry</td>
-                  <td className="border px-3 py-2">미국 등 서비스 제공 국가</td>
-                  <td className="border px-3 py-2">접속 기록, 이용 패턴, 오류 로그, 기기 정보</td>
-                  <td className="border px-3 py-2">동의 후 접속 또는 오류 발생 시 암호화된 네트워크 통신</td>
-                  <td className="border px-3 py-2">이용 통계, 오류 모니터링. 동의 철회 또는 각 정책상 기간까지</td>
-                </tr>
               </tbody>
             </table>
           </div>
@@ -327,13 +314,12 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-lg font-semibold text-foreground mb-3">제8조 (쿠키 및 행태정보)</h2>
           <p>
-            운영자는 로그인 유지, 보안, 서비스 이용 통계 분석을 위해 쿠키와 로컬스토리지를 사용할 수 있습니다. 현재 맞춤형
+            운영자는 로그인 유지, 보안, 화면 설정을 위해 쿠키와 로컬스토리지를 사용할 수 있습니다. 현재 맞춤형
             광고 목적의 행태정보 처리는 하지 않습니다.
           </p>
           <ul className="list-disc pl-5 space-y-1.5 mt-2">
             <li>필수 저장소: 보안, 언어 설정, 문의 보호, 연결 서비스 로그인 유지에 필요한 범위에서 사용합니다.</li>
-            <li>분석 저장소: Google Analytics는 이용자가 &ldquo;분석 허용&rdquo;을 선택한 뒤에만 로드됩니다.</li>
-            <li>동의 철회: 브라우저의 로컬스토리지에서 lifecarelog-analytics-consent 값을 삭제하거나 쿠키/사이트 데이터를 초기화하면 다시 선택할 수 있습니다.</li>
+            <li>방문 기록: 쿠키를 쓰지 않습니다. 기록하는 항목과 끄는 방법은 제17조에 있습니다.</li>
             <li>브라우저 설정: Chrome, Safari, Edge의 개인정보 및 보안 설정에서 쿠키를 차단하거나 삭제할 수 있습니다.</li>
             <li>쿠키를 차단하면 로그인 유지 등 일부 기능이 제한될 수 있습니다.</li>
           </ul>
@@ -420,10 +406,18 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-lg font-semibold text-foreground mb-3">제17조 (웹사이트 방문 기록)</h2>
           <p>
-            서비스를 고치고 홍보가 어디서 통하는지 알기 위해 본 화면, 머문 시간, 들어온 경로, 나라, 언어, 기기·브라우저 종류, 오류 정보를
-            자체 서버(Cloudflare)에 기록합니다. 쿠키를 쓰지 않고 IP 주소는 저장하지 않으며, 방문 기록은 30일, 오류 기록은 최대 180일 뒤 지우고
-            하루 합계만 400일 보관합니다. 원하지 않으면 주소 끝에 <code>?obs=off</code>를 붙여 한 번 열어 주세요. 그 브라우저는 더 이상 기록하지 않습니다.
+            무엇이 도움이 되고 어디가 불편한지 알기 위해 LifeCareLog가 직접 만든 방문 기록을 씁니다. 쿠키를 쓰지 않으며, 기록은
+            미국 회사인 Cloudflare의 서버에 저장합니다. 외부 분석 도구인 구글 애널리틱스는 더 이상 쓰지 않습니다.
           </p>
+          <ul className="list-disc pl-5 space-y-1.5 mt-2">
+            <li>기록하는 것: 본 화면과 머문 시간, 누른 버튼과 바깥 링크, 들어온 경로, 나라와 언어, 기기와 브라우저 종류, 화면이 뜨는 속도, 오류 내용.</li>
+            <li>방문을 구분하는 값: IP 주소와 브라우저 정보로 하루 동안만 쓰는 값을 만듭니다. IP 주소 자체는 저장하지 않습니다.</li>
+            <li>보관 기간: 방문 기록 30일, 오류 기록 90일. 같은 오류를 묶은 정보는 마지막으로 생긴 날부터 180일, 날짜별 방문 통계는 400일입니다.</li>
+            {/* A full page load on purpose: the visit counter reads this address when it starts. */}
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+            <li>끄는 방법: <a href="/?obs=off" className="text-accent underline underline-offset-4">lifecarelog.co.kr/?obs=off</a>를 한 번 열면 그 브라우저에서는 기록하지 않습니다.</li>
+            <li>전에 안내 창에서 &ldquo;필수만&rdquo;을 고른 브라우저에서는 이 기록도 켜지 않습니다.</li>
+          </ul>
         </section>
       </div>
     </main>

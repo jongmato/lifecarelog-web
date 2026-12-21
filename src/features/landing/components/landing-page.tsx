@@ -1,3 +1,4 @@
+import { Suspense } from 'react'
 import { getLocale, getTranslations } from 'next-intl/server'
 import { ArrowUpRight } from 'lucide-react'
 import { HeroSection } from './hero-section'
@@ -25,7 +26,8 @@ export async function LandingPage() {
         <ProductList />
       </section>
 
-      <ReadsSection />
+      {/* Its own boundary: a slow blog must not hold back the products above. */}
+      <Suspense fallback={<div className="min-h-[640px]" aria-hidden="true" />}><ReadsSection /></Suspense>
 
       <section id="about" aria-labelledby="vision-title" className="scroll-mt-24 rounded-2xl border bg-surface-2 p-6 sm:p-8 lg:p-12">
         <div className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">

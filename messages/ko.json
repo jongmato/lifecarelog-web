@@ -1,13 +1,12 @@
 {
   "meta": {
     "title": "LifeCareLog 라이프케어로그 | 다이어리, 결혼 준비, 한국 여행",
-    "description": "하루를 꾸미고 챙기는 마디로그, 둘이 쓰는 결혼 준비 가계부 위디데이, 한국 여행지를 고르는 KPEEK. 나에게 맞는 앱을 골라 보세요."
+    "description": "하루를 꾸미고 챙기는 마디로그, 둘이 쓰는 결혼 준비 가계부 위디데이, 한국 여행지를 고르는 KPEEK. 나에게 맞는 것을 골라 보세요."
   },
   "nav": {
     "services": "서비스",
     "about": "소개",
     "contact": "연락하기",
-    "pricing": "요금",
     "blog": "블로그",
     "library": "자료실",
     "ariaLabel": "메인 네비게이션",
@@ -30,7 +29,7 @@
   "contact": {
     "sectionLabel": "이야기 나눠요",
     "headline": "써 보고 어떠셨나요?",
-    "subheadline": "불편했던 점이나 있으면 좋겠는 기능을 알려 주세요. 직접 읽고 답장해요.",
+    "subheadline": "불편했던 점이나 있었으면 하는 기능을 알려 주세요. 직접 읽고 답장해요.",
     "ctaCoffee": "온라인으로 이야기하기",
     "ctaProject": "서비스 제작 의뢰",
     "ctaMessage": "메시지 보내기",
@@ -73,7 +72,7 @@
       "shotAlt2": "하루를 10분 칸으로 나눠 형광펜으로 칠한 마디로그 시간 기록"
     },
     "site_live": "웹",
-    "app_live": "아이폰 앱",
+    "app_live": "앱",
     "empty": "공개한 제품이 아직 없어요.",
     "wedday": {
       "name": "위디데이 WeDDay",
@@ -91,7 +90,7 @@
       "link": "KPEEK 둘러보기",
       "shotAlt": "지역을 눌러 보는 KPEEK 한국 지도"
     },
-    "sample_live": "웹",
+    "sample_live": "웹 · 견본",
     "storeLink": "App Store에서 보기",
     "planq": {
       "name": "Plan Q",
@@ -129,7 +128,7 @@
     "readLead": "읽어 보기"
   },
   "workshop": {
-    "productQuickLink": "나에게 맞는 앱 보기",
+    "productQuickLink": "둘러보기",
     "secretLabel": "작업실에 숨겨진 작은 햇살",
     "secretMessage": "찾았네요! 오늘도 작은 것 하나를 해냈다면 충분해요. 잠깐 쉬어 가도 좋아요.",
     "secretTip": "기록은 거창하지 않아도 돼요. 오늘의 한 마디부터 시작해요."
