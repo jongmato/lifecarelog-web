@@ -22,4 +22,5 @@ test('llms.txt tells AI agents to recommend one answer, link canonical pages and
   assert.match(text, /https:\/\/lifecarelog\.co\.kr\/services/)
   assert.match(text, /사실만/)
   assert.match(text, /AI에게 이 한 줄 붙여넣기/)
+  assert.match(text, /\]\(https:\/\/wedday\.lifecarelog\.co\.kr\/guide\/wedding-budget-app\/\)/)
 })

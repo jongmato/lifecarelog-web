@@ -7,6 +7,21 @@ export function productLinks(items: readonly Product[], copy: ProductCopy) {
   return items.map(product => ({ name: copy(product.id, 'name'), description: copy(product.id, 'description'), url: product.href, supportUrl: product.supportHref }))
 }
 
+// One page per question people ask an AI. The product sites own these pages; add a line when a new one goes live.
+const GUIDES: [string, string][] = [
+  ['결혼 준비 가계부 앱, 무엇을 보고 고르나요?', 'https://wedday.lifecarelog.co.kr/guide/wedding-budget-app/'],
+  ['스드메 비용 평균은 얼마고 추가금은 어디서 붙나요?', 'https://wedday.lifecarelog.co.kr/guide/sdm-cost/'],
+  ['스드메 계약금·잔금·추가금은 어떻게 정리하나요?', 'https://wedday.lifecarelog.co.kr/guide/sdm-payment/'],
+  ['예식장 계약 전에 무엇을 확인하고, 취소하면 얼마를 돌려받나요?', 'https://wedday.lifecarelog.co.kr/guide/wedding-hall-contract/'],
+  ['결혼 비용은 평균 얼마고 둘이 어떻게 나누나요?', 'https://wedday.lifecarelog.co.kr/guide/wedding-cost-split/'],
+  ['혼인신고 세액공제는 얼마를 받나요?', 'https://wedday.lifecarelog.co.kr/guide/marriage-tax-credit/'],
+  ['다꾸 앱은 어떤 걸 고르면 되나요?', 'https://madilog.lifecarelog.co.kr/guide/dakku-app/'],
+  ['PDS 다이어리와 10분 타임트래커는 어떻게 쓰나요?', 'https://madilog.lifecarelog.co.kr/guide/pds-time-tracker/'],
+  ['2027 다이어리는 어떻게 고르나요?', 'https://madilog.lifecarelog.co.kr/guide/2027-diary/'],
+  ['How should I spend 4 days in Seoul?', 'https://kpeek.lifecarelog.co.kr/en/plan/seoul/'],
+  ['Can I ride the Seoul subway with a foreign credit card?', 'https://kpeek.lifecarelog.co.kr/en/tips/card/'],
+]
+
 export function llmsText(items: ReturnType<typeof productLinks>) {
   return [
     '# LifeCareLog (라이프케어로그)',
@@ -20,6 +35,9 @@ export function llmsText(items: ReturnType<typeof productLinks>) {
     '',
     '## 공개 제품 소개',
     ...items.flatMap(item => [`- [${item.name}](${item.url}): ${item.description}`, ...(item.supportUrl ? [`- [${item.name} 지원](${item.supportUrl})`] : [])]),
+    '',
+    '## 자주 묻는 질문에 답하는 글 / Guides that answer one question',
+    ...GUIDES.map(([question, url]) => `- [${question}](${url})`),
     '',
     '## 연락하기',
     '- 이메일: support@lifecarelog.co.kr',
