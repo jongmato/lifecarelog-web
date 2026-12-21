@@ -3,18 +3,16 @@
 import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import { BLOG_URL } from '@/lib/site-metadata'
-import type { Product } from '@/lib/products'
 import { socialsFor } from '@/lib/socials'
 import { InstagramIcon, ThreadsIcon, XIcon, YoutubeIcon } from './social-icons'
 
 const icons = { instagram: InstagramIcon, threads: ThreadsIcon, x: XIcon, youtube: YoutubeIcon }
 
-export function Footer({ onContact, featured }: { onContact: () => void; featured?: Pick<Product, 'id' | 'href'> }) {
+export function Footer({ onContact }: { onContact: () => void }) {
   const t = useTranslations('footer')
   const locale = useLocale()
   const koreanOnly = locale === 'ko' ? '' : t('koreanOnly')
   const nav = useTranslations('nav')
-  const product = useTranslations('work')
 
   return (
     <footer className="border-t text-sm text-fg-muted">
@@ -23,7 +21,6 @@ export function Footer({ onContact, featured }: { onContact: () => void; feature
           <Link href="/" className="inline-flex min-h-11 items-center font-display text-lg font-semibold text-fg">LifeCareLog</Link>
           <p className="min-w-0 max-w-full break-words sm:max-w-xs">{t('brand')}</p>
           <nav aria-label={t('navigation')} className="flex flex-wrap gap-x-4 [&>*]:inline-flex [&>*]:min-h-11 [&>*]:items-center [&>*:hover]:underline">
-            {featured && <a href={featured.href}>{product(`${featured.id}.name`)}</a>}
             <a href={BLOG_URL}>{nav('blog')}</a>
             <Link href="/services">{nav('services')}</Link>
             <Link href="/library">{nav('library')}{koreanOnly}</Link>
