@@ -17,3 +17,10 @@ test('returns only the latest three valid first-party posts', () => {
   ].join('')
   assert.deepEqual(parseBlogFeed(input).map(post => post.title), ['New & useful', 'Second', 'Third'])
 })
+
+test('newsletter issues are read from their own feed and never mixed with posts', () => {
+  const xml = `<item><title>Issue 1</title><link>https://blog.lifecarelog.co.kr/newsletter/en/1/</link><pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>Post</title><link>https://blog.lifecarelog.co.kr/post/devlog/a/</link><pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate></item>`
+  assert.deepEqual(parseBlogFeed(xml, '/newsletter/').map(p => p.title), ['Issue 1'])
+  assert.deepEqual(parseBlogFeed(xml).map(p => p.title), ['Post'])
+})

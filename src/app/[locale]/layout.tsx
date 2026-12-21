@@ -9,7 +9,7 @@ import { AnalyticsConsent } from '@/shared/components/analytics-consent'
 import { JsonLd } from '@/shared/components/json-ld'
 import { routing, type Locale } from '@/i18n/routing'
 import { SITE_URL } from '@/lib/site-metadata'
-import { selectPortfolio } from '@/lib/products'
+import { products, selectPortfolio } from '@/lib/products'
 import '@/app/globals.css'
 
 
@@ -59,7 +59,7 @@ export default async function LocaleLayout({
 
   // Provide all messages to the client
   const messages = await getMessages()
-  const { featured } = selectPortfolio()
+  const { featured } = selectPortfolio(products, locale)
 
   return (
     <html

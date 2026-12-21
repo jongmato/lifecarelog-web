@@ -4,12 +4,22 @@ import { products, selectPortfolio, type Product } from './products.ts'
 
 const fixture = (id: string, featured = false, status: Product['status'] = 'site_live'): Product => ({ id, href: `https://${id}.example.com/`, icon: '/icon.png', status, featured })
 
-test('the real catalog contains only verified product introduction links', () => {
-  const portfolio = selectPortfolio(products)
-  assert.equal(portfolio.featured?.id, 'madilog')
-  assert.deepEqual(portfolio.all.map(p => p.id), ['madilog', 'wedday', 'kpeek'])
-  assert.equal(portfolio.featured?.href, 'https://madilog.lifecarelog.co.kr/')
-  assert.deepEqual(portfolio.more.map(p => p.href), ['https://wedday.lifecarelog.co.kr/', 'https://kpeek.lifecarelog.co.kr/'])
+test('Korean visitors see all four live products, other languages only what they can use', () => {
+  const ko = selectPortfolio(products, 'ko')
+  assert.equal(ko.featured?.id, 'madilog')
+  assert.deepEqual(ko.all.map(p => p.id), ['madilog', 'wedday', 'kpeek', 'planq'])
+  assert.equal(ko.all.find(p => p.id === 'planq')?.status, 'sample_live')
+  for (const locale of ['en', 'ja']) assert.deepEqual(selectPortfolio(products, locale).all.map(p => p.id), ['madilog', 'kpeek'], locale)
+})
+
+test('every picture a product card asks for exists', async () => {
+  const { existsSync } = await import('node:fs')
+  for (const locale of ['ko', 'en', 'ja']) {
+    for (const product of selectPortfolio(products, locale).all) {
+      assert.ok(existsSync(new URL(`../../public${product.icon}`, import.meta.url)), product.icon)
+      for (const shot of product.shots?.(locale) ?? []) assert.ok(existsSync(new URL(`../../public${shot}`, import.meta.url)), shot)
+    }
+  }
 })
 
 test('portfolio grows without exposing drafts or duplicating the featured product', () => {
@@ -30,13 +40,12 @@ test('zero public products and unfeatured additions remain valid', () => {
 
 test('every public product has complete copy in all locales', async () => {
   const { readFileSync } = await import('node:fs')
-  const { all } = selectPortfolio()
-  assert.equal(new Set(all.map(product => product.id)).size, all.length)
+  assert.equal(new Set(products.map(product => product.id)).size, products.length)
   for (const locale of ['ko', 'en', 'ja']) {
     const messages = JSON.parse(readFileSync(new URL(`../../messages/${locale}.json`, import.meta.url), 'utf8'))
-    for (const product of all) {
+    for (const product of selectPortfolio(products, locale).all) {
       assert.equal(new URL(product.href).protocol, 'https:')
-      for (const key of ['name', 'category', 'tagline', 'description', 'link']) {
+      for (const key of ['name', 'category', 'tagline', 'description', 'link', 'shotAlt']) {
         assert.ok(messages.work[product.id]?.[key], `${locale}:${product.id}.${key}`)
       }
       assert.ok(messages.work[product.status])

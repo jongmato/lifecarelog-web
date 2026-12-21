@@ -2,8 +2,8 @@ import { Link } from '@/i18n/navigation'
 import { OriginalDocumentNotice } from '@/shared/components/states/original-document-notice'
 import { ArrowLeft } from 'lucide-react'
 import { BLOG_PROMPTS_10 } from '@/content/library/blog-prompts-10'
+import { BLOG_URL } from '@/lib/site-metadata'
 import { CopyPromptBlock } from './copy-prompt-block'
-import { SubscribeForm } from './subscribe-form'
 
 export function BlogPrompts10Page() {
   return (
@@ -35,13 +35,12 @@ export function BlogPrompts10Page() {
           className="rounded-2xl p-6 shadow-card sm:p-8"
           style={{ background: 'var(--card)', border: '1px solid var(--border)' }}
         >
-          <h2 className="font-sans text-lg font-semibold text-foreground mb-1.5">
-            다음 자료 소식 받기
+          <h2 className="font-sans text-lg font-semibold text-foreground mb-2">
+            새 글과 자료 소식
           </h2>
-          <p className="font-sans text-sm text-muted-foreground mb-5">
-            새 리드마그넷이 나오면 이메일로 가장 먼저 알려드려요.
+          <p className="font-sans text-sm text-muted-foreground">
+            새 소식은 <a href={`${BLOG_URL}/newsletter/`} className="text-accent underline underline-offset-4">라이프케어로그 뉴스레터</a>에 모아 두고 있어요.
           </p>
-          <SubscribeForm source="blog-prompts-10" />
         </div>
       </div>
     </main>

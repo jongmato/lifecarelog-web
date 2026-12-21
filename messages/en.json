@@ -15,82 +15,8 @@
     "closeMenu": "Close menu",
     "language": "Select language",
     "devLog": "Dev Log",
-    "projects": "Projects"
-  },
-  "hero": {
-    "tagline": "Designed to be simple — small changes that matter",
-    "headline": "Building services\nlife actually needs.",
-    "subheadline": "LifeCareLog builds tools to record and organize everyday life. Explore Madilog, a journal and planner for iPhone and iPad.",
-    "ctaScroll": "Read the story",
-    "ctaContact": "Get in touch",
-    "brandPill": "Care for your life, in every log",
-    "ctaCoffee": "Let's have a coffee chat"
-  },
-  "philosophy": {
-    "headline": "I build services\nfor anyone\nwho needs them.",
-    "description": "Investment platforms, mobility apps,\nblockchain accounting, edtech.\nFive years of building across different domains taught me something.\n\nWhat seems trivial to one person\ncan change someone else's entire day.\n\nSo if even a few people need it, I'll build it.\nSmall tools that care for the parts of life we tend to overlook.\nThat's why I started LifeCareLog.",
-    "quote": "My goal is to contribute by building services\nthat genuinely improve people's lives."
-  },
-  "story": {
-    "sectionLabel": "How it started",
-    "chapter1Title": "Five years as a frontend developer",
-    "chapter1": "Fractional investment platforms, vehicle search apps,\nblockchain accounting, edtech content editors.\n\nFour startups over five years.\nMore than ten products — all on the frontend side.\n\nI always loved building products,\nbut my role was always limited to the frontend.\nBuilding something entirely on my own felt out of reach.",
-    "chapter2Title": "An unexpected turning point",
-    "chapter2": "One day, I was let go without much warning.\n\nIt was jarring at first — but looking back,\nit gave me space to sit with a question I'd been avoiding.\n\n\"I've only ever done frontend.\nCould I actually build something from start to finish on my own?\"",
-    "chapter3Title": "A beginner again, but serious",
-    "chapter3": "As AI tools got better,\nI thought maybe I could give it a shot.\n\nPlanning, design, backend, deployment —\neverything was new. I wrestled with countless errors,\nlearning as I went.\n\nIt's slow and clumsy,\nbut I'm building services that at least one person can use,\nwith my own hands.",
-    "chapter4Title": "What I'm building now",
-    "chapter4": "I needed a loan calculator — and got ads instead.\nI tried reading a contract — and hit a wall of legal jargon.\nOn a tough day, there was nowhere to quietly write things down.\n\nStarting from frustrations I've actually lived,\nI'm building the things life needs — one at a time."
-  },
-  "devService": {
-    "sectionLabel": "Hire me",
-    "headline": "I turn real problems into products.\nI can build your MVP too.",
-    "subheadline": "Next.js web apps, Expo apps, admin dashboards, AI search/RAG, and n8n automation — from planning to deployment.",
-    "popularLabel": "Recommended",
-    "priceFrom": "from",
-    "tierCta": "Let's talk",
-    "maintenanceNote": "Ongoing support available at ₩500K/mo after launch",
-    "ctaPricing": "See full pricing",
-    "ctaContact": "Start a conversation",
-    "viewPricing": "Full pricing",
-    "tiers": {
-      "starter": {
-        "label": "Starter",
-        "name": "Landing Page",
-        "desc": "One sharp page that gets the point across",
-        "items": [
-          "Single responsive page",
-          "SEO basics covered",
-          "Deployed on Cloudflare",
-          "You own all the code",
-          "1 month of tweaks included"
-        ]
-      },
-      "standard": {
-        "label": "Standard",
-        "name": "Website",
-        "desc": "A proper site with an admin panel",
-        "items": [
-          "Up to 5 responsive pages",
-          "Admin dashboard",
-          "Contact form + email",
-          "Analytics + SEO setup",
-          "2 months of tweaks included"
-        ]
-      },
-      "premium": {
-        "label": "Premium",
-        "name": "Web App",
-        "desc": "The full thing — auth, database, APIs",
-        "items": [
-          "User auth + database + API",
-          "Dashboard + admin panel",
-          "Payment integration",
-          "CI/CD + error monitoring",
-          "3 months of tweaks included"
-        ]
-      }
-    }
+    "projects": "Products",
+    "work": "Work with me"
   },
   "theme": {
     "light": "Switch to light mode",
@@ -129,12 +55,6 @@
     "errorMessageLength": "Write at least 10 characters in your message.",
     "newTab": "(opens in a new tab)"
   },
-  "social": {
-    "label": "Find me here",
-    "github": "See the code",
-    "twitter": "Building in public",
-    "threads": "Let's connect"
-  },
   "footer": {
     "brand": "Indie software by one maker for a more intentional everyday life.",
     "copyright": "© {year} LifeCareLog.",
@@ -143,150 +63,44 @@
     "navigation": "Footer links",
     "koreanOnly": " (Korean original)"
   },
-  "notFound": {
-    "title": "Nothing here.",
-    "description": "The address might be wrong, or this page may have moved.",
-    "cta": "Go back home",
-    "ctaServices": "Browse services"
-  },
   "work": {
     "headline": "Small tools for everyday life",
     "madilog": {
       "name": "Madilog",
-      "description": "A diary for iPhone and iPad, with stickers, handwriting, time blocks, and a mood calendar to help you reflect on the day.",
+      "description": "Decorate a diary page with photos and stickers on your iPhone or iPad, and keep today’s events and to-dos in the same app. No account needed.",
       "link": "Explore Madilog",
       "tagline": "Record every day, one little moment at a time.",
       "category": "Daily journaling",
-      "diaryAlt": "A Madilog diary decorated with stickers",
-      "calendarAlt": "The mood calendar in Madilog"
+      "shotAlt": "A Madilog diary page decorated with stickers and photos",
+      "shotAlt2": "A day highlighted in 10-minute blocks in Madilog"
     },
-    "site_live": "Product site live",
+    "site_live": "Live on the web",
     "app_live": "App available",
     "empty": "No public products yet.",
-    "wedday": {
-      "name": "WeDDay",
-      "category": "Wedding planning",
-      "tagline": "A shared wedding budget for two.",
-      "description": "An iPhone app for couples planning a wedding in Korea: log what you have paid and what is still due, see the budget left at a glance, and keep the schedule, to-dos, and D-day together. Available in Korea only.",
-      "link": "Explore WeDDay"
-    },
     "kpeek": {
       "name": "KPEEK",
       "category": "Korea travel",
       "tagline": "Take a peek at Korea.",
       "description": "A free web guide to new shops, festivals, pop-ups, and travel tips in Seoul, Busan, and beyond, all on a map.",
-      "link": "Explore KPEEK"
-    }
-  },
-  "about": {
-    "sectionLabel": "About",
-    "headline": "What is LifeCareLog?",
-    "description": "LifeCareLog is an independent developer brand that builds tools to record and organize everyday life. Its current project is Madilog, a journal and time-block planner.",
-    "skills": "Next.js · React · Expo · FastAPI · Supabase · AI"
-  },
-  "how": {
-    "sectionLabel": "How",
-    "headline": "How I build.",
-    "principle1Title": "Ship fast, learn faster.",
-    "principle1Body": "Launch an MVP quickly, watch how people use it, and improve from there.",
-    "principle2Title": "AI all the way through.",
-    "principle2Body": "Development, design, planning — AI is involved at every step so things get done faster and more carefully.",
-    "principle3Title": "I stay through launch.",
-    "principle3Body": "Launch isn't the end. I'm responsible until the product runs stably.",
-    "pricingLink": "See pricing and full service details"
-  },
-  "planT": {
-    "meta": {
-      "title": "Plan-T — An AI chat journal for your feelings",
-      "description": "Plan-T lets you write your day as a chat. The AI quietly listens and distills your scattered feelings into a single line. Join the waitlist."
+      "link": "Explore KPEEK",
+      "shotAlt": "The KPEEK map of Korea, with regions to tap"
     },
-    "brand": {
-      "name": "Plan-T",
-      "tagline": "An AI chat journal for your feelings"
-    },
-    "hero": {
-      "badge": "Coming soon",
-      "headline": "Just let today's\nfeelings out.",
-      "subheadline": "Plan-T is a journaling app where you write your day as a chat —\nthe AI listens quietly and distills your feelings into one line.",
-      "ctaPrimary": "Join the waitlist",
-      "ctaSecondary": "See how it works",
-      "note": "No spam — just one note when we launch.",
-      "ariaLabel": "Plan-T introduction"
-    },
-    "pain": {
-      "sectionLabel": "Sound familiar?",
-      "headline": "Your mind is full,\nbut the page stays blank.",
-      "item1Title": "The blank page is heavy",
-      "item1Body": "You open the journal, can't decide where to start, and just close it again.",
-      "item2Title": "Feelings get tangled",
-      "item2Body": "You feel off but can't quite tell yourself why, or what set it off.",
-      "item3Title": "Nowhere to be heard",
-      "item3Body": "Bringing every small feeling to someone else feels like too much to ask."
-    },
-    "demo": {
-      "sectionLabel": "How it works",
-      "headline": "One question, one line —\nyou write like a conversation.",
-      "caption": "A static demo screen example. The final product design may differ at launch.",
-      "aiName": "Plan-T",
-      "msg1": "What feeling was strongest for you today?",
-      "msg2": "Meetings kept piling up, so I'm pretty drained.",
-      "msg3": "A heavy day. Even so, you carried it through to the end — that's real.",
-      "msg4": "Hearing that actually eases it a little.",
-      "summaryLabel": "Today, in one line",
-      "summary": "Overwhelming, but you held on to the end.",
-      "onlineLabel": "available"
-    },
-    "features": {
-      "sectionLabel": "What Plan-T does",
-      "headline": "Beyond recording —\na gentle flow that cares.",
-      "card1Title": "An AI that starts first",
-      "card1Body": "So you never freeze at a blank screen, Plan-T asks how your day was first.",
-      "card2Title": "Feelings, in one line",
-      "card2Body": "It listens to the scatter and reflects your core feeling back in one soft sentence.",
-      "card3Title": "See your inner trend",
-      "card3Body": "From your records, look back calmly on where your heart has been lately.",
-      "card4Title": "A quiet nudge",
-      "card4Body": "As your day winds down, one gentle check-in helps the habit stick."
-    },
-    "safety": {
-      "sectionLabel": "Made to feel safe",
-      "headline": "Talking about feelings\nshould be safe.",
-      "point1Title": "A journal, not treatment",
-      "point1Body": "Plan-T is a journaling tool that helps you sort your feelings. It does not replace medical diagnosis or treatment.",
-      "point2Title": "Your records are yours",
-      "point2Body": "At launch, record protection and deletion controls will be designed clearly. This landing v0 does not store journal records.",
-      "point3Title": "Help when it's hard",
-      "point3Body": "For urgent or high-risk situations, we are preparing clear guidance to professional support channels.",
-      "disclaimer": "In a crisis, please contact emergency services or a local crisis line right away."
-    },
-    "cta": {
-      "headline": "Want to be the first\nto write it down?",
-      "body": "We'll let you know the moment we launch. Just leave your email.",
-      "placeholder": "Email address",
-      "button": "Check email format",
-      "loading": "Joining…",
-      "success": "Email format looks valid. Actual waitlist storage will be connected only after deployment approval.",
-      "errorEmail": "Please check your email format.",
-      "errorGeneric": "Something went wrong. Please try again shortly.",
-      "privacy": "This v0 form is a local demo and does not store your email. Before real collection, privacy policy and consent copy will be connected.",
-      "demoNotice": "Demo form · not stored"
-    },
-    "footerNote": "Plan-T is a journaling service made by LifeCareLog."
+    "sample_live": "Preview edition",
+    "storeLink": "See it on the App Store"
   },
   "home": {
     "byline": "LifeCareLog · 라이프케어로그",
     "headline": "Small things,\nbetter days.",
-    "intro": "LifeCareLog is an independent software studio. I build useful, friendly tools for the little problems in everyday life.",
+    "intro": "LifeCareLog is an independent software studio. I make and run Madilog, a diary and planner app, and KPEEK, an illustrated guide to Korea.",
     "heroAlt": "Day Pocket, a little paper house holding a sun orb at a workshop desk",
     "storyTitle": "Building for someone\nwho needs it.",
     "story": "As a frontend developer, I worked on investment platforms, automotive services, accounting systems, and educational tools. Those experiences taught me that even a small feature can make someone’s day easier.",
-    "projects": "Products I’m building",
-    "projectsIntro": "Turning real everyday problems into useful tools, one by one.",
+    "projects": "Things you can use today",
+    "projectsIntro": "Each one started with a small everyday problem.",
     "journal": "Building in public",
     "journalIntro": "I write about the problems I find, the decisions I make, and what I learn while building.",
     "allPosts": "All dev logs",
     "articleLanguage": "in Korean",
-    "aboutLink": "Our story",
     "founderLabel": "Meet the maker",
     "makerRole": "Independent developer",
     "turningPoint": "I wanted to solve the everyday problems I encountered myself, from start to finish. That is how LifeCareLog began. I now learn, design, develop, and operate useful little tools on my own.",
@@ -299,14 +113,6 @@
     "kindBody": "Design experiences that are easy to understand, even for people less familiar with technology.",
     "responsibleTitle": "Care for what I build.",
     "responsibleBody": "Respect privacy and trust, and keep improving the tools people rely on.",
-    "futureTitle": "What I’m exploring next",
-    "futureIntro": "These are everyday problems I want to explore further. I’ll validate the ideas and build the tools people need.",
-    "sharedLifeTitle": "Life together",
-    "sharedLifeBody": "Sharing schedules, household tasks, and budgets with family.",
-    "growthTitle": "Recording the moments of growth",
-    "growthBody": "Helping parents record a child’s growth and daily life without extra pressure.",
-    "smallBusinessTitle": "Running a small business",
-    "smallBusinessBody": "Tools for independent sellers to organize products, costs, and settlements.",
     "channelsTitle": "Find me elsewhere",
     "channelsIntro": "Follow product news, development notes, and everyday thoughts.",
     "tistory": "Development journal and technical notes (Korean)",
@@ -314,24 +120,31 @@
     "threads": "Work in progress and thoughts",
     "x": "Development and product updates",
     "github": "Code and projects",
-    "allProducts": "Explore all products"
+    "allProducts": "Explore all products",
+    "letterKicker": "Latest newsletter",
+    "letterFallback": "The LifeCareLog newsletter",
+    "letterRead": "Read this issue",
+    "letterSubscribe": "Get it by email",
+    "letterRss": "Follow by RSS",
+    "letterClosed": "Email signup isn’t open yet. For now, read it on the web or by RSS.",
+    "letterOpen": "You can get it by email too, and leave whenever you like."
   },
   "workshop": {
-    "label": "From the workshop",
-    "title": "How a little friction becomes a tool",
-    "intro": "Rather than packing in features, I look for one real problem and start small. Then I try what I build and use the lessons to improve it.",
-    "diagramCaption": "From a little idea to a tool worth keeping.",
-    "noticeTitle": "Notice the friction.",
-    "noticeBody": "Start with what someone was trying to do and where they got stuck. Small problems deserve attention too.",
-    "prototypeTitle": "Make the smallest start.",
-    "prototypeBody": "Sketch the essential flow, then turn it into something that works.",
-    "tryTitle": "Try it and ask questions.",
-    "tryBody": "Use it in everyday life, looking for unnecessary steps and anything that is hard to understand.",
-    "improveTitle": "Write it down and refine it.",
-    "improveBody": "Keep a record of what I learn and bring feedback into the next iteration.",
+    "label": "How I work",
+    "title": "Tools measure. A person decides.",
+    "intro": "The order is the same for my own products and for yours. I don’t fix everything at once: measure something small, fix it, then measure again.",
+    "diagramCaption": "Look, sketch, measure, then refine.",
+    "noticeTitle": "Start where people get stuck.",
+    "noticeBody": "I ask what the screen is for, then look for the spot where a first-time visitor stops.",
+    "prototypeTitle": "Leave the repetitive parts to tools.",
+    "prototypeBody": "Tools measure text size and speed. AI helps with first drafts.",
+    "tryTitle": "A person makes the call.",
+    "tryBody": "I check every picture and number before sending. Anything that involves money or publishing, I ask you first.",
+    "improveTitle": "Keep facts and opinions apart.",
+    "improveBody": "If I couldn’t measure something, I say so. You’re free to ignore my opinions.",
     "secretLabel": "A little sunshine hidden in the workshop",
     "secretMessage": "You found it! If you did one small thing today, that is enough. It is okay to take a little break.",
-    "feedbackLink": "Suggest an everyday problem to the workshop",
+    "feedbackLink": "Ask me a question",
     "productQuickLink": "Products",
     "secretTip": "A little record is enough. Start with one moment from today."
   },
@@ -358,5 +171,57 @@
     "legalNotice": "The Korean text below is the original document. An official English translation is not available; email us with questions.",
     "originalLink": "Open Korean original",
     "contact": "Email us"
+  },
+  "hire": {
+    "meta": {
+      "title": "App and website screen review | LifeCareLog",
+      "description": "I measure five screens of your app or site and list up to ten fixes, most urgent first. See a real sample, what you get and what I don’t do."
+    },
+    "label": "Work with me",
+    "heroLink": "Get your screens reviewed",
+    "title": "A ruler on your screens,\nand a list of what to fix first.",
+    "intro": "A screen review for solo developers and small teams who build their own app or website. I measure five screens and list up to ten fixes, most urgent first.",
+    "cta": "Ask about a review",
+    "price": "Five screens, {price}",
+    "priceLater": "I’ll tell you the price once we’ve picked the screens, before any work starts.",
+    "homeTitle": "I can measure your screens, too.",
+    "homeBody": "I use the same checks on other teams’ apps and sites as on my own: text size, contrast, tap areas and speed. You get the fixes in order, most urgent first.",
+    "homeLink": "See the sample and what you get",
+    "before": "Before",
+    "after": "After",
+    "beforeAlt": "A phone screen of the Madilog site where a floating box of characters covers a heading and text",
+    "afterAlt": "The same spot with the box turned into a bottom bar, so the heading is readable",
+    "shotNote": "Problem no. 1 on Madilog’s own website (in Korean).",
+    "sampleTitle": "I started with my own app.",
+    "sampleBody": "I have no client work to show yet. Instead, I ran the same review on Madilog’s website and found ten things to fix. The most urgent was a floating box that covered the text on phones.",
+    "sampleMeasured": "Measured: scrolling one screen at a time, the box covered text at 7 of 18 stops.",
+    "samplePatched": "The “after” picture was taken in my own browser with only the CSS changed. It isn’t on the live site yet.",
+    "getsTitle": "What you get",
+    "gets": [
+      "Up to ten fixes in order, each with the reason and how to do it.",
+      "Your screens marked with red boxes and measurements: text size, contrast, tap areas, speed.",
+      "One picture of problem no. 1 fixed. For websites, you also get the CSS I tried.",
+      "A PDF and a web page with the same content, so you can send your team a link."
+    ],
+    "notsTitle": "What I don’t do",
+    "nots": [
+      "Promise more sales or sign-ups",
+      "Log in to your product, or take passwords or customer data",
+      "Review a product you don’t run",
+      "Issue accessibility certificates or test security"
+    ],
+    "daysTitle": "Three working days, once we’ve picked the screens.",
+    "days": [
+      "I open the screens on a phone and a desktop size, measure them and take pictures.",
+      "I put the fixes in order and make a picture of the first one fixed.",
+      "A person reads everything again from the start, then sends it."
+    ],
+    "day": "Day {n}",
+    "nextTitle": "After the review",
+    "fixTitle": "Fix it",
+    "fixBody": "I start with the first problem on the list. We agree on the scope and price in writing before I begin.",
+    "buildTitle": "Build something new",
+    "buildBody": "From a one-page site to a web app with sign-in and payments.",
+    "buildLink": "See build prices (in Korean)"
   }
 }

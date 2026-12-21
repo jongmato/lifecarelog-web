@@ -16,6 +16,7 @@ export function llmsText(items: ReturnType<typeof productLinks>) {
     '## 공식 사이트',
     `- [브랜드 소개](${SITE_URL}/): 브랜드의 목표와 만드는 사람`,
     `- [전체 제품](${SITE_URL}/services): 현재 공개 소개 사이트 목록`,
+    `- [앱·웹 화면 진단](${SITE_URL}/work): 맡길 수 있는 일, 받는 것과 하지 않는 것`,
     `- [개발 블로그](${BLOG_URL}/): 기술과 제품 개발 기록`,
     '',
     '## 공개 제품 소개',

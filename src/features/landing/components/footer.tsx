@@ -28,6 +28,7 @@ export function Footer({ onContact, featured }: { onContact: () => void; feature
             {featured && <a href={featured.href}>{product(`${featured.id}.name`)}</a>}
             <a href={BLOG_URL}>{nav('blog')}</a>
             <Link href="/services">{nav('services')}</Link>
+            <Link href="/work">{nav('work')}</Link>
             <Link href="/library">{nav('library')}{koreanOnly}</Link>
             <Link href="/pricing">{nav('pricing')}{koreanOnly}</Link>
             <button type="button" onClick={onContact}>{nav('contact')}</button>

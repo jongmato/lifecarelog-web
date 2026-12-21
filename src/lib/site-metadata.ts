@@ -6,7 +6,7 @@ export const MADILOG_URL = 'https://madilog.lifecarelog.co.kr/'
 export const localePrefixes = { ko: '', en: '/en', ja: '/ja' } as const
 export type SiteLocale = keyof typeof localePrefixes
 
-const translatedPaths = ['', '/services'] as const
+const translatedPaths = ['', '/services', '/work'] as const
 type TranslatedPath = (typeof translatedPaths)[number]
 
 export function localizedAlternates(locale: SiteLocale, path: TranslatedPath) {

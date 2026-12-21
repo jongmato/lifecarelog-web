@@ -144,6 +144,12 @@ body {
   color: var(--fg);
 }
 
+@layer base {
+  /* Japanese has no spaces, so the keep-all above pushes whole sentences off a phone screen. */
+  :lang(ja) { word-break: normal; }
+  h1, h2, h3 { text-wrap: balance; }
+}
+
 :root {
   transition: background-color 300ms ease-out, color 300ms ease-out;
 }

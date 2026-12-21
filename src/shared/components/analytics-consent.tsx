@@ -16,10 +16,16 @@ interface AnalyticsConsentProps {
 }
 
 // GA4·PostHog·Clarity — 동의 'accepted' 시에만 로드 (PIPA)
+const COPY = {
+  ko: ['필수 쿠키는 서비스 제공에 사용하고, 이용 통계 분석은 동의한 경우에만 사용합니다.', '필수만', '분석 허용'],
+  en: ['Essential cookies support the service. Analytics runs only after you allow it.', 'Essential only', 'Allow analytics'],
+  ja: ['必須Cookieはサービスの提供に使います。利用状況の分析は、同意した場合だけ行います。', '必須のみ', '分析を許可'],
+} as const
+
 export function AnalyticsConsent({ gaId, clarityId, locale }: AnalyticsConsentProps) {
   const [consent, setConsent] = useState<ConsentState>(null)
   const [isReady, setIsReady] = useState(false)
-  const isKorean = locale === 'ko'
+  const [notice, essential, allow] = COPY[locale as keyof typeof COPY] ?? COPY.en
 
   useEffect(() => {
     queueMicrotask(() => {
@@ -60,9 +66,7 @@ export function AnalyticsConsent({ gaId, clarityId, locale }: AnalyticsConsentPr
     <div className="fixed inset-x-3 bottom-3 z-50 mx-auto max-w-3xl rounded-lg border border-border bg-background/95 p-4 shadow-lg backdrop-blur">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm leading-6 text-muted-foreground">
-          {isKorean
-            ? '필수 쿠키는 서비스 제공에 사용하고, 이용 통계 분석은 동의한 경우에만 사용합니다.'
-            : 'Essential cookies support the service. Analytics runs only after you allow it.'}
+          {notice}
         </p>
         <div className="flex shrink-0 gap-2">
           <button
@@ -70,14 +74,14 @@ export function AnalyticsConsent({ gaId, clarityId, locale }: AnalyticsConsentPr
             className="rounded-md border border-border px-3 py-2 text-sm font-medium text-foreground transition-colors hover:bg-muted"
             onClick={() => saveConsent('rejected')}
           >
-            {isKorean ? '필수만' : 'Essential only'}
+            {essential}
           </button>
           <button
             type="button"
             className="rounded-md bg-foreground px-3 py-2 text-sm font-medium text-background transition-colors hover:bg-foreground/90"
             onClick={() => saveConsent('accepted')}
           >
-            {isKorean ? '분석 허용' : 'Allow analytics'}
+            {allow}
           </button>
         </div>
       </div>

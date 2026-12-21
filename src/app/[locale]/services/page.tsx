@@ -1,7 +1,7 @@
 import { getLocale, getTranslations } from 'next-intl/server'
 import { WorkSection } from '@/features/landing/components/sections/work-section'
 import { landingMetadata, SITE_URL, localizedAlternates, type SiteLocale } from '@/lib/site-metadata'
-import { selectPortfolio } from '@/lib/products'
+import { products, selectPortfolio } from '@/lib/products'
 import { productLinks } from '@/lib/catalog-content'
 import { CatalogJsonLd } from '@/shared/components/json-ld'
 
@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: S
 
 export default async function ServicesLocalePage() {
   const [t, work, locale] = await Promise.all([getTranslations('services'), getTranslations('work'), getLocale()])
-  const entries = productLinks(selectPortfolio().all, (id, key) => work(`${id}.${key}`))
+  const entries = productLinks(selectPortfolio(products, locale).all, (id, key) => work(`${id}.${key}`))
 
   return (
     <main id="main-content" className="flex flex-1 flex-col">

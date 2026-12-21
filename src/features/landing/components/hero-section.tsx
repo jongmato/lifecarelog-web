@@ -3,11 +3,13 @@ import { useTranslations } from 'next-intl'
 import { ArrowRight, ChevronDown } from 'lucide-react'
 import { buttonVariants } from '@/shared/ui/button'
 import { cn } from '@/lib/utils'
+import { Link } from '@/i18n/navigation'
 import styles from './workshop.module.css'
 
 export function HeroSection() {
   const t = useTranslations('home')
   const workshop = useTranslations('workshop')
+  const hire = useTranslations('hire')
 
   return (
     <section aria-labelledby="home-title" className="grid items-center gap-8 overflow-hidden rounded-3xl bg-surface p-[24px] sm:p-[32px] lg:grid-cols-[1fr_1.05fr] lg:gap-12 lg:p-[48px]">
@@ -20,12 +22,12 @@ export function HeroSection() {
         </h1>
         <p className="mt-6 max-w-md text-base leading-7 text-fg-muted">{t('intro')}</p>
         <div className="mt-8 flex flex-wrap items-center gap-2">
-          <a href="#about" className={cn(buttonVariants(), 'h-auto min-h-[48px] max-w-full rounded-full px-[24px] py-2 text-center font-semibold')}>
-            {t('aboutLink')} <ArrowRight size={18} aria-hidden="true" className="shrink-0" />
+          <a href="#projects" className={cn(buttonVariants(), 'h-auto min-h-[48px] max-w-full rounded-full px-[24px] py-2 text-center font-semibold')}>
+            {workshop('productQuickLink')} <ArrowRight size={18} aria-hidden="true" className="shrink-0" />
           </a>
-          <a href="#projects" className="inline-flex min-h-11 items-center rounded-md px-2 text-sm text-accent underline underline-offset-4 focus-visible:outline-accent">
-            {workshop('productQuickLink')}
-          </a>
+          <Link href="/work" className="inline-flex min-h-11 items-center rounded-md px-2 text-sm text-accent underline underline-offset-4 focus-visible:outline-accent">
+            {hire('heroLink')}
+          </Link>
         </div>
       </div>
       <figure className={styles.heroPicture}>

@@ -53,6 +53,7 @@ export function NavigationHeader() {
         <div id="site-menu" className={`${open ? 'flex' : 'hidden'} absolute inset-x-0 top-full flex-col items-start gap-2 border-b bg-bg px-4 py-4 text-sm lg:static lg:ml-auto lg:flex lg:flex-row lg:items-center lg:gap-6 lg:border-0 lg:p-0`}>
           <a className={navLink + ' max-lg:hidden'} href={BLOG_URL}>{t('devLog')}</a>
           <Link className={navLink} href="/#projects" onClick={() => setOpen(false)}>{t('projects')}</Link>
+          <Link className={navLink} href="/work" onClick={() => setOpen(false)}>{t('work')}</Link>
           <Link className={navLink} href="/#about" onClick={() => setOpen(false)}>{t('about')}</Link>
           <Link className={navLink} href="/#contact" onClick={() => setOpen(false)}>{t('contact')}</Link>
           <div className="flex items-center gap-2">

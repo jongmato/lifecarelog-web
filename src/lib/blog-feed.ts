@@ -12,14 +12,14 @@ function decodeXml(value: string) {
     }).trim()
 }
 
-export function parseBlogFeed(xml: string): BlogPost[] {
+export function parseBlogFeed(xml: string, prefix = '/post/'): BlogPost[] {
   const posts: BlogPost[] = []
   for (const [, item] of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
     const read = (tag: string) => decodeXml(item.match(new RegExp(`<${tag}>([\\s\\S]*?)</${tag}>`))?.[1] ?? '')
     const title = read('title')
     const date = new Date(read('pubDate'))
     const url = URL.parse(read('link'))
-    if (!title || !url || url.origin !== origin || !url.pathname.startsWith('/post/') || !Number.isFinite(date.getTime())) continue
+    if (!title || !url || url.origin !== origin || !url.pathname.startsWith(prefix) || !Number.isFinite(date.getTime())) continue
     posts.push({ title, url: url.href, date: date.toISOString().slice(0, 10) })
   }
   return posts.sort((a, b) => b.date.localeCompare(a.date))
