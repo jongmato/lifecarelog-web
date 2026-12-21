@@ -20,7 +20,7 @@ export function WorkPage({ locale }: { locale: SiteLocale }) {
     <main id="main-content" className="mx-auto w-full max-w-[1168px] flex-1 px-[16px] py-8 sm:px-[24px] lg:py-12">
       <section aria-labelledby="work-title" className="rounded-3xl bg-surface p-[24px] sm:p-[32px] lg:p-[48px]">
         <p className="text-sm font-semibold text-fg-muted">{t('label')}</p>
-        <h1 id="work-title" className="mt-4 text-[32px] font-semibold leading-tight tracking-tight sm:whitespace-pre-line lg:text-[48px]">{t('title')}</h1>
+        <h1 id="work-title" className="mt-4 text-[32px] font-semibold leading-tight tracking-tight whitespace-pre-line lg:text-[48px]">{t('title')}</h1>
         <p className="mt-6 max-w-2xl leading-7 text-fg-muted">{t('intro')}</p>
         <p className="mt-4 max-w-2xl font-semibold leading-7">{price ? t('price', { price }) : t('priceLater')}</p>
         <a href="#contact" className={cn(buttonVariants(), 'mt-6 h-auto min-h-[48px] rounded-full px-[24px] py-2 font-semibold')}>
