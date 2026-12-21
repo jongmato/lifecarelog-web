@@ -4,16 +4,15 @@ import { useLocale, useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import { BLOG_URL } from '@/lib/site-metadata'
 import type { Product } from '@/lib/products'
-import { XIcon, ThreadsIcon } from './social-icons'
+import { socialsFor } from '@/lib/socials'
+import { InstagramIcon, ThreadsIcon, XIcon, YoutubeIcon } from './social-icons'
 
-const socials = [
-  { icon: XIcon, href: 'https://x.com/lifecarelog', name: 'X' },
-  { icon: ThreadsIcon, href: 'https://www.threads.com/@lifecarelog_official', name: 'Threads' },
-]
+const icons = { instagram: InstagramIcon, threads: ThreadsIcon, x: XIcon, youtube: YoutubeIcon }
 
 export function Footer({ onContact, featured }: { onContact: () => void; featured?: Pick<Product, 'id' | 'href'> }) {
   const t = useTranslations('footer')
-  const koreanOnly = useLocale() === 'ko' ? '' : t('koreanOnly')
+  const locale = useLocale()
+  const koreanOnly = locale === 'ko' ? '' : t('koreanOnly')
   const nav = useTranslations('nav')
   const product = useTranslations('work')
 
@@ -38,11 +37,14 @@ export function Footer({ onContact, featured }: { onContact: () => void; feature
             <Link href="/privacy" className="inline-flex min-h-11 items-center hover:underline">{t('privacy')}{koreanOnly}</Link>
           </div>
           <div className="flex">
-            {socials.map(({ icon: Icon, href, name }) => (
-              <a key={name} href={href} aria-label={name} className="inline-flex size-11 items-center justify-center rounded-md hover:bg-surface">
-                <Icon size={16} aria-hidden={true} />
-              </a>
-            ))}
+            {socialsFor(locale).map(({ key, href, name }) => {
+              const Icon = icons[key]
+              return (
+                <a key={key} href={href} aria-label={name} className="inline-flex size-11 items-center justify-center rounded-md hover:bg-surface">
+                  <Icon size={18} aria-hidden={true} />
+                </a>
+              )
+            })}
           </div>
         </div>
       </div>

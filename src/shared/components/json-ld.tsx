@@ -1,4 +1,5 @@
 import { SITE_URL } from '@/lib/site-metadata'
+import { allSocialUrls } from '@/lib/socials'
 
 const brandId = `${SITE_URL}/#organization`
 
@@ -14,11 +15,7 @@ const schema = {
       logo: `${SITE_URL}/logo-icon.png`,
       description: '다이어리, 결혼 준비, 한국 여행에 쓰는 앱과 웹을 만들어요.',
       email: 'support@lifecarelog.co.kr',
-      sameAs: [
-        'https://www.instagram.com/lifecarelog_official/',
-        'https://x.com/lifecarelog',
-        'https://www.threads.com/@lifecarelog_official',
-      ],
+      sameAs: allSocialUrls,
     },
     {
       '@type': 'WebSite',

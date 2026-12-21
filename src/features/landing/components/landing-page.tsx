@@ -4,13 +4,8 @@ import { ArrowUpRight } from 'lucide-react'
 import { HeroSection } from './hero-section'
 import { ProductList } from './product-list'
 import { ReadsSection } from './sections/reads-section'
+import { socialsFor } from '@/lib/socials'
 import { ContactSectionV2 } from './sections/contact-section-v2'
-
-const channels = [
-  { name: 'Instagram', href: 'https://www.instagram.com/lifecarelog_official/', key: 'instagram' },
-  { name: 'Threads', href: 'https://www.threads.com/@lifecarelog_official', key: 'threads' },
-  { name: 'X', href: 'https://x.com/lifecarelog', key: 'x' },
-] as const
 
 export async function LandingPage() {
   const [t, locale] = await Promise.all([getTranslations('home'), getLocale()])
@@ -49,8 +44,8 @@ export async function LandingPage() {
 
       <section aria-labelledby="channels-title" className="py-16 lg:py-24">
         <h2 id="channels-title" className="text-2xl font-semibold tracking-tight lg:text-[32px]">{t('channelsTitle')}</h2>
-        <ul className="mt-6 grid gap-x-8 sm:grid-cols-3">
-          {channels.map(channel => (
+        <ul className="mt-6 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-4">
+          {socialsFor(locale).map(channel => (
             <li key={channel.key} className="border-b">
               <a href={channel.href} className="group flex h-full min-h-11 items-center justify-between gap-2 py-4">
                 <span>
