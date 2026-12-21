@@ -22,7 +22,7 @@ export function localizedAlternates(locale: SiteLocale, path: TranslatedPath) {
 export function sitemapPaths() {
   return [
     ...translatedPaths.flatMap((path) => Object.values(localePrefixes).map((prefix) => `${prefix}${path}` || '/')),
-    '/pricing', '/library', '/library/blog-prompts-10', '/privacy', '/terms', '/plan-t/privacy', '/plan-t/terms',
+    '/pricing', '/library', '/library/blog-prompts-10', '/privacy', '/terms',
   ]
 }
 

@@ -14,10 +14,10 @@ test('each translated page uses its own canonical and links to reciprocal langua
 test('sitemap lists translated pages and canonical paths for Korean-only content', () => {
   const paths = sitemapPaths()
   assert.equal(new Set(paths).size, paths.length)
-  for (const path of ['/ja', '/ja/services', '/pricing', '/library/blog-prompts-10', '/plan-t/privacy']) {
+  for (const path of ['/ja', '/ja/services', '/pricing', '/library/blog-prompts-10']) {
     assert.ok(paths.includes(path), path)
   }
-  assert.ok(!paths.some((path) => /^\/ko(?:\/|$)|^\/en\/privacy$|^\/plan-[bcl](?:\/|$)/.test(path)))
+  assert.ok(!paths.some((path) => /^\/ko(?:\/|$)|^\/en\/privacy$|^\/plan-[bclt](?:\/|$)/.test(path)))
 })
 
 
