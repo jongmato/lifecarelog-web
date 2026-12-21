@@ -21,7 +21,9 @@ export async function LetterSection() {
     blog('/api/newsletter/subscribe'),
     korean ? blog('/feed.xml').then(xml => parseBlogFeed(xml)) : [],
   ])
-  const open = /"open"\s*:\s*true/.test(status) // also carries the Turnstile site key when open
+  // The answer also carries the Turnstile site key when open. No answer = say nothing about email.
+  const signup = status.match(/"open"\s*:\s*(true|false)/)?.[1]
+  const open = signup === 'true'
   const front = BLOG_URL + (korean ? '/newsletter/' : `/newsletter/${locale}/`)
   const issue = issues.at(0)
   const recent = korean && !posts.length ? blogSnapshot : posts
@@ -34,12 +36,12 @@ export async function LetterSection() {
         <article className={`grid content-start gap-6 overflow-hidden rounded-2xl border bg-surface p-4 sm:p-6 ${korean ? '' : 'lg:grid-cols-2 lg:items-center lg:gap-8 lg:p-8'}`}>
           <Image src="/workshop/letterbox.webp" width={960} height={640} unoptimized alt="" className="w-full rounded-md" />
           <div>
-            <p className="text-sm text-fg-muted">{t('letterKicker')}{issue && <> · <time dateTime={issue.date}>{issue.date}</time></>}</p>
+            <p className="text-sm text-fg-muted">{t(issue ? 'letterKicker' : 'letterPlain')}{issue && <> · <time dateTime={issue.date}>{issue.date}</time></>}</p>
             <h3 className="mt-2 text-2xl font-semibold leading-tight tracking-tight">{issue?.title ?? t('letterFallback')}</h3>
-            <p className="mt-4 text-sm leading-relaxed text-fg-muted">{t(open ? 'letterOpen' : 'letterClosed')}</p>
+            {signup && <p className="mt-4 text-sm leading-relaxed text-fg-muted">{t(open ? 'letterOpen' : 'letterClosed')}</p>}
             <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2">
               <a href={open ? front : issue?.url ?? front} className={buttonVariants({ variant: 'outline', className: 'min-h-12 px-6' })}>
-                {t(open ? 'letterSubscribe' : 'letterRead')} <ArrowRight size={16} aria-hidden="true" />
+                {t(open ? 'letterSubscribe' : issue ? 'letterRead' : 'letterBrowse')} <ArrowRight size={16} aria-hidden="true" />
               </a>
               <a href={BLOG_URL + feed} className="inline-flex min-h-11 items-center gap-2 text-sm text-accent underline underline-offset-4"><Rss size={16} aria-hidden="true" />{t('letterRss')}</a>
             </div>

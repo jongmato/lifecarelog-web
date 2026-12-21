@@ -127,7 +127,9 @@
     "letterSubscribe": "Get it by email",
     "letterRss": "Follow by RSS",
     "letterClosed": "Email signup isn’t open yet. For now, read it on the web or by RSS.",
-    "letterOpen": "You can get it by email too, and leave whenever you like."
+    "letterOpen": "You can get it by email too, and leave whenever you like.",
+    "letterPlain": "Newsletter",
+    "letterBrowse": "See the newsletter"
   },
   "workshop": {
     "label": "How I work",
@@ -191,7 +193,7 @@
     "after": "After",
     "beforeAlt": "A phone screen of the Madilog site where a floating box of characters covers a heading and text",
     "afterAlt": "The same spot with the box turned into a bottom bar, so the heading is readable",
-    "shotNote": "Problem no. 1 on Madilog’s own website (in Korean).",
+    "shotNote": "Problem no. 1 on Madilog’s own website (in Korean). The “after” picture is a CSS test in my own browser.",
     "sampleTitle": "I started with my own app.",
     "sampleBody": "I have no client work to show yet. Instead, I ran the same review on Madilog’s website and found ten things to fix. The most urgent was a floating box that covered the text on phones.",
     "sampleMeasured": "Measured: scrolling one screen at a time, the box covered text at 7 of 18 stops.",
@@ -212,7 +214,7 @@
     ],
     "daysTitle": "Three working days, once we’ve picked the screens.",
     "days": [
-      "I open the screens on a phone and a desktop size, measure them and take pictures.",
+      "I check the screens at mobile and desktop sizes, take measurements and capture screenshots.",
       "I put the fixes in order and make a picture of the first one fixed.",
       "A person reads everything again from the start, then sends it."
     ],
