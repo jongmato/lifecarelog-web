@@ -21,7 +21,7 @@ export async function LetterSection() {
     blog('/api/newsletter/subscribe'),
     korean ? blog('/feed.xml').then(xml => parseBlogFeed(xml)) : [],
   ])
-  const open = status.replace(/\s/g, '') === '{"open":true}'
+  const open = /"open"\s*:\s*true/.test(status) // also carries the Turnstile site key when open
   const front = BLOG_URL + (korean ? '/newsletter/' : `/newsletter/${locale}/`)
   const issue = issues.at(0)
   const recent = korean && !posts.length ? blogSnapshot : posts
