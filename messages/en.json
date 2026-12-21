@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "LifeCareLog | Independent Software Studio",
-    "description": "LifeCareLog is an independent software studio. Explore Madilog, a diary and planner for iPhone and iPad, and the developer’s journal."
+    "title": "LifeCareLog | A diary to decorate, a map of Korea to explore",
+    "description": "Decorate your day and keep your plans in Madilog, and find where to go in Korea with KPEEK. See which one fits your day."
   },
   "nav": {
     "services": "Services",
@@ -14,9 +14,7 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "language": "Select language",
-    "devLog": "Dev Log",
-    "projects": "Products",
-    "work": "Work with me"
+    "projects": "Apps"
   },
   "theme": {
     "light": "Switch to light mode",
@@ -31,12 +29,12 @@
   },
   "contact": {
     "sectionLabel": "Let's talk",
-    "headline": "Get in touch",
-    "subheadline": "Have ideas for a product or something we could build together? Tell me about it. I read every message.",
-    "ctaCoffee": "Book a coffee chat",
+    "headline": "How did it go?",
+    "subheadline": "Tell me what got in your way, or what you wish an app could do. I read and answer every message.",
+    "ctaCoffee": "Talk online",
     "ctaProject": "Request a project",
     "ctaMessage": "Send a message",
-    "coffeeNote": "Via Cal.com · 30 min · Free",
+    "coffeeNote": "30 min · Free · Opens a page to pick a time",
     "close": "Close",
     "name": "Name",
     "namePlaceholder": "What should I call you?",
@@ -56,7 +54,7 @@
     "newTab": "(opens in a new tab)"
   },
   "footer": {
-    "brand": "Indie software by one maker for a more intentional everyday life.",
+    "brand": "Small things, better days.",
     "copyright": "© {year} LifeCareLog.",
     "terms": "Terms of service",
     "privacy": "Privacy policy",
@@ -74,8 +72,8 @@
       "shotAlt": "A Madilog diary page decorated with stickers and photos",
       "shotAlt2": "A day highlighted in 10-minute blocks in Madilog"
     },
-    "site_live": "Live on the web",
-    "app_live": "App available",
+    "site_live": "On the web",
+    "app_live": "iPhone app",
     "empty": "No public products yet.",
     "kpeek": {
       "name": "KPEEK",
@@ -85,69 +83,41 @@
       "link": "Explore KPEEK",
       "shotAlt": "The KPEEK map of Korea, with regions to tap"
     },
-    "sample_live": "Preview edition",
+    "sample_live": "On the web",
     "storeLink": "See it on the App Store"
   },
   "home": {
     "byline": "LifeCareLog · 라이프케어로그",
     "headline": "Small things,\nbetter days.",
-    "intro": "LifeCareLog is an independent software studio. I make and run Madilog, a diary and planner app, and KPEEK, an illustrated guide to Korea.",
+    "intro": "A diary you can decorate, with your plans for the day inside. And an illustrated map for working out where to go in Korea.",
     "heroAlt": "Day Pocket, a little paper house holding a sun orb at a workshop desk",
-    "storyTitle": "Building for someone\nwho needs it.",
-    "story": "As a frontend developer, I worked on investment platforms, automotive services, accounting systems, and educational tools. Those experiences taught me that even a small feature can make someone’s day easier.",
-    "projects": "Things you can use today",
-    "projectsIntro": "Each one started with a small everyday problem.",
-    "journal": "Building in public",
-    "journalIntro": "I write about the problems I find, the decisions I make, and what I learn while building.",
-    "allPosts": "All dev logs",
-    "articleLanguage": "in Korean",
-    "founderLabel": "Meet the maker",
-    "makerRole": "Independent developer",
-    "turningPoint": "I wanted to solve the everyday problems I encountered myself, from start to finish. That is how LifeCareLog began. I now learn, design, develop, and operate useful little tools on my own.",
-    "visionLabel": "Our vision",
+    "projects": "What do you need today?",
+    "projectsIntro": "Both are ready to use now.",
+    "visionLabel": "About LifeCareLog",
     "visionTitle": "A world where everyone can care for their own day.",
-    "vision": "LifeCareLog is about caring for life through everyday records. I hope to ease small daily frustrations and give people more time and attention for the things that matter to them.",
-    "usefulTitle": "Make what people need.",
-    "usefulBody": "Start with everyday problems and listen to the people who experience them.",
-    "kindTitle": "Keep it gentle and accessible.",
-    "kindBody": "Design experiences that are easy to understand, even for people less familiar with technology.",
-    "responsibleTitle": "Care for what I build.",
-    "responsibleBody": "Respect privacy and trust, and keep improving the tools people rely on.",
-    "channelsTitle": "Find me elsewhere",
-    "channelsIntro": "Follow product news, development notes, and everyday thoughts.",
-    "tistory": "Development journal and technical notes (Korean)",
-    "instagram": "Product news and everyday moments",
-    "threads": "Work in progress and thoughts",
-    "x": "Development and product updates",
-    "github": "Code and projects",
-    "allProducts": "Explore all products",
-    "letterKicker": "Latest newsletter",
-    "letterFallback": "The LifeCareLog newsletter",
-    "letterRead": "Read this issue",
+    "vision": "LifeCareLog makes small tools that take a bit of hassle out of the day, so you have more time for the things you like.",
+    "usefulTitle": "A little is enough.",
+    "usefulBody": "One line or one photo makes a diary page. You never have to fill it all in.",
+    "kindTitle": "Try it before you decide.",
+    "kindBody": "Madilog works without an account, and KPEEK opens right in your browser.",
+    "responsibleTitle": "Your messages get read.",
+    "responsibleBody": "They go straight to the person who makes the apps, who reads and answers them.",
+    "channelsTitle": "Say hi elsewhere",
+    "instagram": "App news and cute drawings",
+    "threads": "News and short stories",
+    "x": "News",
+    "letterKicker": "Our latest letter",
     "letterSubscribe": "Get it by email",
-    "letterRss": "Follow by RSS",
-    "letterClosed": "Email signup isn’t open yet. For now, read it on the web or by RSS.",
+    "letterClosed": "Email signup isn’t open yet, but you can read it here.",
     "letterOpen": "You can get it by email too, and leave whenever you like.",
-    "letterPlain": "Newsletter",
-    "letterBrowse": "See the newsletter"
+    "readsTitle": "Good to know",
+    "readsIntro": "Dates, trip notes and a little fun for the new year.",
+    "readLead": "Read it"
   },
   "workshop": {
-    "label": "How I work",
-    "title": "Tools measure. A person decides.",
-    "intro": "The order is the same for my own products and for yours. I don’t fix everything at once: measure something small, fix it, then measure again.",
-    "diagramCaption": "Look, sketch, measure, then refine.",
-    "noticeTitle": "Start where people get stuck.",
-    "noticeBody": "I ask what the screen is for, then look for the spot where a first-time visitor stops.",
-    "prototypeTitle": "Leave the repetitive parts to tools.",
-    "prototypeBody": "Tools measure text size and speed. AI helps with first drafts.",
-    "tryTitle": "A person makes the call.",
-    "tryBody": "I check every picture and number before sending. Anything that involves money or publishing, I ask you first.",
-    "improveTitle": "Keep facts and opinions apart.",
-    "improveBody": "If I couldn’t measure something, I say so. You’re free to ignore my opinions.",
+    "productQuickLink": "See the apps",
     "secretLabel": "A little sunshine hidden in the workshop",
     "secretMessage": "You found it! If you did one small thing today, that is enough. It is okay to take a little break.",
-    "feedbackLink": "Ask me a question",
-    "productQuickLink": "Products",
     "secretTip": "A little record is enough. Start with one moment from today."
   },
   "states": {
@@ -173,57 +143,5 @@
     "legalNotice": "The Korean text below is the original document. An official English translation is not available; email us with questions.",
     "originalLink": "Open Korean original",
     "contact": "Email us"
-  },
-  "hire": {
-    "meta": {
-      "title": "App and website screen review | LifeCareLog",
-      "description": "I measure five screens of your app or site and list up to ten fixes, most urgent first. See a real sample, what you get and what I don’t do."
-    },
-    "label": "Work with me",
-    "heroLink": "Get your screens reviewed",
-    "title": "A ruler on your screens,\nand a list of what to fix first.",
-    "intro": "A screen review for solo developers and small teams who build their own app or website. I measure five screens and list up to ten fixes, most urgent first.",
-    "cta": "Ask about a review",
-    "price": "Five screens, {price}",
-    "priceLater": "I’ll tell you the price once we’ve picked the screens, before any work starts.",
-    "homeTitle": "I can measure your screens, too.",
-    "homeBody": "I use the same checks on other teams’ apps and sites as on my own: text size, contrast, tap areas and speed. You get the fixes in order, most urgent first.",
-    "homeLink": "See the sample and what you get",
-    "before": "Before",
-    "after": "After",
-    "beforeAlt": "A phone screen of the Madilog site where a floating box of characters covers a heading and text",
-    "afterAlt": "The same spot with the box turned into a bottom bar, so the heading is readable",
-    "shotNote": "Problem no. 1 on Madilog’s own website (in Korean). The “after” picture is a CSS test in my own browser.",
-    "sampleTitle": "I started with my own app.",
-    "sampleBody": "I have no client work to show yet. Instead, I ran the same review on Madilog’s website and found ten things to fix. The most urgent was a floating box that covered the text on phones.",
-    "sampleMeasured": "Measured: scrolling one screen at a time, the box covered text at 7 of 18 stops.",
-    "samplePatched": "The “after” picture was taken in my own browser with only the CSS changed. It isn’t on the live site yet.",
-    "getsTitle": "What you get",
-    "gets": [
-      "Up to ten fixes in order, each with the reason and how to do it.",
-      "Your screens marked with red boxes and measurements: text size, contrast, tap areas, speed.",
-      "One picture of problem no. 1 fixed. For websites, you also get the CSS I tried.",
-      "A PDF and a web page with the same content, so you can send your team a link."
-    ],
-    "notsTitle": "What I don’t do",
-    "nots": [
-      "Promise more sales or sign-ups",
-      "Log in to your product, or take passwords or customer data",
-      "Review a product you don’t run",
-      "Issue accessibility certificates or test security"
-    ],
-    "daysTitle": "Three working days, once we’ve picked the screens.",
-    "days": [
-      "I check the screens at mobile and desktop sizes, take measurements and capture screenshots.",
-      "I put the fixes in order and make a picture of the first one fixed.",
-      "A person reads everything again from the start, then sends it."
-    ],
-    "day": "Day {n}",
-    "nextTitle": "After the review",
-    "fixTitle": "Fix it",
-    "fixBody": "I start with the first problem on the list. We agree on the scope and price in writing before I begin.",
-    "buildTitle": "Build something new",
-    "buildBody": "From a one-page site to a web app with sign-in and payments.",
-    "buildLink": "See build prices (in Korean)"
   }
 }

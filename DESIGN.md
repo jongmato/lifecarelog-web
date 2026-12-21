@@ -58,7 +58,8 @@ components:
 - Tone: 크림 지면과 민트, 노란 햇살을 곁들인 작은 소프트웨어 공방이에요. 카피는 해요체를 써요.
 - Constraints: Next.js App Router, Tailwind CSS-first tokens, i18n, 반응형, 접근성을 유지해요.
 - Differentiation: 하루주머니 원본 장면은 브랜드의 따뜻한 정체성을 전하고, 실제 제품 화면이 본문 중심이에요.
-- 홈 순서(2026-12-21): 첫 화면 → 제품(실제 화면) → 맡길 수 있는 일 → 뉴스레터·최근 글 → 만드는 사람·비전 → 채널·연락. 만드는 과정 그림은 `/work`에 있어요. 제품 목록과 언어별 노출은 `src/lib/products.ts`, 진단 값은 `src/lib/work-offer.ts` 한 곳에서 바꿔요.
+- 읽는 사람은 앱을 쓸 보통 사람이에요(2026-12-21). 만드는 방법이나 개발 숫자 대신 무엇에 쓰는지 적어요.
+- 홈 순서: 첫 화면 → 제품(실제 화면) → 읽을거리 → 라이프케어로그 소개 → 채널·연락. 제품 목록과 언어별 노출은 `src/lib/products.ts`, 읽을거리는 `src/lib/home-reads.ts`에서 바꿔요.
 
 원시 색 값의 실행 SSOT는 `src/app/globals.css`예요. 이 문서의 컴포넌트 값은 위 시맨틱 토큰을 참조하며, 새 토큰은 문서 승인 후 CSS에 추가해요. Pretendard는 현재 CDN dynamic subset을 한국어 기본 글꼴로 유지하고 Geist는 `next/font`로 영문·숫자 디스플레이에만 사용해요.
 

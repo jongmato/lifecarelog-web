@@ -22,7 +22,7 @@ export const products: readonly Product[] = [
   { id: 'madilog', href: MADILOG_URL, icon: '/madilog-mark.svg', status: 'app_live', featured: true, supportHref: `${MADILOG_URL}support/`, storeHref: appStore('app/id6840080213'), shots: locale => [1, 2].map(n => `/products/madilog-${locale}-${n}.webp`) },
   { id: 'wedday', href: 'https://wedday.lifecarelog.co.kr/', icon: '/wedday-mark.svg', status: 'app_live', storeHref: appStore('kr/app/id6843613536'), locales: ['ko'], shots: () => ['/products/wedday.webp'] },
   { id: 'kpeek', href: 'https://kpeek.lifecarelog.co.kr/', icon: '/kpeek-mark.svg', status: 'site_live', shots: locale => [`/products/kpeek-${locale}.webp`] },
-  { id: 'planq', href: 'https://planq.lifecarelog.co.kr/', icon: '/planq-mark.png', status: 'sample_live', locales: ['ko'], shots: () => ['/products/planq.webp'] },
+  { id: 'planq', href: 'https://planq.lifecarelog.co.kr/', icon: '/planq-mark.png', status: 'sample_live', locales: ['ko'] },
 ]
 
 export function selectPortfolio(entries: readonly Product[] = products, locale = 'ko') {

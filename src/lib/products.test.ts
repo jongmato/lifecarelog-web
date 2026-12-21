@@ -45,7 +45,7 @@ test('every public product has complete copy in all locales', async () => {
     const messages = JSON.parse(readFileSync(new URL(`../../messages/${locale}.json`, import.meta.url), 'utf8'))
     for (const product of selectPortfolio(products, locale).all) {
       assert.equal(new URL(product.href).protocol, 'https:')
-      for (const key of ['name', 'category', 'tagline', 'description', 'link', 'shotAlt']) {
+      for (const key of ['name', 'category', 'description', 'link', ...(product.shots ? ['tagline', 'shotAlt'] : [])]) {
         assert.ok(messages.work[product.id]?.[key], `${locale}:${product.id}.${key}`)
       }
       assert.ok(messages.work[product.status])

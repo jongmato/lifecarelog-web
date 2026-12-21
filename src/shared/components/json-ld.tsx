@@ -12,7 +12,7 @@ const schema = {
       alternateName: '라이프케어로그',
       url: SITE_URL,
       logo: `${SITE_URL}/logo-icon.png`,
-      description: '일상을 돌보는 소프트웨어를 만드는 1인 개발자 브랜드.',
+      description: '다이어리, 결혼 준비, 한국 여행에 쓰는 앱과 웹을 만들어요.',
       email: 'support@lifecarelog.co.kr',
       sameAs: [
         'https://www.instagram.com/lifecarelog_official/',

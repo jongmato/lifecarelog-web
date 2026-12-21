@@ -43,7 +43,7 @@ export function NavigationHeader() {
           <Image src="/workshop/sun.png" width={30} height={30} alt="" /><span>LifeCareLog<span className="block text-xs font-normal text-fg-muted">라이프케어로그</span></span>
         </Link>
         <div className="ml-auto flex items-center gap-2 lg:hidden">
-          <a className={navLink + ' justify-center text-sm'} href={BLOG_URL}>{t('devLog')}</a>
+          <Link className={navLink + ' justify-center text-sm'} href="/#projects" onClick={() => setOpen(false)}>{t('projects')}</Link>
           <button ref={trigger} type="button" aria-expanded={open} aria-controls="site-menu"
             aria-label={open ? t('closeMenu') : t('openMenu')} onClick={() => setOpen(!open)}
             className="inline-flex size-[48px] items-center justify-center rounded-md focus-visible:outline-accent">
@@ -51,10 +51,9 @@ export function NavigationHeader() {
           </button>
         </div>
         <div id="site-menu" className={`${open ? 'flex' : 'hidden'} absolute inset-x-0 top-full flex-col items-start gap-2 border-b bg-bg px-4 py-4 text-sm lg:static lg:ml-auto lg:flex lg:flex-row lg:items-center lg:gap-6 lg:border-0 lg:p-0`}>
-          <a className={navLink + ' max-lg:hidden'} href={BLOG_URL}>{t('devLog')}</a>
           <Link className={navLink} href="/#projects" onClick={() => setOpen(false)}>{t('projects')}</Link>
-          <Link className={navLink} href="/work" onClick={() => setOpen(false)}>{t('work')}</Link>
           <Link className={navLink} href="/#about" onClick={() => setOpen(false)}>{t('about')}</Link>
+          <a className={navLink} href={BLOG_URL}>{t('blog')}</a>
           <Link className={navLink} href="/#contact" onClick={() => setOpen(false)}>{t('contact')}</Link>
           <div className="flex items-center gap-2">
             <ThemeToggle /><LocaleSwitcher />
