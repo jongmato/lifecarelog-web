@@ -45,12 +45,9 @@ test('Korean-only documents (pricing, library, policies) get the same share card
   assert.match(readFileSync(new URL('../shared/components/states/original-document-notice.tsx', import.meta.url), 'utf8'), /shareCard\(/)
 })
 
-test('robots: Korean and Apple search plus link-preview fetchers are allowed, unknown bots stay denied', () => {
+test('robots: one rule opens the public pages to every bot and keeps /api/ closed', () => {
   const src = readFileSync(new URL('../app/robots.ts', import.meta.url), 'utf8')
-  for (const ua of ['Daum', 'Applebot', 'DuckDuckBot', 'Twitterbot', 'facebookexternalhit', 'kakaotalk-scrap', 'Slackbot']) {
-    assert.match(src, new RegExp(`'${ua}'`), ua)
-  }
-  assert.match(src, /userAgent: '\*',\s*disallow: '\/'/)
+  assert.match(src, /rules: \{ userAgent: '\*', allow: '\/', disallow: '\/api\/' \}/)
 })
 
 test('KPEEK blurb names only what works without an account (no stamps or travel log)', () => {
