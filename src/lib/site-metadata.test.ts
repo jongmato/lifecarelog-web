@@ -70,6 +70,6 @@ test('product canonicals and alternates include only editions of that product', 
   assert.deepEqual(productAlternates(wedday, 'ko'), { canonical: '/services/wedday' })
   assert.equal(productAlternates(madilog, 'ja').languages?.ja, '/ja/services/madilog')
   assert.ok(sitemapPaths().includes('/services/boknyang'))
-  assert.ok(!sitemapPaths().includes('/services/endshot'))
+  assert.ok(sitemapPaths().includes('/services/endshot'))
   assert.ok(!sitemapPaths().includes('/en/services/wedday'))
 })

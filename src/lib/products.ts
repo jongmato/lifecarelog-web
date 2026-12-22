@@ -28,7 +28,7 @@ export const products: readonly Product[] = [
   { id: 'wedday', shotSize: [776, 582], href: 'https://wedday.lifecarelog.co.kr/', icon: '/wedday-mark.svg', status: 'app_live', storeHref: appStore('kr/app/id6843613536'), locales: ['ko'], shots: () => ['/products/wedday.webp'] },
   { id: 'kpeek', shotSize: [1080, 810], href: KPEEK_URL, hrefs: { ko: `${KPEEK_URL}ko/`, en: `${KPEEK_URL}en/`, ja: `${KPEEK_URL}ja/` }, icon: '/kpeek-mark.svg', status: 'site_live', shots: locale => [`/products/kpeek-${locale}.webp`] },
   { id: 'planq', shotSize: [460, 330], href: 'https://planq.lifecarelog.co.kr/', icon: '/planq-mark.png', status: 'site_live', locales: ['ko'], shots: () => ['/products/planq.webp'] },
-  { id: 'endshot', shotSize: [884, 884], icon: '/products/endshot-icon.webp', status: 'sample_live', locales: ['ko'], shots: () => ['/products/endshot.webp'] },
+  { id: 'endshot', shotSize: [884, 884], href: 'https://endshot.lifecarelog.co.kr/', icon: '/products/endshot-icon.webp', status: 'site_live', locales: ['ko'], shots: () => ['/products/endshot.webp'] },
   { id: 'boknyang', shotSize: [480, 1044], icon: '/products/boknyang-icon.webp', status: 'coming_soon', locales: ['ko'], shots: () => ['/products/boknyang.webp'] },
 ]
 
