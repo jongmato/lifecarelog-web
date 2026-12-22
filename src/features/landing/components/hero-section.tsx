@@ -27,7 +27,7 @@ export function HeroSection() {
       </div>
       <figure className={styles.heroPicture}>
         <Image src="/workshop/hero.png" width={380} height={360} alt={t('heroAlt')} unoptimized
-          loading="eager" className="h-auto w-full rounded-2xl" />
+          loading="eager" fetchPriority="high" className="h-auto w-full rounded-2xl" />
         <figcaption className="mt-4">
           <details className={styles.sunNote}>
             <summary className="flex min-h-11 cursor-pointer items-center justify-between gap-2 rounded-md px-[16px] text-sm font-semibold text-fg-muted focus-visible:outline-accent">

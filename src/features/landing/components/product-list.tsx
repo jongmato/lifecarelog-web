@@ -4,7 +4,8 @@ import { ProductCard } from './product-card'
 
 /** The featured product, a pair, then the rest on their own rows, so one or two products never leave a hole in the grid. */
 export function ProductList() {
-  const { featured, more } = selectPortfolio(products, useLocale())
+  const { featured, all } = selectPortfolio(products, useLocale())
+  const more = all.filter(product => product !== featured)
   const pair = more.length > 1 ? more.slice(0, 2) : []
 
   return (
@@ -15,7 +16,9 @@ export function ProductList() {
           {pair.map(product => <ProductCard key={product.id} product={product} />)}
         </div>
       )}
-      {more.slice(pair.length).map(product => <ProductCard key={product.id} product={product} wide />)}
+      <div className="grid gap-4 md:grid-cols-2 lg:gap-6">
+        {more.slice(pair.length).map(product => <ProductCard key={product.id} product={product} />)}
+      </div>
     </div>
   )
 }

@@ -1,10 +1,15 @@
-import type { Product } from './products.ts'
-import { SITE_URL, BLOG_URL } from './site-metadata.ts'
+import { productPath, type Product } from './products.ts'
+import { productGuide, faqHeading } from './product-guides.ts'
+import { SITE_URL, BLOG_URL, type SiteLocale } from './site-metadata.ts'
 
 type ProductCopy = (id: string, key: 'name' | 'description') => string
 
-export function productLinks(items: readonly Product[], copy: ProductCopy) {
-  return items.map(product => ({ name: copy(product.id, 'name'), description: copy(product.id, 'description'), url: product.href, supportUrl: product.supportHref }))
+export function productLinks(items: readonly Product[], copy: ProductCopy, locale: SiteLocale = 'ko') {
+  return items.map(product => ({
+    id: product.id, name: copy(product.id, 'name'), description: copy(product.id, 'description'),
+    url: new URL(productPath(product, locale), SITE_URL).href,
+    officialUrl: product.href, supportUrl: product.supportHref,
+  }))
 }
 
 // One page per question people ask an AI. The product sites own these pages; add a line when a new one goes live.
@@ -22,7 +27,7 @@ const GUIDES: [string, string][] = [
   ['Can I ride the Seoul subway with a foreign credit card?', 'https://kpeek.lifecarelog.co.kr/en/tips/card/'],
 ]
 
-export function llmsText(items: ReturnType<typeof productLinks>) {
+export function llmsText(items: ReturnType<typeof productLinks>, full = false) {
   return [
     '# LifeCareLog (라이프케어로그)',
     '',
@@ -34,7 +39,15 @@ export function llmsText(items: ReturnType<typeof productLinks>) {
     `- [개발 블로그](${BLOG_URL}/): 기술과 제품 개발 기록`,
     '',
     '## 공개 제품 소개',
-    ...items.flatMap(item => [`- [${item.name}](${item.url}): ${item.description}`, ...(item.supportUrl ? [`- [${item.name} 지원](${item.supportUrl})`] : [])]),
+    ...items.flatMap(item => [
+      `- [${item.name}](${item.url}): ${item.description}`,
+      ...(item.officialUrl ? [`- [${item.name} 공식 사이트](${item.officialUrl})`] : []),
+      ...(item.supportUrl ? [`- [${item.name} 지원](${item.supportUrl})`] : []),
+    ]),
+    ...(full ? items.flatMap(item => {
+      const guide = productGuide(item.id, 'ko')
+      return guide ? ['', `### ${item.name}`, guide.intro, `#### ${faqHeading.ko}`, ...guide.faq.map(([q, a]) => `- ${q} ${a}`)] : []
+    }) : [`- [제품별 상세 설명과 질문](${SITE_URL}/llms-full.txt)`]),
     '',
     '## 자주 묻는 질문에 답하는 글 / Guides that answer one question',
     ...GUIDES.map(([question, url]) => `- [${question}](${url})`),

@@ -4,11 +4,12 @@ import { productUrl, products, selectPortfolio, type Product } from './products.
 
 const fixture = (id: string, featured = false, status: Product['status'] = 'site_live'): Product => ({ id, href: `https://${id}.example.com/`, icon: '/icon.png', status, featured })
 
-test('Korean visitors see all four live products, other languages only what they can use', () => {
+test('Korean visitors see the published catalog and announced app, other languages only what they can use', () => {
   const ko = selectPortfolio(products, 'ko')
   assert.equal(ko.featured?.id, 'madilog')
-  assert.deepEqual(ko.all.map(p => p.id), ['madilog', 'wedday', 'kpeek', 'planq'])
-  assert.equal(ko.all.find(p => p.id === 'planq')?.status, 'sample_live')
+  assert.deepEqual(ko.all.map(p => p.id), ['madilog', 'wedday', 'kpeek', 'planq', 'endshot', 'boknyang'])
+  assert.equal(ko.all.find(p => p.id === 'planq')?.status, 'site_live')
+  assert.equal(ko.all.find(p => p.id === 'boknyang')?.status, 'coming_soon')
   for (const locale of ['en', 'ja']) assert.deepEqual(selectPortfolio(products, locale).all.map(p => p.id), ['madilog', 'kpeek'], locale)
 })
 
@@ -44,7 +45,7 @@ test('every public product has complete copy in all locales', async () => {
   for (const locale of ['ko', 'en', 'ja']) {
     const messages = JSON.parse(readFileSync(new URL(`../../messages/${locale}.json`, import.meta.url), 'utf8'))
     for (const product of selectPortfolio(products, locale).all) {
-      assert.equal(new URL(product.href).protocol, 'https:')
+      if (product.href) assert.equal(new URL(product.href).protocol, 'https:')
       for (const key of ['name', 'category', 'description', 'link', ...(product.shots ? ['tagline', 'shotAlt'] : [])]) {
         assert.ok(messages.work[product.id]?.[key], `${locale}:${product.id}.${key}`)
       }
@@ -58,5 +59,24 @@ test('product links keep the language the visitor chose', () => {
   for (const locale of ['ko', 'en', 'ja']) assert.equal(url('kpeek', locale), `https://kpeek.lifecarelog.co.kr/${locale}/`)
   assert.equal(url('madilog', 'ko'), 'https://madilog.lifecarelog.co.kr/')
   // The Madilog site has no English or Japanese front page; the App Store page has both.
-  for (const locale of ['en', 'ja']) assert.match(url('madilog', locale), /^https:\/\/apps\.apple\.com\//)
+  for (const locale of ['en', 'ja']) assert.match(url('madilog', locale) ?? '', /^https:\/\/apps\.apple\.com\//)
+})
+
+test('product guide structured data matches the readable FAQ in each supported locale', async () => {
+  const { productGuide, productSchema } = await import('./product-guides.ts')
+  for (const locale of ['ko', 'en', 'ja'] as const) {
+    for (const product of selectPortfolio(products, locale).all) {
+      const guide = productGuide(product.id, locale)
+      assert.ok(guide, `${locale}/${product.id}`)
+      assert.ok(guide.faq.length >= 3 && guide.faq.length <= 5)
+      const graph = JSON.parse(JSON.stringify(productSchema({
+        ...guide, id: product.id, name: product.id, canonical: 'https://lifecarelog.co.kr/services/test', locale,
+      })))['@graph']
+      const expected = ['madilog', 'wedday', 'boknyang'].includes(product.id) ? 'SoftwareApplication' : 'WebApplication'
+      assert.equal(graph[0]['@type'], expected)
+      assert.equal(graph[0].inLanguage, locale)
+      assert.deepEqual(graph[1].mainEntity.map((item: { name: string; acceptedAnswer: { text: string } }) =>
+        [item.name, item.acceptedAnswer.text]), guide.faq)
+    }
+  }
 })

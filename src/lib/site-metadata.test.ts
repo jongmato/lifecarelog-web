@@ -61,3 +61,15 @@ test('KPEEK blurb names only what works without an account (no stamps or travel 
     assert.doesNotMatch(kpeek, /도장|여행 기록|スタンプ|旅の記録|[Ss]tamp|travel log/, locale)
   }
 })
+
+test('product canonicals and alternates include only editions of that product', async () => {
+  const { productAlternates } = await import('./site-metadata.ts')
+  const { products } = await import('./products.ts')
+  const wedday = products.find(product => product.id === 'wedday')!
+  const madilog = products[0]
+  assert.deepEqual(productAlternates(wedday, 'ko'), { canonical: '/services/wedday' })
+  assert.equal(productAlternates(madilog, 'ja').languages?.ja, '/ja/services/madilog')
+  assert.ok(sitemapPaths().includes('/services/boknyang'))
+  assert.ok(!sitemapPaths().includes('/services/endshot'))
+  assert.ok(!sitemapPaths().includes('/en/services/wedday'))
+})

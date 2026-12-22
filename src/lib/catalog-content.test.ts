@@ -10,7 +10,7 @@ test('only public portfolio products appear in crawler-readable links', () => {
   ]
   const items = productLinks(selectPortfolio(entries).all, (id, key) => `${id} ${key}`)
   assert.equal(items.length, 1)
-  assert.match(llmsText(items), /\[visible name\]\(https:\/\/visible\.example\.com\/\)/)
+  assert.ok(llmsText(items).includes('[visible name](https://lifecarelog.co.kr/services/visible)'))
   assert.doesNotMatch(llmsText(items), /secret\.example/)
 })
 

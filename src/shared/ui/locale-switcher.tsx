@@ -3,6 +3,7 @@
 import { useLocale, useTranslations } from 'next-intl'
 import { usePathname, useRouter } from '@/i18n/navigation'
 import { routing } from '@/i18n/routing'
+import { products } from '@/lib/products'
 import { cn } from '@/lib/utils'
 
 const LOCALE_LABELS: Record<string, { short: string; aria: string }> = {
@@ -18,7 +19,9 @@ export function LocaleSwitcher() {
   const router = useRouter()
 
   function handleSwitch(nextLocale: string) {
-    router.replace(pathname, { locale: nextLocale })
+    const product = products.find(item => pathname === `/services/${item.id}`)
+    const nextPath = product?.locales && !product.locales.includes(nextLocale) ? '/services' : pathname
+    router.replace(nextPath, { locale: nextLocale })
   }
 
   return (
